@@ -1,0 +1,2898 @@
+[
+  {
+    "dokument": "A1_rechnung_1998",
+    "backend": "regel",
+    "hinweise": [],
+    "felder": {
+      "dokumenttyp": {
+        "name": "dokumenttyp",
+        "wert": "rechnung",
+        "roh": "rechnung",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 3,
+          "zitat": "RECHNUNG Nr. R-1998-0412",
+          "bbox": [
+            50.0,
+            104.9,
+            194.0,
+            118.9
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "fahrgestellnummer": {
+        "name": "fahrgestellnummer",
+        "wert": "9112100456",
+        "roh": "9112100456",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 6,
+          "zitat": "Fahrgestell-Nr.: 9112100456",
+          "bbox": [
+            50.0,
+            165.7,
+            212.0,
+            178.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "marke": {
+        "name": "marke",
+        "wert": "Porsche",
+        "roh": "Porsche",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 5,
+          "zitat": "Porsche",
+          "bbox": [
+            50.0,
+            150.7,
+            338.0,
+            163.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "modell": {
+        "name": "modell",
+        "wert": "911 T 2.4 Coupé",
+        "roh": "911 T 2.4 Coupé",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 5,
+          "zitat": "911 T 2.4 Coupé",
+          "bbox": [
+            50.0,
+            150.7,
+            338.0,
+            163.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "baujahr": {
+        "name": "baujahr",
+        "wert": 1972,
+        "roh": "1972",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 5,
+          "zitat": "Jahrgang 1972",
+          "bbox": [
+            50.0,
+            150.7,
+            338.0,
+            163.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "datum": {
+        "name": "datum",
+        "wert": "1998-03-14",
+        "roh": "1998-03-14",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 4,
+          "zitat": "Winterthur, 14.03.1998",
+          "bbox": [
+            50.0,
+            120.7,
+            182.0,
+            133.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "kilometerstand": {
+        "name": "kilometerstand",
+        "wert": 84200,
+        "roh": "84'200",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 7,
+          "zitat": "Km-Stand bei Eingang: 84'200 km",
+          "bbox": [
+            50.0,
+            180.7,
+            236.0,
+            193.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "einheit": {
+        "name": "einheit",
+        "wert": "km",
+        "roh": "km",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 7,
+          "zitat": "Km-Stand bei Eingang: 84'200 km",
+          "bbox": [
+            50.0,
+            180.7,
+            236.0,
+            193.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "betrag": {
+        "name": "betrag",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [
+          "Pflichtfeld für diesen Dokumenttyp fehlt"
+        ],
+        "pruefen": true
+      },
+      "waehrung": {
+        "name": "waehrung",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [
+          "Pflichtfeld für diesen Dokumenttyp fehlt"
+        ],
+        "pruefen": true
+      },
+      "aussteller": {
+        "name": "aussteller",
+        "wert": "Garage Lindenhof AG",
+        "roh": "Garage Lindenhof AG",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 1,
+          "zitat": "Garage Lindenhof AG",
+          "bbox": [
+            50.0,
+            59.9,
+            164.0,
+            73.9
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      }
+    }
+  },
+  {
+    "dokument": "A2_serviceheft_2004",
+    "backend": "regel",
+    "hinweise": [
+      "OCR, mittlere Erkennungssicherheit 89 % (gespeichertes OCR-Ergebnis, Tesseract hier nicht installiert)"
+    ],
+    "felder": {
+      "dokumenttyp": {
+        "name": "dokumenttyp",
+        "wert": "serviceheft",
+        "roh": "serviceheft",
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 1,
+          "zitat": "SERVICEHEFT - Wartungsnachweis",
+          "bbox": [
+            155.0,
+            168.0,
+            652.0,
+            195.0
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": true
+      },
+      "fahrgestellnummer": {
+        "name": "fahrgestellnummer",
+        "wert": "9112100456",
+        "roh": "9112100456",
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 3,
+          "zitat": "Fahrgestellnummer: 9112100456",
+          "bbox": [
+            153.0,
+            292.0,
+            633.0,
+            317.0
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": true
+      },
+      "marke": {
+        "name": "marke",
+        "wert": "Porsche",
+        "roh": "Porsche",
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 2,
+          "zitat": "Porsche",
+          "bbox": [
+            154.0,
+            251.0,
+            599.0,
+            275.0
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": true
+      },
+      "modell": {
+        "name": "modell",
+        "wert": "911. T 2.4",
+        "roh": "911. T 2.4",
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 2,
+          "zitat": "911. T 2.4",
+          "bbox": [
+            154.0,
+            251.0,
+            599.0,
+            275.0
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": true
+      },
+      "baujahr": {
+        "name": "baujahr",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": true
+      },
+      "datum": {
+        "name": "datum",
+        "wert": "2004-05-22",
+        "roh": "2004-05-22",
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 4,
+          "zitat": "Datum: 22.05.2004",
+          "bbox": [
+            152.0,
+            377.0,
+            431.0,
+            398.0
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": true
+      },
+      "kilometerstand": {
+        "name": "kilometerstand",
+        "wert": 97650,
+        "roh": "97'650.",
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 5,
+          "zitat": "Kilometerstand: 97'650. km",
+          "bbox": [
+            151.0,
+            417.0,
+            567.0,
+            440.0
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": true
+      },
+      "einheit": {
+        "name": "einheit",
+        "wert": "km",
+        "roh": "km",
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 5,
+          "zitat": "Kilometerstand: 97'650. km",
+          "bbox": [
+            151.0,
+            417.0,
+            567.0,
+            440.0
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": true
+      },
+      "betrag": {
+        "name": "betrag",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": true
+      },
+      "waehrung": {
+        "name": "waehrung",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": true
+      },
+      "aussteller": {
+        "name": "aussteller",
+        "wert": "Sportwagen Service Brunner",
+        "roh": "Sportwagen Service Brunner",
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 8,
+          "zitat": "Stempel: Sportwagen Service Brunner",
+          "bbox": [
+            150.0,
+            585.0,
+            846.0,
+            614.0
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": true
+      }
+    }
+  },
+  {
+    "dokument": "A3_kaufvertrag_2019",
+    "backend": "regel",
+    "hinweise": [],
+    "felder": {
+      "dokumenttyp": {
+        "name": "dokumenttyp",
+        "wert": "kaufvertrag",
+        "roh": "kaufvertrag",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "C",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 1,
+          "zitat": "KAUFVERTRAG FÜR EIN OCCASIONSFAHRZEUG",
+          "bbox": [
+            50.0,
+            59.9,
+            272.0,
+            73.9
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "fahrgestellnummer": {
+        "name": "fahrgestellnummer",
+        "wert": "9112100456",
+        "roh": "911 210 0456",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "C",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 6,
+          "zitat": "Chassis-Nr.: 911 210 0456",
+          "bbox": [
+            50.0,
+            165.7,
+            200.0,
+            178.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "marke": {
+        "name": "marke",
+        "wert": "Porsche",
+        "roh": "Porsche",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "C",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 4,
+          "zitat": "Porsche",
+          "bbox": [
+            50.0,
+            135.7,
+            254.0,
+            148.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "modell": {
+        "name": "modell",
+        "wert": "911 T 2.4 Coupé",
+        "roh": "911 T 2.4 Coupé",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "C",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 4,
+          "zitat": "911 T 2.4 Coupé",
+          "bbox": [
+            50.0,
+            135.7,
+            254.0,
+            148.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "baujahr": {
+        "name": "baujahr",
+        "wert": 1972,
+        "roh": "1972",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "C",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 5,
+          "zitat": "Erste Inverkehrsetzung: 1972",
+          "bbox": [
+            50.0,
+            150.7,
+            218.0,
+            163.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "datum": {
+        "name": "datum",
+        "wert": "2019-09-03",
+        "roh": "2019-09-03",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "C",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 10,
+          "zitat": "Ort, Datum: Rapperswil, 3. September 2019",
+          "bbox": [
+            50.0,
+            255.7,
+            296.0,
+            268.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "kilometerstand": {
+        "name": "kilometerstand",
+        "wert": 112000,
+        "roh": "112'000",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "C",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 7,
+          "zitat": "Kilometerstand: ca. 112'000 km",
+          "bbox": [
+            50.0,
+            180.7,
+            422.0,
+            193.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "einheit": {
+        "name": "einheit",
+        "wert": "km",
+        "roh": "km",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "C",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 7,
+          "zitat": "Kilometerstand: ca. 112'000 km",
+          "bbox": [
+            50.0,
+            180.7,
+            422.0,
+            193.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "betrag": {
+        "name": "betrag",
+        "wert": 128000.0,
+        "roh": "128'000.",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "C",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 8,
+          "zitat": "Kaufpreis: CHF 128'000.",
+          "bbox": [
+            50.0,
+            210.7,
+            194.0,
+            223.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "waehrung": {
+        "name": "waehrung",
+        "wert": "CHF",
+        "roh": "CHF",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "C",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 8,
+          "zitat": "CHF",
+          "bbox": [
+            50.0,
+            210.7,
+            194.0,
+            223.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "aussteller": {
+        "name": "aussteller",
+        "wert": "Thomas Keller",
+        "roh": "Thomas Keller",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "C",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 2,
+          "zitat": "Verkäufer: Thomas Keller",
+          "bbox": [
+            50.0,
+            90.7,
+            320.0,
+            103.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      }
+    }
+  },
+  {
+    "dokument": "A4_rechnung_1998_kopie",
+    "backend": "regel",
+    "hinweise": [],
+    "felder": {
+      "dokumenttyp": {
+        "name": "dokumenttyp",
+        "wert": "rechnung",
+        "roh": "rechnung",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 3,
+          "zitat": "Rechnung R-1998-0412 vom 14.03.1998",
+          "bbox": [
+            50.0,
+            90.7,
+            260.0,
+            103.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "fahrgestellnummer": {
+        "name": "fahrgestellnummer",
+        "wert": "9112100456",
+        "roh": "9112100456",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 4,
+          "zitat": "Fahrgestell 9112100456",
+          "bbox": [
+            50.0,
+            105.7,
+            374.0,
+            118.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "marke": {
+        "name": "marke",
+        "wert": "Porsche",
+        "roh": "Porsche",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 4,
+          "zitat": "Porsche",
+          "bbox": [
+            50.0,
+            105.7,
+            374.0,
+            118.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "modell": {
+        "name": "modell",
+        "wert": "911 T 2.4 Coupé",
+        "roh": "911 T 2.4 Coupé",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 4,
+          "zitat": "911 T 2.4 Coupé",
+          "bbox": [
+            50.0,
+            105.7,
+            374.0,
+            118.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "baujahr": {
+        "name": "baujahr",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "datum": {
+        "name": "datum",
+        "wert": "1998-03-14",
+        "roh": "1998-03-14",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 3,
+          "zitat": "Rechnung R-1998-0412 vom 14.03.1998",
+          "bbox": [
+            50.0,
+            90.7,
+            260.0,
+            103.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "kilometerstand": {
+        "name": "kilometerstand",
+        "wert": 84200,
+        "roh": "84'200",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 5,
+          "zitat": "Kilometerstand 84'200 km",
+          "bbox": [
+            50.0,
+            120.7,
+            194.0,
+            133.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "einheit": {
+        "name": "einheit",
+        "wert": "km",
+        "roh": "km",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 5,
+          "zitat": "Kilometerstand 84'200 km",
+          "bbox": [
+            50.0,
+            120.7,
+            194.0,
+            133.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "betrag": {
+        "name": "betrag",
+        "wert": 3480.5,
+        "roh": "3'480.50",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 7,
+          "zitat": "Rechnungstotal inkl. MWST: CHF 3'480.50",
+          "bbox": [
+            50.0,
+            150.7,
+            284.0,
+            163.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "waehrung": {
+        "name": "waehrung",
+        "wert": "CHF",
+        "roh": "CHF",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 7,
+          "zitat": "CHF",
+          "bbox": [
+            50.0,
+            150.7,
+            284.0,
+            163.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "aussteller": {
+        "name": "aussteller",
+        "wert": "KOPIE",
+        "roh": "KOPIE",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 1,
+          "zitat": "KOPIE",
+          "bbox": [
+            50.0,
+            59.9,
+            80.0,
+            73.9
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      }
+    }
+  },
+  {
+    "dokument": "B1_zertifikat_2015",
+    "backend": "regel",
+    "hinweise": [],
+    "felder": {
+      "dokumenttyp": {
+        "name": "dokumenttyp",
+        "wert": "zertifikat",
+        "roh": "zertifikat",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "A",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 1,
+          "zitat": "Klassik-Expertise Huber GmbH",
+          "bbox": [
+            50.0,
+            59.9,
+            218.0,
+            73.9
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "fahrgestellnummer": {
+        "name": "fahrgestellnummer",
+        "wert": "11304412004567",
+        "roh": "113044-12-004567",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "A",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 7,
+          "zitat": "Fahrgestellnummer: 113044-12-004567",
+          "bbox": [
+            50.0,
+            165.7,
+            260.0,
+            178.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "marke": {
+        "name": "marke",
+        "wert": "Mercedes-Benz",
+        "roh": "Mercedes-Benz",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "A",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 4,
+          "zitat": "Mercedes-Benz",
+          "bbox": [
+            50.0,
+            120.7,
+            200.0,
+            133.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "modell": {
+        "name": "modell",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [
+          "Pflichtfeld für diesen Dokumenttyp fehlt"
+        ],
+        "pruefen": true
+      },
+      "baujahr": {
+        "name": "baujahr",
+        "wert": 1969,
+        "roh": "1969",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "A",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 6,
+          "zitat": "Baujahr: 1969",
+          "bbox": [
+            50.0,
+            150.7,
+            128.0,
+            163.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "datum": {
+        "name": "datum",
+        "wert": "2015-06-11",
+        "roh": "2015-06-11",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "A",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 10,
+          "zitat": "Ausgestellt in Stuttgart am 11.06.2015",
+          "bbox": [
+            50.0,
+            225.7,
+            278.0,
+            238.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "kilometerstand": {
+        "name": "kilometerstand",
+        "wert": 143500,
+        "roh": "143'500",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "A",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 9,
+          "zitat": "Kilometerstand: 143'500 km",
+          "bbox": [
+            50.0,
+            195.7,
+            278.0,
+            208.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "einheit": {
+        "name": "einheit",
+        "wert": "km",
+        "roh": "km",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "A",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 9,
+          "zitat": "Kilometerstand: 143'500 km",
+          "bbox": [
+            50.0,
+            195.7,
+            278.0,
+            208.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "betrag": {
+        "name": "betrag",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "waehrung": {
+        "name": "waehrung",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "aussteller": {
+        "name": "aussteller",
+        "wert": "Klassik",
+        "roh": "Klassik",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "A",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 1,
+          "zitat": "Klassik-Expertise Huber GmbH",
+          "bbox": [
+            50.0,
+            59.9,
+            218.0,
+            73.9
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      }
+    }
+  },
+  {
+    "dokument": "B2_rechnung_1987",
+    "backend": "regel",
+    "hinweise": [],
+    "felder": {
+      "dokumenttyp": {
+        "name": "dokumenttyp",
+        "wert": "rechnung",
+        "roh": "rechnung",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 2,
+          "zitat": "Rechnung Nr. 87/2231          Datum: 02.11.1987",
+          "bbox": [
+            50.0,
+            75.7,
+            332.0,
+            88.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "fahrgestellnummer": {
+        "name": "fahrgestellnummer",
+        "wert": "11304412004567",
+        "roh": "113044 12 004567",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 3,
+          "zitat": "Fahrgestell-Nr. 113044 12 004567",
+          "bbox": [
+            50.0,
+            105.7,
+            374.0,
+            118.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "marke": {
+        "name": "marke",
+        "wert": "Mercedes-Benz",
+        "roh": "Mercedes-Benz",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 3,
+          "zitat": "Mercedes-Benz",
+          "bbox": [
+            50.0,
+            105.7,
+            374.0,
+            118.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "modell": {
+        "name": "modell",
+        "wert": "280 SL",
+        "roh": "280 SL",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 3,
+          "zitat": "280 SL",
+          "bbox": [
+            50.0,
+            105.7,
+            374.0,
+            118.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "baujahr": {
+        "name": "baujahr",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "datum": {
+        "name": "datum",
+        "wert": "1987-11-02",
+        "roh": "1987-11-02",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 2,
+          "zitat": "Rechnung Nr. 87/2231          Datum: 02.11.1987",
+          "bbox": [
+            50.0,
+            75.7,
+            332.0,
+            88.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "kilometerstand": {
+        "name": "kilometerstand",
+        "wert": 98300,
+        "roh": "98.300",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 4,
+          "zitat": "km-Stand: 98.300",
+          "bbox": [
+            50.0,
+            120.7,
+            146.0,
+            133.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "einheit": {
+        "name": "einheit",
+        "wert": "km",
+        "roh": "km",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 4,
+          "zitat": "km-Stand: 98.300",
+          "bbox": [
+            50.0,
+            120.7,
+            146.0,
+            133.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "betrag": {
+        "name": "betrag",
+        "wert": 4215.8,
+        "roh": "4.215,80",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 8,
+          "zitat": "Rechnungsbetrag                                        DM 4.215,80",
+          "bbox": [
+            50.0,
+            195.7,
+            446.0,
+            208.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "waehrung": {
+        "name": "waehrung",
+        "wert": "DM",
+        "roh": "DM",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 8,
+          "zitat": "DM",
+          "bbox": [
+            50.0,
+            195.7,
+            446.0,
+            208.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "aussteller": {
+        "name": "aussteller",
+        "wert": "Autohaus Feldmann KG",
+        "roh": "Autohaus Feldmann KG",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 1,
+          "zitat": "Autohaus Feldmann KG - Stuttgart-Vaihingen",
+          "bbox": [
+            50.0,
+            59.9,
+            302.0,
+            73.9
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      }
+    }
+  },
+  {
+    "dokument": "B3_rechnung_2016",
+    "backend": "regel",
+    "hinweise": [],
+    "felder": {
+      "dokumenttyp": {
+        "name": "dokumenttyp",
+        "wert": "rechnung",
+        "roh": "rechnung",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 2,
+          "zitat": "Rechnung 2016-118, Frauenfeld, 07.04.2016",
+          "bbox": [
+            50.0,
+            75.7,
+            296.0,
+            88.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "fahrgestellnummer": {
+        "name": "fahrgestellnummer",
+        "wert": "113O4412004567",
+        "roh": "113O4412004567",
+        "konfidenz_modell": null,
+        "konfidenz": 0.4,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 3,
+          "zitat": "Fahrgestell 113O4412004567",
+          "bbox": [
+            50.0,
+            105.7,
+            308.0,
+            118.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [
+          "Buchstabe O in Fahrgestellnummer, möglicherweise Ziffer 0"
+        ],
+        "pruefen": true
+      },
+      "marke": {
+        "name": "marke",
+        "wert": "Mercedes-Benz",
+        "roh": "Mercedes",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 3,
+          "zitat": "Mercedes",
+          "bbox": [
+            50.0,
+            105.7,
+            308.0,
+            118.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "modell": {
+        "name": "modell",
+        "wert": "280 SL",
+        "roh": "280 SL",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 3,
+          "zitat": "280 SL",
+          "bbox": [
+            50.0,
+            105.7,
+            308.0,
+            118.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "baujahr": {
+        "name": "baujahr",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "datum": {
+        "name": "datum",
+        "wert": "2016-04-07",
+        "roh": "2016-04-07",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 2,
+          "zitat": "Rechnung 2016-118, Frauenfeld, 07.04.2016",
+          "bbox": [
+            50.0,
+            75.7,
+            296.0,
+            88.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "kilometerstand": {
+        "name": "kilometerstand",
+        "wert": 141900,
+        "roh": "141'900",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 4,
+          "zitat": "Kilometerstand: 141'900 km",
+          "bbox": [
+            50.0,
+            120.7,
+            206.0,
+            133.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "einheit": {
+        "name": "einheit",
+        "wert": "km",
+        "roh": "km",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 4,
+          "zitat": "Kilometerstand: 141'900 km",
+          "bbox": [
+            50.0,
+            120.7,
+            206.0,
+            133.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "betrag": {
+        "name": "betrag",
+        "wert": 2494.8,
+        "roh": "2'494.80",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 6,
+          "zitat": "Total inkl. MWST                            CHF 2'494.80",
+          "bbox": [
+            50.0,
+            150.7,
+            386.0,
+            163.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "waehrung": {
+        "name": "waehrung",
+        "wert": "CHF",
+        "roh": "CHF",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 6,
+          "zitat": "CHF",
+          "bbox": [
+            50.0,
+            150.7,
+            386.0,
+            163.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "aussteller": {
+        "name": "aussteller",
+        "wert": "Oldtimer",
+        "roh": "Oldtimer",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 1,
+          "zitat": "Oldtimer-Werkstatt Ammann AG, Frauenfeld",
+          "bbox": [
+            50.0,
+            59.9,
+            290.0,
+            73.9
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      }
+    }
+  },
+  {
+    "dokument": "C1_invoice_2011",
+    "backend": "regel",
+    "hinweise": [],
+    "felder": {
+      "dokumenttyp": {
+        "name": "dokumenttyp",
+        "wert": "rechnung",
+        "roh": "rechnung",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 3,
+          "zitat": "INVOICE No. MCR-3381",
+          "bbox": [
+            50.0,
+            104.9,
+            170.0,
+            118.9
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "fahrgestellnummer": {
+        "name": "fahrgestellnummer",
+        "wert": "1E10123",
+        "roh": "1E10123",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 6,
+          "zitat": "Chassis No. 1E10123",
+          "bbox": [
+            50.0,
+            165.7,
+            164.0,
+            178.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "marke": {
+        "name": "marke",
+        "wert": "Jaguar",
+        "roh": "Jaguar",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 5,
+          "zitat": "Jaguar",
+          "bbox": [
+            50.0,
+            150.7,
+            356.0,
+            163.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "modell": {
+        "name": "modell",
+        "wert": "E-Type Series 1 4.2 Roadster",
+        "roh": "E-Type Series 1 4.2 Roadster",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 5,
+          "zitat": "E-Type Series 1 4.2 Roadster",
+          "bbox": [
+            50.0,
+            150.7,
+            356.0,
+            163.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "baujahr": {
+        "name": "baujahr",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "datum": {
+        "name": "datum",
+        "wert": "2011-08-18",
+        "roh": "2011-08-18",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 4,
+          "zitat": "Date: 18 August 2011",
+          "bbox": [
+            50.0,
+            120.7,
+            170.0,
+            133.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "kilometerstand": {
+        "name": "kilometerstand",
+        "wert": 61240,
+        "roh": "61,240",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 7,
+          "zitat": "Odometer: 61,240 miles",
+          "bbox": [
+            50.0,
+            180.7,
+            182.0,
+            193.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "einheit": {
+        "name": "einheit",
+        "wert": "mi",
+        "roh": "mi",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 7,
+          "zitat": "Odometer: 61,240 miles",
+          "bbox": [
+            50.0,
+            180.7,
+            182.0,
+            193.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "betrag": {
+        "name": "betrag",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [
+          "Pflichtfeld für diesen Dokumenttyp fehlt"
+        ],
+        "pruefen": true
+      },
+      "waehrung": {
+        "name": "waehrung",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [
+          "Pflichtfeld für diesen Dokumenttyp fehlt"
+        ],
+        "pruefen": true
+      },
+      "aussteller": {
+        "name": "aussteller",
+        "wert": "Marston Classic Restorations Ltd",
+        "roh": "Marston Classic Restorations Ltd",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 1,
+          "zitat": "Marston Classic Restorations Ltd",
+          "bbox": [
+            50.0,
+            59.9,
+            242.0,
+            73.9
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      }
+    }
+  },
+  {
+    "dokument": "C2_kaufvertrag_2018",
+    "backend": "regel",
+    "hinweise": [],
+    "felder": {
+      "dokumenttyp": {
+        "name": "dokumenttyp",
+        "wert": "kaufvertrag",
+        "roh": "kaufvertrag",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "C",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 1,
+          "zitat": "Kaufvertrag",
+          "bbox": [
+            50.0,
+            59.9,
+            116.0,
+            73.9
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "fahrgestellnummer": {
+        "name": "fahrgestellnummer",
+        "wert": "NUMMER",
+        "roh": "nummer",
+        "konfidenz_modell": null,
+        "konfidenz": 0.4,
+        "evidenzgrad": "C",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 5,
+          "zitat": "Chassisnummer",
+          "bbox": [
+            50.0,
+            135.7,
+            182.0,
+            148.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [
+          "Fahrgestellnummer enthält keine Ziffer (vermutlich falsch erkannt)"
+        ],
+        "pruefen": true
+      },
+      "marke": {
+        "name": "marke",
+        "wert": "Jaguar",
+        "roh": "Jaguar",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "C",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 4,
+          "zitat": "Jaguar",
+          "bbox": [
+            50.0,
+            120.7,
+            356.0,
+            133.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "modell": {
+        "name": "modell",
+        "wert": "E-Type Roadster 4.2",
+        "roh": "E-Type Roadster 4.2",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "C",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 4,
+          "zitat": "E-Type Roadster 4.2",
+          "bbox": [
+            50.0,
+            120.7,
+            356.0,
+            133.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "baujahr": {
+        "name": "baujahr",
+        "wert": 1965,
+        "roh": "1965",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "C",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 4,
+          "zitat": "Jahrgang 1965",
+          "bbox": [
+            50.0,
+            120.7,
+            356.0,
+            133.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "datum": {
+        "name": "datum",
+        "wert": "2018-06-21",
+        "roh": "2018-06-21",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "C",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 8,
+          "zitat": "Pfäffikon SZ, 21.06.2018",
+          "bbox": [
+            50.0,
+            195.7,
+            194.0,
+            208.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "kilometerstand": {
+        "name": "kilometerstand",
+        "wert": 61580,
+        "roh": "61'580",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "C",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 6,
+          "zitat": "Tachostand: 61'580 Meilen",
+          "bbox": [
+            50.0,
+            150.7,
+            308.0,
+            163.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "einheit": {
+        "name": "einheit",
+        "wert": "mi",
+        "roh": "mi",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "C",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 6,
+          "zitat": "Tachostand: 61'580 Meilen",
+          "bbox": [
+            50.0,
+            150.7,
+            308.0,
+            163.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "betrag": {
+        "name": "betrag",
+        "wert": 165000.0,
+        "roh": "165'000.",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "C",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 7,
+          "zitat": "Kaufpreis: CHF 165'000.",
+          "bbox": [
+            50.0,
+            165.7,
+            296.0,
+            178.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "waehrung": {
+        "name": "waehrung",
+        "wert": "CHF",
+        "roh": "CHF",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "C",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 7,
+          "zitat": "CHF",
+          "bbox": [
+            50.0,
+            165.7,
+            296.0,
+            178.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "aussteller": {
+        "name": "aussteller",
+        "wert": "Classic Cars Lüthi GmbH",
+        "roh": "Classic Cars Lüthi GmbH",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "C",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 2,
+          "zitat": "Verkäufer: Classic Cars Lüthi GmbH",
+          "bbox": [
+            50.0,
+            75.7,
+            338.0,
+            88.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      }
+    }
+  },
+  {
+    "dokument": "C3_zertifikat_2012",
+    "backend": "regel",
+    "hinweise": [
+      "OCR, mittlere Erkennungssicherheit 93 % (gespeichertes OCR-Ergebnis, Tesseract hier nicht installiert)"
+    ],
+    "felder": {
+      "dokumenttyp": {
+        "name": "dokumenttyp",
+        "wert": "zertifikat",
+        "roh": "zertifikat",
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "A",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 2,
+          "zitat": "Certificate of Origin and Authenticity",
+          "bbox": [
+            141.0,
+            218.0,
+            772.0,
+            241.0
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": true
+      },
+      "fahrgestellnummer": {
+        "name": "fahrgestellnummer",
+        "wert": "NUMBER",
+        "roh": "number",
+        "konfidenz_modell": null,
+        "konfidenz": 0.36,
+        "evidenzgrad": "A",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 5,
+          "zitat": "Chassis number",
+          "bbox": [
+            141.0,
+            385.0,
+            521.0,
+            404.0
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [
+          "Fahrgestellnummer enthält keine Ziffer (vermutlich falsch erkannt)"
+        ],
+        "pruefen": true
+      },
+      "marke": {
+        "name": "marke",
+        "wert": "Jaguar",
+        "roh": "Jaguar",
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "A",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 3,
+          "zitat": "Jaguar",
+          "bbox": [
+            140.0,
+            301.0,
+            338.0,
+            323.0
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": true
+      },
+      "modell": {
+        "name": "modell",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [
+          "Pflichtfeld für diesen Dokumenttyp fehlt"
+        ],
+        "pruefen": true
+      },
+      "baujahr": {
+        "name": "baujahr",
+        "wert": 1965,
+        "roh": "1965",
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "A",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 6,
+          "zitat": "Year of manufacture: 1965",
+          "bbox": [
+            141.0,
+            426.0,
+            554.0,
+            445.0
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": true
+      },
+      "datum": {
+        "name": "datum",
+        "wert": "2012-03-05",
+        "roh": "2012-03-05",
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "A",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 8,
+          "zitat": "Issued: 5 March 2012",
+          "bbox": [
+            143.0,
+            551.0,
+            470.0,
+            569.0
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": true
+      },
+      "kilometerstand": {
+        "name": "kilometerstand",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": true
+      },
+      "einheit": {
+        "name": "einheit",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": true
+      },
+      "betrag": {
+        "name": "betrag",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": true
+      },
+      "waehrung": {
+        "name": "waehrung",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": true
+      },
+      "aussteller": {
+        "name": "aussteller",
+        "wert": "MARQUES CLASSIC REGISTRY",
+        "roh": "MARQUES CLASSIC REGISTRY",
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "A",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 1,
+          "zitat": "MARQUES CLASSIC REGISTRY",
+          "bbox": [
+            140.0,
+            177.0,
+            540.0,
+            197.0
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": true
+      }
+    }
+  },
+  {
+    "dokument": "D1_serviceheft_2001",
+    "backend": "regel",
+    "hinweise": [],
+    "felder": {
+      "dokumenttyp": {
+        "name": "dokumenttyp",
+        "wert": "serviceheft",
+        "roh": "serviceheft",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 1,
+          "zitat": "Service-Nachweis",
+          "bbox": [
+            50.0,
+            59.9,
+            146.0,
+            73.9
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "fahrgestellnummer": {
+        "name": "fahrgestellnummer",
+        "wert": "WBSAK0309J2195472",
+        "roh": "WBSAK0309J2195472",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 3,
+          "zitat": "FIN: WBSAK0309J2195472",
+          "bbox": [
+            50.0,
+            90.7,
+            182.0,
+            103.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "marke": {
+        "name": "marke",
+        "wert": "BMW",
+        "roh": "BMW",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 2,
+          "zitat": "BMW",
+          "bbox": [
+            50.0,
+            75.7,
+            242.0,
+            88.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "modell": {
+        "name": "modell",
+        "wert": "M3",
+        "roh": "M3",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 2,
+          "zitat": "M3",
+          "bbox": [
+            50.0,
+            75.7,
+            242.0,
+            88.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "baujahr": {
+        "name": "baujahr",
+        "wert": 1988,
+        "roh": "1988",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 2,
+          "zitat": "Erstzulassung 1988",
+          "bbox": [
+            50.0,
+            75.7,
+            242.0,
+            88.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "datum": {
+        "name": "datum",
+        "wert": "2001-10-09",
+        "roh": "2001-10-09",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 4,
+          "zitat": "Inspektion II durchgeführt am 09.10.2001",
+          "bbox": [
+            50.0,
+            120.7,
+            290.0,
+            133.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "kilometerstand": {
+        "name": "kilometerstand",
+        "wert": 152300,
+        "roh": "152'300",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 5,
+          "zitat": "km-Stand: 152'300",
+          "bbox": [
+            50.0,
+            135.7,
+            152.0,
+            148.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "einheit": {
+        "name": "einheit",
+        "wert": "km",
+        "roh": "km",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 5,
+          "zitat": "km-Stand: 152'300",
+          "bbox": [
+            50.0,
+            135.7,
+            152.0,
+            148.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "betrag": {
+        "name": "betrag",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "waehrung": {
+        "name": "waehrung",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "aussteller": {
+        "name": "aussteller",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [
+          "Pflichtfeld für diesen Dokumenttyp fehlt"
+        ],
+        "pruefen": true
+      }
+    }
+  },
+  {
+    "dokument": "D2_rechnung_2022",
+    "backend": "regel",
+    "hinweise": [],
+    "felder": {
+      "dokumenttyp": {
+        "name": "dokumenttyp",
+        "wert": "rechnung",
+        "roh": "rechnung",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 3,
+          "zitat": "Rechnung Nr. 22-0517   Datum: 28.02.2022",
+          "bbox": [
+            50.0,
+            90.7,
+            290.0,
+            103.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "fahrgestellnummer": {
+        "name": "fahrgestellnummer",
+        "wert": "WBSAK0309J2195427",
+        "roh": "WBSAK0309J2195427",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 5,
+          "zitat": "FIN: WBSAK0309J2195427",
+          "bbox": [
+            50.0,
+            135.7,
+            182.0,
+            148.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "marke": {
+        "name": "marke",
+        "wert": "BMW",
+        "roh": "BMW",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 4,
+          "zitat": "BMW",
+          "bbox": [
+            50.0,
+            120.7,
+            266.0,
+            133.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "modell": {
+        "name": "modell",
+        "wert": "M3",
+        "roh": "M3",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 4,
+          "zitat": "M3",
+          "bbox": [
+            50.0,
+            120.7,
+            266.0,
+            133.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "baujahr": {
+        "name": "baujahr",
+        "wert": 1988,
+        "roh": "1988",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 4,
+          "zitat": "Baujahr 1988",
+          "bbox": [
+            50.0,
+            120.7,
+            266.0,
+            133.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "datum": {
+        "name": "datum",
+        "wert": "2022-02-28",
+        "roh": "2022-02-28",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 3,
+          "zitat": "Rechnung Nr. 22-0517   Datum: 28.02.2022",
+          "bbox": [
+            50.0,
+            90.7,
+            290.0,
+            103.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "kilometerstand": {
+        "name": "kilometerstand",
+        "wert": 187450,
+        "roh": "187'450",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 6,
+          "zitat": "Kilometerstand: 187'450 km",
+          "bbox": [
+            50.0,
+            150.7,
+            206.0,
+            163.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "einheit": {
+        "name": "einheit",
+        "wert": "km",
+        "roh": "km",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 6,
+          "zitat": "Kilometerstand: 187'450 km",
+          "bbox": [
+            50.0,
+            150.7,
+            206.0,
+            163.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "betrag": {
+        "name": "betrag",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [
+          "Pflichtfeld für diesen Dokumenttyp fehlt"
+        ],
+        "pruefen": true
+      },
+      "waehrung": {
+        "name": "waehrung",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [
+          "Pflichtfeld für diesen Dokumenttyp fehlt"
+        ],
+        "pruefen": true
+      },
+      "aussteller": {
+        "name": "aussteller",
+        "wert": "Motorsport Technik Gerber GmbH",
+        "roh": "Motorsport Technik Gerber GmbH",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 1,
+          "zitat": "Motorsport Technik Gerber GmbH",
+          "bbox": [
+            50.0,
+            59.9,
+            230.0,
+            73.9
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      }
+    }
+  }
+]

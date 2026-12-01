@@ -1,0 +1,85 @@
+{
+ "hinweis": "OCR, mittlere Erkennungssicherheit 93 %",
+ "zeilen": [
+  {
+   "seite": 1,
+   "text": "MARQUES CLASSIC REGISTRY",
+   "bbox": [
+    140.0,
+    177.0,
+    540.0,
+    197.0
+   ]
+  },
+  {
+   "seite": 1,
+   "text": "Certificate of Origin and Authenticity",
+   "bbox": [
+    141.0,
+    218.0,
+    772.0,
+    241.0
+   ]
+  },
+  {
+   "seite": 1,
+   "text": "Make: Jaguar",
+   "bbox": [
+    140.0,
+    301.0,
+    338.0,
+    323.0
+   ]
+  },
+  {
+   "seite": 1,
+   "text": "Model: E-Type Series 1 4.2 Roadster",
+   "bbox": [
+    140.0,
+    343.0,
+    722.0,
+    365.0
+   ]
+  },
+  {
+   "seite": 1,
+   "text": "Chassis number: 1E10123",
+   "bbox": [
+    141.0,
+    385.0,
+    521.0,
+    404.0
+   ]
+  },
+  {
+   "seite": 1,
+   "text": "Year of manufacture: 1965",
+   "bbox": [
+    141.0,
+    426.0,
+    554.0,
+    445.0
+   ]
+  },
+  {
+   "seite": 1,
+   "text": "Original colour: Opalescent Silver Grey",
+   "bbox": [
+    141.0,
+    468.0,
+    788.0,
+    491.0
+   ]
+  },
+  {
+   "seite": 1,
+   "text": "Issued: 5 March 2012",
+   "bbox": [
+    143.0,
+    551.0,
+    470.0,
+    569.0
+   ]
+  }
+ ]
+}

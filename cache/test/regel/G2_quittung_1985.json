@@ -1,0 +1,60 @@
+{
+  "modell": "regex",
+  "felder": {
+    "dokumenttyp": {
+      "wert": "rechnung",
+      "zeile": 1,
+      "zitat": "Quittung"
+    },
+    "fahrgestellnummer": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "marke": {
+      "wert": "VW",
+      "zeile": 3,
+      "zitat": "VW"
+    },
+    "modell": {
+      "wert": "Käfer",
+      "zeile": 3,
+      "zitat": "Käfer"
+    },
+    "baujahr": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "datum": {
+      "wert": "1985-04-30",
+      "zeile": 6,
+      "zitat": "Esslingen, 30.04.1985"
+    },
+    "kilometerstand": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "einheit": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "betrag": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "waehrung": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "aussteller": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    }
+  }
+}

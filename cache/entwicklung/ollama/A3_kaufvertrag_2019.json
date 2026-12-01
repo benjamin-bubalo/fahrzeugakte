@@ -1,0 +1,71 @@
+{
+  "modell": "qwen2.5:7b",
+  "felder": {
+    "dokumenttyp": {
+      "wert": "kaufvertrag",
+      "zeile": 1,
+      "zitat": "KAUFVERTRAG FÜR EIN OCCASIONSFAHRZEUG",
+      "konfidenz": 1
+    },
+    "fahrgestellnummer": {
+      "wert": "911 210 0456",
+      "zeile": 6,
+      "zitat": "Chassis-Nr.: 911 210 0456",
+      "konfidenz": 1
+    },
+    "marke": {
+      "wert": "Porsche",
+      "zeile": 4,
+      "zitat": "Marke/Typ: Porsche 911 T 2.4 Coupé",
+      "konfidenz": 1
+    },
+    "modell": {
+      "wert": "911 T 2.4 Coupé",
+      "zeile": 4,
+      "zitat": "Marke/Typ: Porsche 911 T 2.4 Coupé",
+      "konfidenz": 1
+    },
+    "baujahr": {
+      "wert": 1972,
+      "zeile": 5,
+      "zitat": "Erste Inverkehrsetzung: 1972",
+      "konfidenz": 1
+    },
+    "datum": {
+      "wert": "2019-09-03",
+      "zeile": 10,
+      "zitat": "Ort, Datum: Rapperswil, 3. September 2019",
+      "konfidenz": 1
+    },
+    "kilometerstand": {
+      "wert": 112000,
+      "zeile": 7,
+      "zitat": "Kilometerstand: ca. 112'000 km laut Verkäufer, nicht überprüft",
+      "konfidenz": 0.8
+    },
+    "einheit": {
+      "wert": "km",
+      "zeile": 7,
+      "zitat": "Kilometerstand: ca. 112'000 km laut Verkäufer, nicht überprüft",
+      "konfidenz": 1
+    },
+    "betrag": {
+      "wert": 128000,
+      "zeile": 8,
+      "zitat": "Kaufpreis: CHF 128'000.–",
+      "konfidenz": 1
+    },
+    "waehrung": {
+      "wert": "CHF",
+      "zeile": 8,
+      "zitat": "Kaufpreis: CHF 128'000.–",
+      "konfidenz": 1
+    },
+    "aussteller": {
+      "wert": null,
+      "zeile": null,
+      "zitat": "",
+      "konfidenz": 0
+    }
+  }
+}

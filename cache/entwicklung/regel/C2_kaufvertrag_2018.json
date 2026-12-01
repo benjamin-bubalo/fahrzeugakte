@@ -1,0 +1,60 @@
+{
+  "modell": "regex",
+  "felder": {
+    "dokumenttyp": {
+      "wert": "kaufvertrag",
+      "zeile": 1,
+      "zitat": "Kaufvertrag"
+    },
+    "fahrgestellnummer": {
+      "wert": "nummer",
+      "zeile": 5,
+      "zitat": "Chassisnummer"
+    },
+    "marke": {
+      "wert": "Jaguar",
+      "zeile": 4,
+      "zitat": "Jaguar"
+    },
+    "modell": {
+      "wert": "E-Type Roadster 4.2",
+      "zeile": 4,
+      "zitat": "E-Type Roadster 4.2"
+    },
+    "baujahr": {
+      "wert": "1965",
+      "zeile": 4,
+      "zitat": "Jahrgang 1965"
+    },
+    "datum": {
+      "wert": "2018-06-21",
+      "zeile": 8,
+      "zitat": "Pfäffikon SZ, 21.06.2018"
+    },
+    "kilometerstand": {
+      "wert": "61'580",
+      "zeile": 6,
+      "zitat": "Tachostand: 61'580 Meilen"
+    },
+    "einheit": {
+      "wert": "mi",
+      "zeile": 6,
+      "zitat": "Tachostand: 61'580 Meilen"
+    },
+    "betrag": {
+      "wert": "165'000.",
+      "zeile": 7,
+      "zitat": "Kaufpreis: CHF 165'000."
+    },
+    "waehrung": {
+      "wert": "CHF",
+      "zeile": 7,
+      "zitat": "CHF"
+    },
+    "aussteller": {
+      "wert": "Classic Cars Lüthi GmbH",
+      "zeile": 2,
+      "zitat": "Verkäufer: Classic Cars Lüthi GmbH"
+    }
+  }
+}

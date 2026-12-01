@@ -1,0 +1,60 @@
+{
+  "modell": "regex",
+  "felder": {
+    "dokumenttyp": {
+      "wert": "zertifikat",
+      "zeile": 1,
+      "zitat": "Klassik-Expertise Huber GmbH"
+    },
+    "fahrgestellnummer": {
+      "wert": "113044-12-004567",
+      "zeile": 7,
+      "zitat": "Fahrgestellnummer: 113044-12-004567"
+    },
+    "marke": {
+      "wert": "Mercedes-Benz",
+      "zeile": 4,
+      "zitat": "Mercedes-Benz"
+    },
+    "modell": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "baujahr": {
+      "wert": "1969",
+      "zeile": 6,
+      "zitat": "Baujahr: 1969"
+    },
+    "datum": {
+      "wert": "2015-06-11",
+      "zeile": 10,
+      "zitat": "Ausgestellt in Stuttgart am 11.06.2015"
+    },
+    "kilometerstand": {
+      "wert": "143'500",
+      "zeile": 9,
+      "zitat": "Kilometerstand: 143'500 km"
+    },
+    "einheit": {
+      "wert": "km",
+      "zeile": 9,
+      "zitat": "Kilometerstand: 143'500 km"
+    },
+    "betrag": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "waehrung": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "aussteller": {
+      "wert": "Klassik",
+      "zeile": 1,
+      "zitat": "Klassik-Expertise Huber GmbH"
+    }
+  }
+}

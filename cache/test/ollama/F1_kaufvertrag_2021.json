@@ -1,0 +1,71 @@
+{
+  "modell": "qwen2.5:7b",
+  "felder": {
+    "dokumenttyp": {
+      "wert": "kaufvertrag",
+      "zeile": 1,
+      "zitat": "Kaufvertrag zwischen Privatpersonen",
+      "konfidenz": 1
+    },
+    "fahrgestellnummer": {
+      "wert": "AR 601234",
+      "zeile": 5,
+      "zitat": "Fahrgestellnummer: AR 601234",
+      "konfidenz": 1
+    },
+    "marke": {
+      "wert": "Alfa Romeo",
+      "zeile": 4,
+      "zitat": "Fahrzeug: Alfa Romeo Giulia Sprint GT, Jg. 1965",
+      "konfidenz": 1
+    },
+    "modell": {
+      "wert": "Giulia Sprint GT",
+      "zeile": 4,
+      "zitat": "Fahrzeug: Alfa Romeo Giulia Sprint GT, Jg. 1965",
+      "konfidenz": 1
+    },
+    "baujahr": {
+      "wert": 1965,
+      "zeile": 4,
+      "zitat": "Fahrzeug: Alfa Romeo Giulia Sprint GT, Jg. 1965",
+      "konfidenz": 1
+    },
+    "datum": {
+      "wert": "2021-05-16",
+      "zeile": 8,
+      "zitat": "Wädenswil, den 16.05.2021",
+      "konfidenz": 1
+    },
+    "kilometerstand": {
+      "wert": 74000,
+      "zeile": 6,
+      "zitat": "Laufleistung: ca. 74 000 km (Angabe der Verkäuferin)",
+      "konfidenz": 1
+    },
+    "einheit": {
+      "wert": "km",
+      "zeile": 6,
+      "zitat": "Laufleistung: ca. 74 000 km (Angabe der Verkäuferin)",
+      "konfidenz": 1
+    },
+    "betrag": {
+      "wert": 58500,
+      "zeile": 7,
+      "zitat": "Preis: CHF 58 500.00, bar bezahlt",
+      "konfidenz": 1
+    },
+    "waehrung": {
+      "wert": "CHF",
+      "zeile": 7,
+      "zitat": "Preis: CHF 58 500.00, bar bezahlt",
+      "konfidenz": 1
+    },
+    "aussteller": {
+      "wert": null,
+      "zeile": null,
+      "zitat": "",
+      "konfidenz": 0
+    }
+  }
+}

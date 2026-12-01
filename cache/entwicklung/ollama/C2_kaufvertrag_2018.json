@@ -1,0 +1,71 @@
+{
+  "modell": "qwen2.5:7b",
+  "felder": {
+    "dokumenttyp": {
+      "wert": "kaufvertrag",
+      "zeile": 1,
+      "zitat": "Kaufvertrag",
+      "konfidenz": 1
+    },
+    "fahrgestellnummer": {
+      "wert": "1E10123",
+      "zeile": 5,
+      "zitat": "Chassisnummer: 1E10123",
+      "konfidenz": 1
+    },
+    "marke": {
+      "wert": "Jaguar",
+      "zeile": 4,
+      "zitat": "Fahrzeug: Jaguar E-Type Roadster 4.2, Jahrgang 1965",
+      "konfidenz": 1
+    },
+    "modell": {
+      "wert": "E-Type Roadster 4.2",
+      "zeile": 4,
+      "zitat": "Fahrzeug: Jaguar E-Type Roadster 4.2, Jahrgang 1965",
+      "konfidenz": 1
+    },
+    "baujahr": {
+      "wert": 1965,
+      "zeile": 4,
+      "zitat": "Fahrzeug: Jaguar E-Type Roadster 4.2, Jahrgang 1965",
+      "konfidenz": 1
+    },
+    "datum": {
+      "wert": "21.06.2018",
+      "zeile": 8,
+      "zitat": "Pfäffikon SZ, 21.06.2018",
+      "konfidenz": 1
+    },
+    "kilometerstand": {
+      "wert": 61580,
+      "zeile": 6,
+      "zitat": "Tachostand: 61'580 Meilen (Tacho in Meilen)",
+      "konfidenz": 1
+    },
+    "einheit": {
+      "wert": "mi",
+      "zeile": 6,
+      "zitat": "Tachostand: 61'580 Meilen (Tacho in Meilen)",
+      "konfidenz": 1
+    },
+    "betrag": {
+      "wert": 165000,
+      "zeile": 7,
+      "zitat": "Kaufpreis: CHF 165'000.- inkl. Verzollung",
+      "konfidenz": 1
+    },
+    "waehrung": {
+      "wert": "CHF",
+      "zeile": 7,
+      "zitat": "Kaufpreis: CHF 165'000.- inkl. Verzollung",
+      "konfidenz": 1
+    },
+    "aussteller": {
+      "wert": null,
+      "zeile": null,
+      "zitat": "",
+      "konfidenz": 0
+    }
+  }
+}

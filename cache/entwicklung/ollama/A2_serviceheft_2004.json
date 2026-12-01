@@ -1,0 +1,53 @@
+{
+  "modell": "qwen2.5:7b",
+  "felder": {
+    "dokumenttyp": {
+      "wert": "serviceheft",
+      "zeile": 1,
+      "zitat": "SERVICEHEFT - Wartungsnachweis",
+      "konfidenz": 1
+    },
+    "marke": {
+      "wert": "Porsche",
+      "zeile": 2,
+      "zitat": "Porsche 911. T 2.4",
+      "konfidenz": 1
+    },
+    "modell": {
+      "wert": "911 T 2.4",
+      "zeile": 2,
+      "zitat": "Porsche 911. T 2.4",
+      "konfidenz": 1
+    },
+    "fahrgestellnummer": {
+      "wert": "9112100456",
+      "zeile": 3,
+      "zitat": "Fahrgestellnummer: 9112100456",
+      "konfidenz": 1
+    },
+    "datum": {
+      "wert": "22.05.2004",
+      "zeile": 4,
+      "zitat": "Datum: 22.05.2004",
+      "konfidenz": 1
+    },
+    "kilometerstand": {
+      "wert": 97650,
+      "zeile": 5,
+      "zitat": "Kilometerstand: 97'650. km",
+      "konfidenz": 1
+    },
+    "einheit": {
+      "wert": "km",
+      "zeile": 5,
+      "zitat": "Kilometerstand: 97'650. km",
+      "konfidenz": 1
+    },
+    "aussteller": {
+      "wert": "Sportwagen Service Brunner",
+      "zeile": 8,
+      "zitat": "Stempel: Sportwagen Service Brunner, Uster",
+      "konfidenz": 1
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "modell": "regex",
+  "felder": {
+    "dokumenttyp": {
+      "wert": "zertifikat",
+      "zeile": 1,
+      "zitat": "Expertises Automobiles Romandes Sàrl"
+    },
+    "fahrgestellnummer": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "marke": {
+      "wert": "Ferrari",
+      "zeile": 3,
+      "zitat": "Ferrari"
+    },
+    "modell": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "baujahr": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "datum": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "kilometerstand": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "einheit": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "betrag": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "waehrung": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "aussteller": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    }
+  }
+}

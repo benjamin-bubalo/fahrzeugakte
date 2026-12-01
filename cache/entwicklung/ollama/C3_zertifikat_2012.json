@@ -1,0 +1,49 @@
+{
+  "modell": "qwen2.5:7b",
+  "felder": {
+    "dokumenttyp": {
+      "wert": "zertifikat",
+      "zeile": 1,
+      "zitat": "MARQUES CLASSIC REGISTRY",
+      "konfidenz": 1
+    },
+    "marke": {
+      "wert": "Jaguar",
+      "zeile": 4,
+      "zitat": "Make: Jaguar",
+      "konfidenz": 1
+    },
+    "modell": {
+      "wert": "E-Type Series 1 4.2 Roadster",
+      "zeile": 4,
+      "zitat": "Model: E-Type Series 1 4.2 Roadster",
+      "konfidenz": 1
+    },
+    "fahrgestellnummer": {
+      "wert": "1E10123",
+      "zeile": 5,
+      "zitat": "Chassis number: 1E10123",
+      "konfidenz": 1
+    },
+    "baujahr": {
+      "wert": 1965,
+      "zeile": 6,
+      "zitat": "Year of manufacture: 1965",
+      "konfidenz": 1
+    },
+    "datum": {
+      "wert": "2012-03-05",
+      "zeile": 8,
+      "zitat": "Issued: 5 March 2012",
+      "konfidenz": 1
+    },
+    "aussteller": {
+      "wert": "MARQUES CLASSIC REGISTRY",
+      "zeile": 1,
+      "zitat": "MARQUES CLASSIC REGISTRY",
+      "konfidenz": 1
+    }
+  },
+  "wiederholt": true,
+  "unvollstaendig": true
+}

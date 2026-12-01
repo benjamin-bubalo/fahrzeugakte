@@ -1,0 +1,156 @@
+{
+  "hauptmodell": {
+    "anzahl": 209,
+    "median_abweichung": 0.1422807882202226,
+    "mittlere_abweichung": 0.16325150248181944,
+    "anteil_innerhalb_10": 0.4019138755980861,
+    "verzerrung": 0.004942405245874415,
+    "basislinie_median_abweichung": 0.2715460663566307,
+    "intervall_abdeckung": 0.8277511961722488,
+    "intervall_mittlere_breite": 0.6158252899895628
+  },
+  "ohne_vorverkauf": {
+    "anzahl": 209,
+    "median_abweichung": 0.15065971926363975,
+    "mittlere_abweichung": 0.169149415855634,
+    "anteil_innerhalb_10": 0.41148325358851673,
+    "verzerrung": -0.0024036812386013517,
+    "basislinie_median_abweichung": 0.2715460663566307,
+    "intervall_abdeckung": 0.8373205741626795,
+    "intervall_mittlere_breite": 0.6702096011439977
+  },
+  "leck_vorverkauf_aus_zukunft": {
+    "anzahl": 209,
+    "median_abweichung": 0.13427313635108318,
+    "mittlere_abweichung": 0.16692967126629715,
+    "anteil_innerhalb_10": 0.4019138755980861,
+    "verzerrung": 0.013727154941831854,
+    "basislinie_median_abweichung": 0.2715460663566307,
+    "intervall_abdeckung": 0.8181818181818182,
+    "intervall_mittlere_breite": 0.6329134456849755
+  },
+  "leck_zufallssplit": {
+    "anzahl": 209,
+    "median_abweichung": 0.11753092236783846,
+    "mittlere_abweichung": 0.14482408420434212,
+    "anteil_innerhalb_10": 0.41626794258373206,
+    "verzerrung": 0.0016888671235362196,
+    "basislinie_median_abweichung": null,
+    "intervall_abdeckung": null,
+    "intervall_mittlere_breite": null
+  },
+  "je_segment": {
+    "alfa_giulia": {
+      "anzahl": 38,
+      "median_abweichung": 0.12316967307782356,
+      "mittlere_abweichung": 0.1620994128751587,
+      "anteil_innerhalb_10": 0.39473684210526316,
+      "verzerrung": -0.005934963160978801,
+      "basislinie_median_abweichung": 0.21717199272948473,
+      "intervall_abdeckung": 0.8157894736842105,
+      "intervall_mittlere_breite": 0.6231552017706493
+    },
+    "bmw_m3e30": {
+      "anzahl": 36,
+      "median_abweichung": 0.1257856290650739,
+      "mittlere_abweichung": 0.15569658448963092,
+      "anteil_innerhalb_10": 0.3888888888888889,
+      "verzerrung": 0.004813951502281921,
+      "basislinie_median_abweichung": 0.2728326224153901,
+      "intervall_abdeckung": 0.8333333333333334,
+      "intervall_mittlere_breite": 0.6193844125976122
+    },
+    "ferrari_308gtb": {
+      "anzahl": 29,
+      "median_abweichung": 0.12808224316543737,
+      "mittlere_abweichung": 0.15850182136286764,
+      "anteil_innerhalb_10": 0.41379310344827586,
+      "verzerrung": 0.03290885353017714,
+      "basislinie_median_abweichung": 0.37395567951318454,
+      "intervall_abdeckung": 0.7931034482758621,
+      "intervall_mittlere_breite": 0.6291103800331238
+    },
+    "jaguar_etype": {
+      "anzahl": 22,
+      "median_abweichung": 0.17528857739028103,
+      "mittlere_abweichung": 0.19398665173586313,
+      "anteil_innerhalb_10": 0.36363636363636365,
+      "verzerrung": 0.028967556861457466,
+      "basislinie_median_abweichung": 0.31605600539811063,
+      "intervall_abdeckung": 0.7272727272727273,
+      "intervall_mittlere_breite": 0.5815058907728343
+    },
+    "mb_280sl": {
+      "anzahl": 32,
+      "median_abweichung": 0.12870540332965108,
+      "mittlere_abweichung": 0.13472306695142483,
+      "anteil_innerhalb_10": 0.46875,
+      "verzerrung": -0.00957363232336117,
+      "basislinie_median_abweichung": 0.2816734874726856,
+      "intervall_abdeckung": 0.96875,
+      "intervall_mittlere_breite": 0.6209048315279646
+    },
+    "porsche_911t": {
+      "anzahl": 30,
+      "median_abweichung": 0.15674165656253175,
+      "mittlere_abweichung": 0.17059159141502203,
+      "anteil_innerhalb_10": 0.4,
+      "verzerrung": -0.01810999534491531,
+      "basislinie_median_abweichung": 0.24311730921503172,
+      "intervall_abdeckung": 0.8,
+      "intervall_mittlere_breite": 0.5952475930376935
+    },
+    "vw_kaefer": {
+      "anzahl": 22,
+      "median_abweichung": 0.14654647252664293,
+      "mittlere_abweichung": 0.18461655660041407,
+      "anteil_innerhalb_10": 0.36363636363636365,
+      "verzerrung": 0.002408028088546399,
+      "basislinie_median_abweichung": 0.2432735432122583,
+      "intervall_abdeckung": 0.8181818181818182,
+      "intervall_mittlere_breite": 0.6348198213196039
+    }
+  },
+  "je_jahr": {
+    "2023": {
+      "anzahl": 58,
+      "median_abweichung": 0.17148634913693417,
+      "mittlere_abweichung": 0.18693194958821166,
+      "anteil_innerhalb_10": 0.27586206896551724,
+      "verzerrung": 0.0386163802454661,
+      "basislinie_median_abweichung": 0.2678127002765968,
+      "intervall_abdeckung": 0.8793103448275862,
+      "intervall_mittlere_breite": 0.7427574374601149
+    },
+    "2024": {
+      "anzahl": 61,
+      "median_abweichung": 0.15631755318725127,
+      "mittlere_abweichung": 0.16883334157660854,
+      "anteil_innerhalb_10": 0.3770491803278688,
+      "verzerrung": -0.0018511276187319625,
+      "basislinie_median_abweichung": 0.2999482401656316,
+      "intervall_abdeckung": 0.8032786885245902,
+      "intervall_mittlere_breite": 0.591472288867732
+    },
+    "2025": {
+      "anzahl": 44,
+      "median_abweichung": 0.1187903186938204,
+      "mittlere_abweichung": 0.14562283868950474,
+      "anteil_innerhalb_10": 0.4318181818181818,
+      "verzerrung": 0.02055359032985482,
+      "basislinie_median_abweichung": 0.20709770180960468,
+      "intervall_abdeckung": 0.8863636363636364,
+      "intervall_mittlere_breite": 0.5772024890174957
+    },
+    "2026": {
+      "anzahl": 46,
+      "median_abweichung": 0.08598199886319147,
+      "mittlere_abweichung": 0.1428537435667968,
+      "anteil_innerhalb_10": 0.5652173913043478,
+      "verzerrung": -0.008000450832368111,
+      "basislinie_median_abweichung": 0.37195775719617763,
+      "intervall_abdeckung": 0.7391304347826086,
+      "intervall_mittlere_breite": 0.5250181542919673
+    }
+  }
+}

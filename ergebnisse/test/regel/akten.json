@@ -1,0 +1,99 @@
+{
+  "akten": [
+    {
+      "fahrgestellnummer": "F106AB24567",
+      "stammdaten": {
+        "marke": {
+          "wert": "Ferrari",
+          "quelle": "E1_fattura_2009",
+          "evidenz": "Originalbeleg Werkstatt oder Händler",
+          "belegt_durch": 1
+        },
+        "modell": {
+          "wert": "308 GTB",
+          "quelle": "E1_fattura_2009",
+          "evidenz": "Originalbeleg Werkstatt oder Händler",
+          "belegt_durch": 1
+        },
+        "baujahr": null
+      },
+      "dokumente": [
+        "E1_fattura_2009"
+      ],
+      "duplikate": [],
+      "km_historie": [],
+      "konflikte": [],
+      "pruefpunkte": []
+    },
+    {
+      "fahrgestellnummer": "AR601234",
+      "stammdaten": {
+        "marke": {
+          "wert": "Alfa Romeo",
+          "quelle": "F2_serviceheft_2023",
+          "evidenz": "Originalbeleg Werkstatt oder Händler",
+          "belegt_durch": 2
+        },
+        "modell": {
+          "wert": "Giulia Sprint GT",
+          "quelle": "F2_serviceheft_2023",
+          "evidenz": "Originalbeleg Werkstatt oder Händler",
+          "belegt_durch": 2
+        },
+        "baujahr": null
+      },
+      "dokumente": [
+        "F1_kaufvertrag_2021",
+        "F2_serviceheft_2023"
+      ],
+      "duplikate": [],
+      "km_historie": [],
+      "konflikte": [],
+      "pruefpunkte": []
+    },
+    {
+      "fahrgestellnummer": "5712345",
+      "stammdaten": {
+        "marke": {
+          "wert": "Volkswagen",
+          "quelle": "G1_rechnung_1979",
+          "evidenz": "Originalbeleg Werkstatt oder Händler",
+          "belegt_durch": 1
+        },
+        "modell": {
+          "wert": "Käfer 1200",
+          "quelle": "G1_rechnung_1979",
+          "evidenz": "Originalbeleg Werkstatt oder Händler",
+          "belegt_durch": 1
+        },
+        "baujahr": {
+          "wert": 1963,
+          "quelle": "G1_rechnung_1979",
+          "evidenz": "Originalbeleg Werkstatt oder Händler",
+          "belegt_durch": 1
+        }
+      },
+      "dokumente": [
+        "G1_rechnung_1979"
+      ],
+      "duplikate": [],
+      "km_historie": [],
+      "konflikte": [],
+      "pruefpunkte": []
+    }
+  ],
+  "nicht_zugeordnet": [
+    {
+      "typ": "ohne_fgnr",
+      "dokument": "E2_certificat_2010",
+      "fahrzeug": null,
+      "text": "Keine Fahrgestellnummer erkannt – Zuordnung manuell nötig"
+    },
+    {
+      "typ": "ohne_fgnr",
+      "dokument": "G2_quittung_1985",
+      "fahrzeug": null,
+      "text": "Keine Fahrgestellnummer erkannt – Zuordnung manuell nötig"
+    }
+  ]
+}

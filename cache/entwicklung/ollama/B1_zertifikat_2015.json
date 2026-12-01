@@ -1,0 +1,71 @@
+{
+  "modell": "qwen2.5:7b",
+  "felder": {
+    "dokumenttyp": {
+      "wert": "zertifikat",
+      "zeile": 2,
+      "zitat": "ECHTHEITSZERTIFIKAT Nr. KEH-2015-0877",
+      "konfidenz": 1
+    },
+    "fahrgestellnummer": {
+      "wert": "113044-12-004567",
+      "zeile": 7,
+      "zitat": "Fahrgestellnummer: 113044-12-004567",
+      "konfidenz": 1
+    },
+    "marke": {
+      "wert": "Mercedes-Benz",
+      "zeile": 4,
+      "zitat": "Hersteller: Mercedes-Benz",
+      "konfidenz": 1
+    },
+    "modell": {
+      "wert": "280 SL (Baureihe W113)",
+      "zeile": 5,
+      "zitat": "Modell: 280 SL (Baureihe W113)",
+      "konfidenz": 1
+    },
+    "baujahr": {
+      "wert": 1969,
+      "zeile": 6,
+      "zitat": "Baujahr: 1969",
+      "konfidenz": 1
+    },
+    "datum": {
+      "wert": "2015-06-11",
+      "zeile": 10,
+      "zitat": "Ausgestellt in Stuttgart am 11.06.2015",
+      "konfidenz": 1
+    },
+    "kilometerstand": {
+      "wert": 143500,
+      "zeile": 9,
+      "zitat": "Abgelesener Kilometerstand: 143'500 km",
+      "konfidenz": 1
+    },
+    "einheit": {
+      "wert": "km",
+      "zeile": 9,
+      "zitat": "Abgelesener Kilometerstand: 143'500 km",
+      "konfidenz": 1
+    },
+    "betrag": {
+      "wert": null,
+      "zeile": null,
+      "zitat": "",
+      "konfidenz": 0
+    },
+    "waehrung": {
+      "wert": null,
+      "zeile": null,
+      "zitat": "",
+      "konfidenz": 0
+    },
+    "aussteller": {
+      "wert": "Klassik-Expertise Huber GmbH",
+      "zeile": 1,
+      "zitat": "Klassik-Expertise Huber GmbH",
+      "konfidenz": 1
+    }
+  }
+}

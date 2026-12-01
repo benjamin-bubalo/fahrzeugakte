@@ -1,0 +1,19 @@
+﻿dokument;feld;wert;konfidenz;seite;zeile;zitat;grund
+E1_fattura_2009;datum;2009-03-12;0.5;1;4;Lugano, 12 marzo 2009;Wert steht nicht in der belegten Zeile
+E2_certificat_2010;datum;2010-11-04;0.5;1;8;Genève, le 4 novembre 2010;Wert steht nicht in der belegten Zeile
+E2_certificat_2010;kilometerstand;41200;0.5;1;7;Kilométrage relevé : 41 200 km;Wert steht nicht in der belegten Zeile
+E2_certificat_2010;aussteller;;0.8;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+F1_kaufvertrag_2021;kilometerstand;74000;0.5;1;6;Laufleistung: ca. 74 000 km (Angabe der Verkäuferin);Wert steht nicht in der belegten Zeile
+F1_kaufvertrag_2021;betrag;58500.0;0.5;1;7;Preis: CHF 58 500.00, bar bezahlt;Wert steht nicht in der belegten Zeile
+F1_kaufvertrag_2021;aussteller;;0.0;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+F2_serviceheft_2023;baujahr;;0.72;;;;Konfidenz unter Schwelle
+F2_serviceheft_2023;betrag;;0.72;;;;Konfidenz unter Schwelle
+F2_serviceheft_2023;waehrung;;0.72;;;;Konfidenz unter Schwelle
+G1_rechnung_1979;kilometerstand;121450;0.5;1;6;km 121 450;Wert steht nicht in der belegten Zeile
+G2_quittung_1985;dokumenttyp;;0.0;;;;"Pflichtfeld für diesen Dokumenttyp fehlt; Dokumenttyp nicht erkannt"
+G2_quittung_1985;fahrgestellnummer;;0.0;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+G2_quittung_1985;baujahr;;0.0;;;;Konfidenz unter Schwelle
+G2_quittung_1985;kilometerstand;;0.0;;;;Konfidenz unter Schwelle
+G2_quittung_1985;einheit;;0.0;;;;Konfidenz unter Schwelle
+G2_quittung_1985;aussteller;;0.0;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+G2_quittung_1985;ohne_fgnr;;;;;;Keine Fahrgestellnummer erkannt – Zuordnung manuell nötig

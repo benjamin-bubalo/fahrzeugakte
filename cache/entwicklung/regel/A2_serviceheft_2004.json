@@ -1,0 +1,60 @@
+{
+  "modell": "regex",
+  "felder": {
+    "dokumenttyp": {
+      "wert": "serviceheft",
+      "zeile": 1,
+      "zitat": "SERVICEHEFT - Wartungsnachweis"
+    },
+    "fahrgestellnummer": {
+      "wert": "9112100456",
+      "zeile": 3,
+      "zitat": "Fahrgestellnummer: 9112100456"
+    },
+    "marke": {
+      "wert": "Porsche",
+      "zeile": 2,
+      "zitat": "Porsche"
+    },
+    "modell": {
+      "wert": "911. T 2.4",
+      "zeile": 2,
+      "zitat": "911. T 2.4"
+    },
+    "baujahr": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "datum": {
+      "wert": "2004-05-22",
+      "zeile": 4,
+      "zitat": "Datum: 22.05.2004"
+    },
+    "kilometerstand": {
+      "wert": "97'650.",
+      "zeile": 5,
+      "zitat": "Kilometerstand: 97'650. km"
+    },
+    "einheit": {
+      "wert": "km",
+      "zeile": 5,
+      "zitat": "Kilometerstand: 97'650. km"
+    },
+    "betrag": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "waehrung": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "aussteller": {
+      "wert": "Sportwagen Service Brunner",
+      "zeile": 8,
+      "zitat": "Stempel: Sportwagen Service Brunner"
+    }
+  }
+}

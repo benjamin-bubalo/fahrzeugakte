@@ -1,0 +1,60 @@
+{
+  "modell": "regex",
+  "felder": {
+    "dokumenttyp": {
+      "wert": "rechnung",
+      "zeile": 3,
+      "zitat": "Rechnung vom 21.09.1979"
+    },
+    "fahrgestellnummer": {
+      "wert": "5 712 345",
+      "zeile": 5,
+      "zitat": "Fahrgestell-Nr. 5 712 345"
+    },
+    "marke": {
+      "wert": "VW",
+      "zeile": 4,
+      "zitat": "VW"
+    },
+    "modell": {
+      "wert": "Käfer 1200",
+      "zeile": 4,
+      "zitat": "Käfer 1200"
+    },
+    "baujahr": {
+      "wert": "1963",
+      "zeile": 4,
+      "zitat": "Baujahr 1963"
+    },
+    "datum": {
+      "wert": "1979-09-21",
+      "zeile": 3,
+      "zitat": "Rechnung vom 21.09.1979"
+    },
+    "kilometerstand": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "einheit": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "betrag": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "waehrung": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "aussteller": {
+      "wert": "Kfz",
+      "zeile": 1,
+      "zitat": "Kfz-Meisterbetrieb Hans Brenner"
+    }
+  }
+}

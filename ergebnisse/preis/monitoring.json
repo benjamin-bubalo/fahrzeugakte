@@ -1,0 +1,38 @@
+{
+  "referenz": "2024-05-03 bis 2026-05-02 (99 Verkäufe)",
+  "aktuell": "2026-05-03 bis 2026-10-30 (25 Verkäufe)",
+  "psi": {
+    "zustand": 1.259,
+    "segmentmix": 0.265,
+    "laufleistung": 0.05
+  },
+  "zustand_anteile": {
+    "referenz": {
+      "1": 0.18,
+      "2": 0.44,
+      "3": 0.27,
+      "4": 0.1
+    },
+    "aktuell": {
+      "1": 0.12,
+      "2": 0.12,
+      "3": 0.2,
+      "4": 0.56
+    }
+  },
+  "quote_unverkauft": {
+    "referenz": 0.16129032258064516,
+    "aktuell": 0.16129032258064516
+  },
+  "fehler": {
+    "median_abweichung_referenz": 0.12565189233782403,
+    "median_abweichung_aktuell": 0.077624444413538,
+    "verzerrung_aktuell": 0.004972381560197636,
+    "abdeckung_aktuell": 0.72
+  },
+  "meldungen": [
+    "ALARM: deutliche Verschiebung bei zustand (PSI 1.26)",
+    "ALARM: deutliche Verschiebung bei segmentmix (PSI 0.26)",
+    "Hinweis: nur 25 Verkäufe im aktuellen Fenster – der PSI ist bei kleinen Stichproben unsicher, einzelne Signale können Zufall sein"
+  ]
+}

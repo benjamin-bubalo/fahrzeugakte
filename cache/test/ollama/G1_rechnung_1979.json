@@ -1,0 +1,71 @@
+{
+  "modell": "qwen2.5:7b",
+  "felder": {
+    "dokumenttyp": {
+      "wert": "rechnung",
+      "zeile": 3,
+      "zitat": "Rechnung vom 21.09.1979",
+      "konfidenz": 1
+    },
+    "fahrgestellnummer": {
+      "wert": "5 712 345",
+      "zeile": 5,
+      "zitat": "Fahrgestell-Nr. 5 712 345",
+      "konfidenz": 1
+    },
+    "marke": {
+      "wert": "VW",
+      "zeile": 4,
+      "zitat": "VW Käfer 1200",
+      "konfidenz": 1
+    },
+    "modell": {
+      "wert": "Käfer 1200",
+      "zeile": 4,
+      "zitat": "VW Käfer 1200",
+      "konfidenz": 1
+    },
+    "baujahr": {
+      "wert": 1963,
+      "zeile": 4,
+      "zitat": "Baujahr 1963",
+      "konfidenz": 1
+    },
+    "datum": {
+      "wert": "1979-09-21",
+      "zeile": 3,
+      "zitat": "Rechnung vom 21.09.1979",
+      "konfidenz": 1
+    },
+    "kilometerstand": {
+      "wert": 121450,
+      "zeile": 6,
+      "zitat": "km 121 450",
+      "konfidenz": 1
+    },
+    "einheit": {
+      "wert": "km",
+      "zeile": 6,
+      "zitat": "km 121 450",
+      "konfidenz": 1
+    },
+    "betrag": {
+      "wert": 300.16,
+      "zeile": 9,
+      "zitat": "Endbetrag                             DM 300,16",
+      "konfidenz": 1
+    },
+    "waehrung": {
+      "wert": "DM",
+      "zeile": 9,
+      "zitat": "Endbetrag                             DM 300,16",
+      "konfidenz": 1
+    },
+    "aussteller": {
+      "wert": "Kfz-Meisterbetrieb Hans Brenner",
+      "zeile": 1,
+      "zitat": "Kfz-Meisterbetrieb Hans Brenner",
+      "konfidenz": 1
+    }
+  }
+}

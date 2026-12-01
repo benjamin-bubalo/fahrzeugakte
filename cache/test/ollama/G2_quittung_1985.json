@@ -1,0 +1,72 @@
+{
+  "modell": "qwen2.5:7b",
+  "felder": {
+    "dokumenttyp": {
+      "wert": null,
+      "zeile": null,
+      "zitat": "",
+      "konfidenz": 0
+    },
+    "fahrgestellnummer": {
+      "wert": null,
+      "zeile": null,
+      "zitat": "",
+      "konfidenz": 0
+    },
+    "marke": {
+      "wert": "VW",
+      "zeile": 3,
+      "zitat": "VW Käfer",
+      "konfidenz": 1
+    },
+    "modell": {
+      "wert": "Käfer",
+      "zeile": 3,
+      "zitat": "VW Käfer",
+      "konfidenz": 1
+    },
+    "baujahr": {
+      "wert": null,
+      "zeile": null,
+      "zitat": "",
+      "konfidenz": 0
+    },
+    "datum": {
+      "wert": "1985-04-30",
+      "zeile": 6,
+      "zitat": "Esslingen, 30.04.1985",
+      "konfidenz": 1
+    },
+    "kilometerstand": {
+      "wert": null,
+      "zeile": null,
+      "zitat": "",
+      "konfidenz": 0
+    },
+    "einheit": {
+      "wert": null,
+      "zeile": null,
+      "zitat": "",
+      "konfidenz": 0
+    },
+    "betrag": {
+      "wert": 412.0,
+      "zeile": 5,
+      "zitat": "Betrag: DM 412,00 erhalten",
+      "konfidenz": 1
+    },
+    "waehrung": {
+      "wert": "DM",
+      "zeile": 5,
+      "zitat": "Betrag: DM 412,00 erhalten",
+      "konfidenz": 1
+    },
+    "aussteller": {
+      "wert": null,
+      "zeile": null,
+      "zitat": "",
+      "konfidenz": 0
+    }
+  },
+  "wiederholt": true
+}

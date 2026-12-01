@@ -1,0 +1,60 @@
+{
+  "modell": "regex",
+  "felder": {
+    "dokumenttyp": {
+      "wert": "kaufvertrag",
+      "zeile": 1,
+      "zitat": "KAUFVERTRAG FÜR EIN OCCASIONSFAHRZEUG"
+    },
+    "fahrgestellnummer": {
+      "wert": "911 210 0456",
+      "zeile": 6,
+      "zitat": "Chassis-Nr.: 911 210 0456"
+    },
+    "marke": {
+      "wert": "Porsche",
+      "zeile": 4,
+      "zitat": "Porsche"
+    },
+    "modell": {
+      "wert": "911 T 2.4 Coupé",
+      "zeile": 4,
+      "zitat": "911 T 2.4 Coupé"
+    },
+    "baujahr": {
+      "wert": "1972",
+      "zeile": 5,
+      "zitat": "Erste Inverkehrsetzung: 1972"
+    },
+    "datum": {
+      "wert": "2019-09-03",
+      "zeile": 10,
+      "zitat": "Ort, Datum: Rapperswil, 3. September 2019"
+    },
+    "kilometerstand": {
+      "wert": "112'000",
+      "zeile": 7,
+      "zitat": "Kilometerstand: ca. 112'000 km"
+    },
+    "einheit": {
+      "wert": "km",
+      "zeile": 7,
+      "zitat": "Kilometerstand: ca. 112'000 km"
+    },
+    "betrag": {
+      "wert": "128'000.",
+      "zeile": 8,
+      "zitat": "Kaufpreis: CHF 128'000."
+    },
+    "waehrung": {
+      "wert": "CHF",
+      "zeile": 8,
+      "zitat": "CHF"
+    },
+    "aussteller": {
+      "wert": "Thomas Keller",
+      "zeile": 2,
+      "zitat": "Verkäufer: Thomas Keller"
+    }
+  }
+}

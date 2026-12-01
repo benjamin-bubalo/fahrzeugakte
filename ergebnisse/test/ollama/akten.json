@@ -1,0 +1,142 @@
+{
+  "akten": [
+    {
+      "fahrgestellnummer": "F106AB24567",
+      "stammdaten": {
+        "marke": {
+          "wert": "Ferrari",
+          "quelle": "E2_certificat_2010",
+          "evidenz": "Zertifikat / Herstellerbeleg",
+          "belegt_durch": 2
+        },
+        "modell": {
+          "wert": "308 GTB Vetroresina",
+          "quelle": "E2_certificat_2010",
+          "evidenz": "Zertifikat / Herstellerbeleg",
+          "belegt_durch": 2
+        },
+        "baujahr": {
+          "wert": 1978,
+          "quelle": "E2_certificat_2010",
+          "evidenz": "Zertifikat / Herstellerbeleg",
+          "belegt_durch": 2
+        }
+      },
+      "dokumente": [
+        "E1_fattura_2009",
+        "E2_certificat_2010"
+      ],
+      "duplikate": [],
+      "km_historie": [
+        {
+          "datum": "2009-03-12",
+          "km": 38900,
+          "dokument": "E1_fattura_2009",
+          "evidenzgrad": "B",
+          "original": "38900 km"
+        },
+        {
+          "datum": "2010-11-04",
+          "km": 41200,
+          "dokument": "E2_certificat_2010",
+          "evidenzgrad": "A",
+          "original": "41200 km"
+        }
+      ],
+      "konflikte": [],
+      "pruefpunkte": []
+    },
+    {
+      "fahrgestellnummer": "AR601234",
+      "stammdaten": {
+        "marke": {
+          "wert": "Alfa Romeo",
+          "quelle": "F2_serviceheft_2023",
+          "evidenz": "Originalbeleg Werkstatt oder Händler",
+          "belegt_durch": 2
+        },
+        "modell": {
+          "wert": "Giulia Sprint GT",
+          "quelle": "F2_serviceheft_2023",
+          "evidenz": "Originalbeleg Werkstatt oder Händler",
+          "belegt_durch": 2
+        },
+        "baujahr": {
+          "wert": 1965,
+          "quelle": "F1_kaufvertrag_2021",
+          "evidenz": "Angabe Dritter (z. B. laut Verkäufer, ca.-Angabe)",
+          "belegt_durch": 1
+        }
+      },
+      "dokumente": [
+        "F1_kaufvertrag_2021",
+        "F2_serviceheft_2023"
+      ],
+      "duplikate": [],
+      "km_historie": [
+        {
+          "datum": "2021-05-16",
+          "km": 74000,
+          "dokument": "F1_kaufvertrag_2021",
+          "evidenzgrad": "C",
+          "original": "74000 km"
+        },
+        {
+          "datum": "2023-06-02",
+          "km": 76120,
+          "dokument": "F2_serviceheft_2023",
+          "evidenzgrad": "B",
+          "original": "76120 km"
+        }
+      ],
+      "konflikte": [],
+      "pruefpunkte": []
+    },
+    {
+      "fahrgestellnummer": "5712345",
+      "stammdaten": {
+        "marke": {
+          "wert": "Volkswagen",
+          "quelle": "G1_rechnung_1979",
+          "evidenz": "Originalbeleg Werkstatt oder Händler",
+          "belegt_durch": 1
+        },
+        "modell": {
+          "wert": "Käfer 1200",
+          "quelle": "G1_rechnung_1979",
+          "evidenz": "Originalbeleg Werkstatt oder Händler",
+          "belegt_durch": 1
+        },
+        "baujahr": {
+          "wert": 1963,
+          "quelle": "G1_rechnung_1979",
+          "evidenz": "Originalbeleg Werkstatt oder Händler",
+          "belegt_durch": 1
+        }
+      },
+      "dokumente": [
+        "G1_rechnung_1979"
+      ],
+      "duplikate": [],
+      "km_historie": [
+        {
+          "datum": "1979-09-21",
+          "km": 121450,
+          "dokument": "G1_rechnung_1979",
+          "evidenzgrad": "B",
+          "original": "121450 km"
+        }
+      ],
+      "konflikte": [],
+      "pruefpunkte": []
+    }
+  ],
+  "nicht_zugeordnet": [
+    {
+      "typ": "ohne_fgnr",
+      "dokument": "G2_quittung_1985",
+      "fahrzeug": null,
+      "text": "Keine Fahrgestellnummer erkannt – Zuordnung manuell nötig"
+    }
+  ]
+}

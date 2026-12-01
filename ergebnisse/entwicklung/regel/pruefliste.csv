@@ -1,0 +1,38 @@
+﻿dokument;feld;wert;konfidenz;seite;zeile;zitat;grund
+A1_rechnung_1998;betrag;;0.8;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+A1_rechnung_1998;waehrung;;0.8;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+A2_serviceheft_2004;dokumenttyp;serviceheft;0.72;1;1;SERVICEHEFT - Wartungsnachweis;Konfidenz unter Schwelle
+A2_serviceheft_2004;fahrgestellnummer;9112100456;0.72;1;3;Fahrgestellnummer: 9112100456;Konfidenz unter Schwelle
+A2_serviceheft_2004;marke;Porsche;0.72;1;2;Porsche;Konfidenz unter Schwelle
+A2_serviceheft_2004;modell;911. T 2.4;0.72;1;2;911. T 2.4;Konfidenz unter Schwelle
+A2_serviceheft_2004;baujahr;;0.72;;;;Konfidenz unter Schwelle
+A2_serviceheft_2004;datum;2004-05-22;0.72;1;4;Datum: 22.05.2004;Konfidenz unter Schwelle
+A2_serviceheft_2004;kilometerstand;97650;0.72;1;5;Kilometerstand: 97'650. km;Konfidenz unter Schwelle
+A2_serviceheft_2004;einheit;km;0.72;1;5;Kilometerstand: 97'650. km;Konfidenz unter Schwelle
+A2_serviceheft_2004;betrag;;0.72;;;;Konfidenz unter Schwelle
+A2_serviceheft_2004;waehrung;;0.72;;;;Konfidenz unter Schwelle
+A2_serviceheft_2004;aussteller;Sportwagen Service Brunner;0.72;1;8;Stempel: Sportwagen Service Brunner;Konfidenz unter Schwelle
+B1_zertifikat_2015;modell;;0.8;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+B3_rechnung_2016;fahrgestellnummer;113O4412004567;0.4;1;3;Fahrgestell 113O4412004567;Buchstabe O in Fahrgestellnummer, möglicherweise Ziffer 0
+C1_invoice_2011;betrag;;0.8;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+C1_invoice_2011;waehrung;;0.8;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+C2_kaufvertrag_2018;fahrgestellnummer;NUMMER;0.4;1;5;Chassisnummer;Fahrgestellnummer enthält keine Ziffer (vermutlich falsch erkannt)
+C3_zertifikat_2012;dokumenttyp;zertifikat;0.72;1;2;Certificate of Origin and Authenticity;Konfidenz unter Schwelle
+C3_zertifikat_2012;fahrgestellnummer;NUMBER;0.36;1;5;Chassis number;Fahrgestellnummer enthält keine Ziffer (vermutlich falsch erkannt)
+C3_zertifikat_2012;marke;Jaguar;0.72;1;3;Jaguar;Konfidenz unter Schwelle
+C3_zertifikat_2012;modell;;0.72;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+C3_zertifikat_2012;baujahr;1965;0.72;1;6;Year of manufacture: 1965;Konfidenz unter Schwelle
+C3_zertifikat_2012;datum;2012-03-05;0.72;1;8;Issued: 5 March 2012;Konfidenz unter Schwelle
+C3_zertifikat_2012;kilometerstand;;0.72;;;;Konfidenz unter Schwelle
+C3_zertifikat_2012;einheit;;0.72;;;;Konfidenz unter Schwelle
+C3_zertifikat_2012;betrag;;0.72;;;;Konfidenz unter Schwelle
+C3_zertifikat_2012;waehrung;;0.72;;;;Konfidenz unter Schwelle
+C3_zertifikat_2012;aussteller;MARQUES CLASSIC REGISTRY;0.72;1;1;MARQUES CLASSIC REGISTRY;Konfidenz unter Schwelle
+D1_serviceheft_2001;aussteller;;0.8;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+D2_rechnung_2022;betrag;;0.8;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+D2_rechnung_2022;waehrung;;0.8;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+B3_rechnung_2016;fgnr_schreibweise;;;;;;Fahrgestellnummer '113O4412004567' nur nach Korrektur O/0 bzw. I/1 identisch
+B1_zertifikat_2015, B3_rechnung_2016;km_rueckgang;;;;;;Kilometerstand sinkt von 143'500 km (2015-06-11) auf 141'900 km (2016-04-07): Tachotausch, Ablesefehler oder Manipulation? Beleg prüfen.
+D2_rechnung_2022;fgnr_abweichung;;;;;;Fahrgestellnummer 'WBSAK0309J2195427' weicht um 2 Zeichen von 'WBSAK0309J2195472' ab (Tippfehler oder anderes Fahrzeug?)
+C3_zertifikat_2012;ohne_fgnr;;;;;;Keine Fahrgestellnummer erkannt – Zuordnung manuell nötig
+C2_kaufvertrag_2018;ohne_fgnr;;;;;;Keine Fahrgestellnummer erkannt – Zuordnung manuell nötig

@@ -1,0 +1,318 @@
+{
+  "felder_gesamt": 66,
+  "trefferquote": 0.5151515151515151,
+  "je_feld": {
+    "dokumenttyp": 0.8333333333333334,
+    "fahrgestellnummer": 0.8333333333333334,
+    "marke": 1.0,
+    "modell": 0.8333333333333334,
+    "baujahr": 0.5,
+    "datum": 0.6666666666666666,
+    "kilometerstand": 0.16666666666666666,
+    "einheit": 0.16666666666666666,
+    "betrag": 0.3333333333333333,
+    "waehrung": 0.3333333333333333,
+    "aussteller": 0.0
+  },
+  "auto_uebernommen": 40,
+  "stille_fehler": 14,
+  "fehlerquote_auto": 0.35,
+  "pruefschleife": 26,
+  "anteil_pruefschleife": 0.3939393939393939,
+  "fehler_gesamt": 32,
+  "fehler_abgefangen": 18,
+  "kalibrierung": [
+    {
+      "bereich": "0.00–0.50",
+      "anzahl": 0,
+      "trefferquote": null
+    },
+    {
+      "bereich": "0.50–0.75",
+      "anzahl": 11,
+      "trefferquote": 0.7272727272727273
+    },
+    {
+      "bereich": "0.75–0.90",
+      "anzahl": 55,
+      "trefferquote": 0.4727272727272727
+    },
+    {
+      "bereich": "0.90–1.00",
+      "anzahl": 0,
+      "trefferquote": null
+    }
+  ],
+  "fehlerliste": [
+    {
+      "dokument": "E1_fattura_2009",
+      "feld": "dokumenttyp",
+      "ist": "serviceheft",
+      "soll": "rechnung",
+      "pruefen": false,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "E1_fattura_2009",
+      "feld": "baujahr",
+      "ist": null,
+      "soll": 1978,
+      "pruefen": false,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "E1_fattura_2009",
+      "feld": "datum",
+      "ist": null,
+      "soll": "2009-03-12",
+      "pruefen": true,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "E1_fattura_2009",
+      "feld": "kilometerstand",
+      "ist": null,
+      "soll": 38900,
+      "pruefen": true,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "E1_fattura_2009",
+      "feld": "einheit",
+      "ist": null,
+      "soll": "km",
+      "pruefen": false,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "E1_fattura_2009",
+      "feld": "betrag",
+      "ist": null,
+      "soll": 12480.0,
+      "pruefen": false,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "E1_fattura_2009",
+      "feld": "waehrung",
+      "ist": null,
+      "soll": "CHF",
+      "pruefen": false,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "E1_fattura_2009",
+      "feld": "aussteller",
+      "ist": null,
+      "soll": "Rosso Corsa Service SA",
+      "pruefen": true,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "E2_certificat_2010",
+      "feld": "fahrgestellnummer",
+      "ist": null,
+      "soll": "F106AB24567",
+      "pruefen": true,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "E2_certificat_2010",
+      "feld": "modell",
+      "ist": null,
+      "soll": "308 GTB Vetroresina",
+      "pruefen": true,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "E2_certificat_2010",
+      "feld": "baujahr",
+      "ist": null,
+      "soll": 1978,
+      "pruefen": false,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "E2_certificat_2010",
+      "feld": "datum",
+      "ist": null,
+      "soll": "2010-11-04",
+      "pruefen": true,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "E2_certificat_2010",
+      "feld": "kilometerstand",
+      "ist": null,
+      "soll": 41200,
+      "pruefen": false,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "E2_certificat_2010",
+      "feld": "einheit",
+      "ist": null,
+      "soll": "km",
+      "pruefen": false,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "E2_certificat_2010",
+      "feld": "aussteller",
+      "ist": null,
+      "soll": "Expertises Automobiles Romandes Sàrl",
+      "pruefen": true,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "F1_kaufvertrag_2021",
+      "feld": "baujahr",
+      "ist": null,
+      "soll": 1965,
+      "pruefen": false,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "F1_kaufvertrag_2021",
+      "feld": "kilometerstand",
+      "ist": null,
+      "soll": 74000,
+      "pruefen": false,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "F1_kaufvertrag_2021",
+      "feld": "einheit",
+      "ist": null,
+      "soll": "km",
+      "pruefen": false,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "F1_kaufvertrag_2021",
+      "feld": "betrag",
+      "ist": null,
+      "soll": 58500.0,
+      "pruefen": true,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "F1_kaufvertrag_2021",
+      "feld": "waehrung",
+      "ist": null,
+      "soll": "CHF",
+      "pruefen": true,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "F1_kaufvertrag_2021",
+      "feld": "aussteller",
+      "ist": null,
+      "soll": "Sandra Frei",
+      "pruefen": true,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "F2_serviceheft_2023",
+      "feld": "kilometerstand",
+      "ist": null,
+      "soll": 76120,
+      "pruefen": true,
+      "konfidenz": 0.72
+    },
+    {
+      "dokument": "F2_serviceheft_2023",
+      "feld": "einheit",
+      "ist": null,
+      "soll": "km",
+      "pruefen": true,
+      "konfidenz": 0.72
+    },
+    {
+      "dokument": "F2_serviceheft_2023",
+      "feld": "aussteller",
+      "ist": null,
+      "soll": "Garage Bellavista GmbH",
+      "pruefen": true,
+      "konfidenz": 0.72
+    },
+    {
+      "dokument": "G1_rechnung_1979",
+      "feld": "kilometerstand",
+      "ist": null,
+      "soll": 121450,
+      "pruefen": false,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "G1_rechnung_1979",
+      "feld": "einheit",
+      "ist": null,
+      "soll": "km",
+      "pruefen": false,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "G1_rechnung_1979",
+      "feld": "betrag",
+      "ist": null,
+      "soll": 300.16,
+      "pruefen": true,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "G1_rechnung_1979",
+      "feld": "waehrung",
+      "ist": null,
+      "soll": "DM",
+      "pruefen": true,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "G1_rechnung_1979",
+      "feld": "aussteller",
+      "ist": "Kfz",
+      "soll": "Kfz-Meisterbetrieb Hans Brenner",
+      "pruefen": false,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "G2_quittung_1985",
+      "feld": "betrag",
+      "ist": null,
+      "soll": 412.0,
+      "pruefen": true,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "G2_quittung_1985",
+      "feld": "waehrung",
+      "ist": null,
+      "soll": "DM",
+      "pruefen": true,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "G2_quittung_1985",
+      "feld": "aussteller",
+      "ist": null,
+      "soll": "Reifen Hug",
+      "pruefen": true,
+      "konfidenz": 0.8
+    }
+  ],
+  "zuordnung": "5/6",
+  "duplikate": {
+    "gefunden": [],
+    "erwartet": [],
+    "treffer": 0,
+    "fehlalarme": 0
+  },
+  "km_konflikte": {
+    "gefunden": [],
+    "erwartet": [],
+    "treffer": 0,
+    "fehlalarme": 0
+  },
+  "laufzeit_s": 0.0
+}

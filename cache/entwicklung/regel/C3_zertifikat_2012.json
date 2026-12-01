@@ -1,0 +1,60 @@
+{
+  "modell": "regex",
+  "felder": {
+    "dokumenttyp": {
+      "wert": "zertifikat",
+      "zeile": 2,
+      "zitat": "Certificate of Origin and Authenticity"
+    },
+    "fahrgestellnummer": {
+      "wert": "number",
+      "zeile": 5,
+      "zitat": "Chassis number"
+    },
+    "marke": {
+      "wert": "Jaguar",
+      "zeile": 3,
+      "zitat": "Jaguar"
+    },
+    "modell": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "baujahr": {
+      "wert": "1965",
+      "zeile": 6,
+      "zitat": "Year of manufacture: 1965"
+    },
+    "datum": {
+      "wert": "2012-03-05",
+      "zeile": 8,
+      "zitat": "Issued: 5 March 2012"
+    },
+    "kilometerstand": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "einheit": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "betrag": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "waehrung": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "aussteller": {
+      "wert": "MARQUES CLASSIC REGISTRY",
+      "zeile": 1,
+      "zitat": "MARQUES CLASSIC REGISTRY"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "modell": "regex",
+  "felder": {
+    "dokumenttyp": {
+      "wert": "serviceheft",
+      "zeile": 1,
+      "zitat": "Service-Nachweis"
+    },
+    "fahrgestellnummer": {
+      "wert": "WBSAK0309J2195472",
+      "zeile": 3,
+      "zitat": "FIN: WBSAK0309J2195472"
+    },
+    "marke": {
+      "wert": "BMW",
+      "zeile": 2,
+      "zitat": "BMW"
+    },
+    "modell": {
+      "wert": "M3",
+      "zeile": 2,
+      "zitat": "M3"
+    },
+    "baujahr": {
+      "wert": "1988",
+      "zeile": 2,
+      "zitat": "Erstzulassung 1988"
+    },
+    "datum": {
+      "wert": "2001-10-09",
+      "zeile": 4,
+      "zitat": "Inspektion II durchgeführt am 09.10.2001"
+    },
+    "kilometerstand": {
+      "wert": "152'300",
+      "zeile": 5,
+      "zitat": "km-Stand: 152'300"
+    },
+    "einheit": {
+      "wert": "km",
+      "zeile": 5,
+      "zitat": "km-Stand: 152'300"
+    },
+    "betrag": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "waehrung": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "aussteller": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    }
+  }
+}

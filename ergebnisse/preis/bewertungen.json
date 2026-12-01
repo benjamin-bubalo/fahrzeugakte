@@ -1,0 +1,386 @@
+[
+  {
+    "fahrgestellnummer": "9112100456",
+    "fahrzeug": "Porsche 911 T 2.4 Coupé, Baujahr 1972",
+    "stichtag": "2026-11-15",
+    "bewertung_chf": 149103,
+    "modellversion": "20261030-7cd11b240d",
+    "interne_unsicherheit": {
+      "abdeckung_ziel": 0.8,
+      "von_chf": 115233,
+      "bis_chf": 192929
+    },
+    "marktniveau_referenzfahrzeug_chf": 153458,
+    "beitraege": [
+      {
+        "faktor": "Dokumentation 0.44 (Referenz 0.50)",
+        "effekt_prozent": -1.0
+      },
+      {
+        "faktor": "Laufleistung 112'000 km (typisch 110'000)",
+        "effekt_prozent": -0.1
+      },
+      {
+        "faktor": "früherer Verkauf dieses Fahrzeugs",
+        "effekt_prozent": -1.7
+      }
+    ],
+    "vorverkauf": {
+      "datum": "2019-09-03",
+      "preis_chf": 128000,
+      "quelle": "Kaufvertrag A3_kaufvertrag_2019 (Evidenz C)",
+      "relativ_zum_segment_prozent": 3.4
+    },
+    "dokumentation": "3 Beleg(e) (1.75 Punkte), 0 Konflikt(e) → 0.44",
+    "eingaben": {
+      "zustand": 2,
+      "matching_numbers": false,
+      "km": 112000,
+      "zustand_quelle": "Besichtigung 10.11.2026 (fiktiv)"
+    },
+    "vergleichsverkaeufe": [
+      {
+        "datum": "2025-11-12",
+        "quelle": "Auktionshaus Seeblick (Zürich)",
+        "preis_chf": 147700,
+        "auf_stichtag_chf": 151108,
+        "zustand": 2,
+        "km": 91708,
+        "matching": true,
+        "dokumentation": 0.8
+      },
+      {
+        "datum": "2026-05-18",
+        "quelle": "Auktionshaus Seeblick (Zürich)",
+        "preis_chf": 113600,
+        "auf_stichtag_chf": 114882,
+        "zustand": 3,
+        "km": 122642,
+        "matching": false,
+        "dokumentation": 0.75
+      },
+      {
+        "datum": "2025-08-01",
+        "quelle": "Marston Auctions (Coventry)",
+        "preis_chf": 163226,
+        "auf_stichtag_chf": 168062,
+        "zustand": 1,
+        "km": 79880,
+        "matching": false,
+        "dokumentation": 0.39
+      },
+      {
+        "datum": "2025-08-08",
+        "quelle": "Auktionshaus Seeblick (Zürich)",
+        "preis_chf": 100800,
+        "auf_stichtag_chf": 103741,
+        "zustand": 3,
+        "km": 170598,
+        "matching": false,
+        "dokumentation": 0.25
+      },
+      {
+        "datum": "2024-11-26",
+        "quelle": "Rheinland Classic Auktionen (Köln)",
+        "preis_chf": 105259,
+        "auf_stichtag_chf": 110148,
+        "zustand": 3,
+        "km": 115313,
+        "matching": false,
+        "dokumentation": 0.75
+      }
+    ],
+    "vorbehalte": [
+      "Laufleistung 112'000 km nur mit Evidenzgrad C belegt (A3_kaufvertrag_2019)",
+      "matching numbers nicht belegt – ohne Aufschlag bewertet"
+    ]
+  },
+  {
+    "fahrgestellnummer": "11304412004567",
+    "fahrzeug": "Mercedes-Benz 280 SL (Baureihe W113), Baujahr 1969",
+    "stichtag": "2026-11-15",
+    "bewertung_chf": 120386,
+    "modellversion": "20261030-7cd11b240d",
+    "interne_unsicherheit": {
+      "abdeckung_ziel": 0.8,
+      "von_chf": 93039,
+      "bis_chf": 155770
+    },
+    "marktniveau_referenzfahrzeug_chf": 109151,
+    "beitraege": [
+      {
+        "faktor": "matching numbers belegt",
+        "effekt_prozent": 9.8
+      },
+      {
+        "faktor": "Dokumentation 0.38 (Referenz 0.50)",
+        "effekt_prozent": -2.0
+      },
+      {
+        "faktor": "Laufleistung 141'900 km (typisch 120'000)",
+        "effekt_prozent": -1.3
+      },
+      {
+        "faktor": "früherer Verkauf dieses Fahrzeugs",
+        "effekt_prozent": 3.8
+      }
+    ],
+    "vorverkauf": {
+      "datum": "2017-05-20",
+      "preis_chf": 130300,
+      "quelle": "Marktdaten: Auktionshaus Seeblick (Zürich)",
+      "relativ_zum_segment_prozent": 42.1
+    },
+    "dokumentation": "3 Beleg(e) (2.50 Punkte), 1 Konflikt(e) → 0.38",
+    "eingaben": {
+      "zustand": 2,
+      "matching_numbers": true,
+      "km": 141900,
+      "zustand_quelle": "Besichtigung 10.11.2026; matching numbers laut Zertifikat B1_zertifikat_2015"
+    },
+    "vergleichsverkaeufe": [
+      {
+        "datum": "2026-01-06",
+        "quelle": "Rheinland Classic Auktionen (Köln)",
+        "preis_chf": 124261,
+        "auf_stichtag_chf": 120237,
+        "zustand": 2,
+        "km": 152283,
+        "matching": false,
+        "dokumentation": 0.35
+      },
+      {
+        "datum": "2026-02-16",
+        "quelle": "Auktionshaus Seeblick (Zürich)",
+        "preis_chf": 154100,
+        "auf_stichtag_chf": 149754,
+        "zustand": 2,
+        "km": 69307,
+        "matching": true,
+        "dokumentation": 0.21
+      },
+      {
+        "datum": "2025-04-22",
+        "quelle": "Marston Auctions (Coventry)",
+        "preis_chf": 94050,
+        "auf_stichtag_chf": 88558,
+        "zustand": 2,
+        "km": 223056,
+        "matching": true,
+        "dokumentation": 0.14
+      },
+      {
+        "datum": "2025-10-07",
+        "quelle": "Auktionshaus Seeblick (Zürich)",
+        "preis_chf": 128000,
+        "auf_stichtag_chf": 122675,
+        "zustand": 2,
+        "km": 78032,
+        "matching": true,
+        "dokumentation": 0.78
+      },
+      {
+        "datum": "2025-06-23",
+        "quelle": "Alpen Classic Auctions (Gstaad)",
+        "preis_chf": 126224,
+        "auf_stichtag_chf": 119631,
+        "zustand": 2,
+        "km": 139590,
+        "matching": false,
+        "dokumentation": 0.88
+      }
+    ],
+    "vorbehalte": [
+      "Konflikt in der Akte: Kilometerstand sinkt von 143'500 km (2015-06-11) auf 141'900 km (2016-04-07): Tachotausch, Ablesefehler oder Manipulation? Beleg prüfen."
+    ]
+  },
+  {
+    "fahrgestellnummer": "1E10123",
+    "fahrzeug": "Jaguar E-Type Series 1 4.2 Roadster, Baujahr 1965",
+    "stichtag": "2026-11-15",
+    "bewertung_chf": 207979,
+    "modellversion": "20261030-7cd11b240d",
+    "interne_unsicherheit": {
+      "abdeckung_ziel": 0.8,
+      "von_chf": 160735,
+      "bis_chf": 269109
+    },
+    "marktniveau_referenzfahrzeug_chf": 141195,
+    "beitraege": [
+      {
+        "faktor": "Zustandsnote 1",
+        "effekt_prozent": 34.6
+      },
+      {
+        "faktor": "matching numbers belegt",
+        "effekt_prozent": 9.8
+      },
+      {
+        "faktor": "Dokumentation 0.50 (Referenz 0.50)",
+        "effekt_prozent": 0.0
+      },
+      {
+        "faktor": "Laufleistung 99'103 km (typisch 95'000)",
+        "effekt_prozent": -0.3
+      }
+    ],
+    "vorverkauf": null,
+    "dokumentation": "3 Beleg(e) (2.00 Punkte), 0 Konflikt(e) → 0.50",
+    "eingaben": {
+      "zustand": 1,
+      "matching_numbers": true,
+      "km": 99103,
+      "zustand_quelle": "Besichtigung 10.11.2026 (fiktiv), Concours-Zustand nach Restaurierung"
+    },
+    "vergleichsverkaeufe": [
+      {
+        "datum": "2026-07-03",
+        "quelle": "Auktionshaus Seeblick (Zürich)",
+        "preis_chf": 243100,
+        "auf_stichtag_chf": 237625,
+        "zustand": 1,
+        "km": 100418,
+        "matching": false,
+        "dokumentation": 0.73
+      },
+      {
+        "datum": "2026-02-17",
+        "quelle": "Auktionshaus Seeblick (Zürich)",
+        "preis_chf": 164500,
+        "auf_stichtag_chf": 157148,
+        "zustand": 2,
+        "km": 88288,
+        "matching": true,
+        "dokumentation": 0.26
+      },
+      {
+        "datum": "2026-04-17",
+        "quelle": "Auktionshaus Seeblick (Zürich)",
+        "preis_chf": 150000,
+        "auf_stichtag_chf": 144729,
+        "zustand": 2,
+        "km": 128304,
+        "matching": true,
+        "dokumentation": 0.08
+      },
+      {
+        "datum": "2025-01-22",
+        "quelle": "Marston Auctions (Coventry)",
+        "preis_chf": 138476,
+        "auf_stichtag_chf": 123841,
+        "zustand": 2,
+        "km": 79015,
+        "matching": false,
+        "dokumentation": 0.6
+      },
+      {
+        "datum": "2025-03-03",
+        "quelle": "Alpen Classic Auctions (Gstaad)",
+        "preis_chf": 127792,
+        "auf_stichtag_chf": 115060,
+        "zustand": 2,
+        "km": 111255,
+        "matching": false,
+        "dokumentation": 0.21
+      }
+    ],
+    "vorbehalte": [
+      "Laufleistung 99'103 km nur mit Evidenzgrad C belegt (C2_kaufvertrag_2018)"
+    ]
+  },
+  {
+    "fahrgestellnummer": "WBSAK0309J2195472",
+    "fahrzeug": "BMW M3 (E30), Baujahr 1988",
+    "stichtag": "2026-11-15",
+    "bewertung_chf": 115008,
+    "modellversion": "20261030-7cd11b240d",
+    "interne_unsicherheit": {
+      "abdeckung_ziel": 0.8,
+      "von_chf": 88883,
+      "bis_chf": 148812
+    },
+    "marktniveau_referenzfahrzeug_chf": 118182,
+    "beitraege": [
+      {
+        "faktor": "Dokumentation 0.38 (Referenz 0.50)",
+        "effekt_prozent": -2.0
+      },
+      {
+        "faktor": "Laufleistung 187'450 km (typisch 150'000)",
+        "effekt_prozent": -1.7
+      },
+      {
+        "faktor": "früherer Verkauf dieses Fahrzeugs",
+        "effekt_prozent": 1.0
+      }
+    ],
+    "vorverkauf": {
+      "datum": "2023-09-16",
+      "preis_chf": 120512,
+      "quelle": "Marktdaten: Alpen Classic Auctions (Gstaad)",
+      "relativ_zum_segment_prozent": 21.1
+    },
+    "dokumentation": "2 Beleg(e) (1.50 Punkte), 0 Konflikt(e) → 0.38",
+    "eingaben": {
+      "zustand": 2,
+      "matching_numbers": false,
+      "km": 187450,
+      "zustand_quelle": "Besichtigung 10.11.2026 (fiktiv)"
+    },
+    "vergleichsverkaeufe": [
+      {
+        "datum": "2025-09-27",
+        "quelle": "Auktionshaus Seeblick (Zürich)",
+        "preis_chf": 92300,
+        "auf_stichtag_chf": 95300,
+        "zustand": 2,
+        "km": 185021,
+        "matching": false,
+        "dokumentation": 0.4
+      },
+      {
+        "datum": "2025-06-16",
+        "quelle": "Marston Auctions (Coventry)",
+        "preis_chf": 116449,
+        "auf_stichtag_chf": 121195,
+        "zustand": 2,
+        "km": 118946,
+        "matching": false,
+        "dokumentation": 0.7
+      },
+      {
+        "datum": "2025-12-24",
+        "quelle": "Marston Auctions (Coventry)",
+        "preis_chf": 112984,
+        "auf_stichtag_chf": 115866,
+        "zustand": 2,
+        "km": 253904,
+        "matching": true,
+        "dokumentation": 0.45
+      },
+      {
+        "datum": "2026-01-17",
+        "quelle": "Alpen Classic Auctions (Gstaad)",
+        "preis_chf": 185696,
+        "auf_stichtag_chf": 190080,
+        "zustand": 2,
+        "km": 142853,
+        "matching": true,
+        "dokumentation": 0.61
+      },
+      {
+        "datum": "2026-01-10",
+        "quelle": "Marston Auctions (Coventry)",
+        "preis_chf": 130127,
+        "auf_stichtag_chf": 133271,
+        "zustand": 2,
+        "km": 156199,
+        "matching": true,
+        "dokumentation": 0.77
+      }
+    ],
+    "vorbehalte": [
+      "matching numbers nicht belegt – ohne Aufschlag bewertet"
+    ]
+  }
+]

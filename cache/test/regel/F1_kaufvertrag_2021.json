@@ -1,0 +1,60 @@
+{
+  "modell": "regex",
+  "felder": {
+    "dokumenttyp": {
+      "wert": "kaufvertrag",
+      "zeile": 1,
+      "zitat": "Kaufvertrag zwischen Privatpersonen"
+    },
+    "fahrgestellnummer": {
+      "wert": "AR 601234",
+      "zeile": 5,
+      "zitat": "Fahrgestellnummer: AR 601234"
+    },
+    "marke": {
+      "wert": "Alfa Romeo",
+      "zeile": 4,
+      "zitat": "Alfa Romeo"
+    },
+    "modell": {
+      "wert": "Giulia Sprint GT",
+      "zeile": 4,
+      "zitat": "Giulia Sprint GT"
+    },
+    "baujahr": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "datum": {
+      "wert": "2021-05-16",
+      "zeile": 8,
+      "zitat": "Wädenswil, den 16.05.2021"
+    },
+    "kilometerstand": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "einheit": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "betrag": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "waehrung": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "aussteller": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "modell": "regex",
+  "felder": {
+    "dokumenttyp": {
+      "wert": "rechnung",
+      "zeile": 3,
+      "zitat": "RECHNUNG Nr. R-1998-0412"
+    },
+    "fahrgestellnummer": {
+      "wert": "9112100456",
+      "zeile": 6,
+      "zitat": "Fahrgestell-Nr.: 9112100456"
+    },
+    "marke": {
+      "wert": "Porsche",
+      "zeile": 5,
+      "zitat": "Porsche"
+    },
+    "modell": {
+      "wert": "911 T 2.4 Coupé",
+      "zeile": 5,
+      "zitat": "911 T 2.4 Coupé"
+    },
+    "baujahr": {
+      "wert": "1972",
+      "zeile": 5,
+      "zitat": "Jahrgang 1972"
+    },
+    "datum": {
+      "wert": "1998-03-14",
+      "zeile": 4,
+      "zitat": "Winterthur, 14.03.1998"
+    },
+    "kilometerstand": {
+      "wert": "84'200",
+      "zeile": 7,
+      "zitat": "Km-Stand bei Eingang: 84'200 km"
+    },
+    "einheit": {
+      "wert": "km",
+      "zeile": 7,
+      "zitat": "Km-Stand bei Eingang: 84'200 km"
+    },
+    "betrag": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "waehrung": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "aussteller": {
+      "wert": "Garage Lindenhof AG",
+      "zeile": 1,
+      "zitat": "Garage Lindenhof AG"
+    }
+  }
+}

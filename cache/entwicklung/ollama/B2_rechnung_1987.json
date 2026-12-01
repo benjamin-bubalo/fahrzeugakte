@@ -1,0 +1,66 @@
+{
+  "modell": "qwen2.5:7b",
+  "felder": {
+    "dokumenttyp": {
+      "wert": "rechnung",
+      "zeile": 2,
+      "zitat": "Rechnung Nr. 87/2231          Datum: 02.11.1987",
+      "konfidenz": 1
+    },
+    "fahrgestellnummer": {
+      "wert": "113044 12 004567",
+      "zeile": 3,
+      "zitat": "Fahrgestell-Nr. 113044 12 004567",
+      "konfidenz": 1
+    },
+    "marke": {
+      "wert": "Mercedes-Benz",
+      "zeile": 3,
+      "zitat": "Mercedes-Benz 280 SL, Fahrgestell-Nr. 113044 12 004567",
+      "konfidenz": 1
+    },
+    "modell": {
+      "wert": "280 SL",
+      "zeile": 3,
+      "zitat": "Mercedes-Benz 280 SL, Fahrgestell-Nr. 113044 12 004567",
+      "konfidenz": 1
+    },
+    "baujahr": null,
+    "datum": {
+      "wert": "02.11.1987",
+      "zeile": 2,
+      "zitat": "Rechnung Nr. 87/2231          Datum: 02.11.1987",
+      "konfidenz": 1
+    },
+    "kilometerstand": {
+      "wert": 98300,
+      "zeile": 4,
+      "zitat": "km-Stand: 98.300",
+      "konfidenz": 1
+    },
+    "einheit": {
+      "wert": "km",
+      "zeile": 4,
+      "zitat": "km-Stand: 98.300",
+      "konfidenz": 1
+    },
+    "betrag": {
+      "wert": 4215.8,
+      "zeile": 8,
+      "zitat": "Rechnungsbetrag                                        DM 4.215,80",
+      "konfidenz": 1
+    },
+    "waehrung": {
+      "wert": "DM",
+      "zeile": 8,
+      "zitat": "Rechnungsbetrag                                        DM 4.215,80",
+      "konfidenz": 1
+    },
+    "aussteller": {
+      "wert": "Autohaus Feldmann KG - Stuttgart-Vaihingen",
+      "zeile": 1,
+      "zitat": "Autohaus Feldmann KG - Stuttgart-Vaihingen",
+      "konfidenz": 1
+    }
+  }
+}

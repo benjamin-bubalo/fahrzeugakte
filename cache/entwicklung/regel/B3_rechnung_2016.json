@@ -1,0 +1,60 @@
+{
+  "modell": "regex",
+  "felder": {
+    "dokumenttyp": {
+      "wert": "rechnung",
+      "zeile": 2,
+      "zitat": "Rechnung 2016-118, Frauenfeld, 07.04.2016"
+    },
+    "fahrgestellnummer": {
+      "wert": "113O4412004567",
+      "zeile": 3,
+      "zitat": "Fahrgestell 113O4412004567"
+    },
+    "marke": {
+      "wert": "Mercedes",
+      "zeile": 3,
+      "zitat": "Mercedes"
+    },
+    "modell": {
+      "wert": "280 SL",
+      "zeile": 3,
+      "zitat": "280 SL"
+    },
+    "baujahr": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "datum": {
+      "wert": "2016-04-07",
+      "zeile": 2,
+      "zitat": "Rechnung 2016-118, Frauenfeld, 07.04.2016"
+    },
+    "kilometerstand": {
+      "wert": "141'900",
+      "zeile": 4,
+      "zitat": "Kilometerstand: 141'900 km"
+    },
+    "einheit": {
+      "wert": "km",
+      "zeile": 4,
+      "zitat": "Kilometerstand: 141'900 km"
+    },
+    "betrag": {
+      "wert": "2'494.80",
+      "zeile": 6,
+      "zitat": "Total inkl. MWST                            CHF 2'494.80"
+    },
+    "waehrung": {
+      "wert": "CHF",
+      "zeile": 6,
+      "zitat": "CHF"
+    },
+    "aussteller": {
+      "wert": "Oldtimer",
+      "zeile": 1,
+      "zitat": "Oldtimer-Werkstatt Ammann AG, Frauenfeld"
+    }
+  }
+}

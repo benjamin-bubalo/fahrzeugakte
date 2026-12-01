@@ -1,0 +1,60 @@
+{
+  "modell": "regex",
+  "felder": {
+    "dokumenttyp": {
+      "wert": "rechnung",
+      "zeile": 3,
+      "zitat": "Rechnung R-1998-0412 vom 14.03.1998"
+    },
+    "fahrgestellnummer": {
+      "wert": "9112100456",
+      "zeile": 4,
+      "zitat": "Fahrgestell 9112100456"
+    },
+    "marke": {
+      "wert": "Porsche",
+      "zeile": 4,
+      "zitat": "Porsche"
+    },
+    "modell": {
+      "wert": "911 T 2.4 Coupé",
+      "zeile": 4,
+      "zitat": "911 T 2.4 Coupé"
+    },
+    "baujahr": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "datum": {
+      "wert": "1998-03-14",
+      "zeile": 3,
+      "zitat": "Rechnung R-1998-0412 vom 14.03.1998"
+    },
+    "kilometerstand": {
+      "wert": "84'200",
+      "zeile": 5,
+      "zitat": "Kilometerstand 84'200 km"
+    },
+    "einheit": {
+      "wert": "km",
+      "zeile": 5,
+      "zitat": "Kilometerstand 84'200 km"
+    },
+    "betrag": {
+      "wert": "3'480.50",
+      "zeile": 7,
+      "zitat": "Rechnungstotal inkl. MWST: CHF 3'480.50"
+    },
+    "waehrung": {
+      "wert": "CHF",
+      "zeile": 7,
+      "zitat": "CHF"
+    },
+    "aussteller": {
+      "wert": "KOPIE",
+      "zeile": 1,
+      "zitat": "KOPIE"
+    }
+  }
+}

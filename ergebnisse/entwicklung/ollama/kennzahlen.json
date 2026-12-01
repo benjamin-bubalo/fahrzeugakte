@@ -1,0 +1,98 @@
+{
+  "felder_gesamt": 132,
+  "trefferquote": 0.9848484848484849,
+  "je_feld": {
+    "dokumenttyp": 1.0,
+    "fahrgestellnummer": 1.0,
+    "marke": 1.0,
+    "modell": 1.0,
+    "baujahr": 1.0,
+    "datum": 1.0,
+    "kilometerstand": 1.0,
+    "einheit": 1.0,
+    "betrag": 1.0,
+    "waehrung": 1.0,
+    "aussteller": 0.8333333333333334
+  },
+  "auto_uebernommen": 119,
+  "stille_fehler": 0,
+  "fehlerquote_auto": 0.0,
+  "pruefschleife": 13,
+  "anteil_pruefschleife": 0.09848484848484848,
+  "fehler_gesamt": 2,
+  "fehler_abgefangen": 2,
+  "kalibrierung": [
+    {
+      "bereich": "0.00–0.50",
+      "anzahl": 5,
+      "trefferquote": 0.6
+    },
+    {
+      "bereich": "0.50–0.75",
+      "anzahl": 8,
+      "trefferquote": 1.0
+    },
+    {
+      "bereich": "0.75–0.90",
+      "anzahl": 6,
+      "trefferquote": 1.0
+    },
+    {
+      "bereich": "0.90–1.00",
+      "anzahl": 113,
+      "trefferquote": 1.0
+    }
+  ],
+  "fehlerliste": [
+    {
+      "dokument": "A3_kaufvertrag_2019",
+      "feld": "aussteller",
+      "ist": null,
+      "soll": "Thomas Keller",
+      "pruefen": true,
+      "konfidenz": 0.0
+    },
+    {
+      "dokument": "C2_kaufvertrag_2018",
+      "feld": "aussteller",
+      "ist": null,
+      "soll": "Classic Cars Lüthi GmbH",
+      "pruefen": true,
+      "konfidenz": 0.0
+    }
+  ],
+  "zuordnung": "12/12",
+  "duplikate": {
+    "gefunden": [
+      [
+        "A1_rechnung_1998",
+        "A4_rechnung_1998_kopie"
+      ]
+    ],
+    "erwartet": [
+      [
+        "A1_rechnung_1998",
+        "A4_rechnung_1998_kopie"
+      ]
+    ],
+    "treffer": 1,
+    "fehlalarme": 0
+  },
+  "km_konflikte": {
+    "gefunden": [
+      [
+        "B1_zertifikat_2015",
+        "B3_rechnung_2016"
+      ]
+    ],
+    "erwartet": [
+      [
+        "B1_zertifikat_2015",
+        "B3_rechnung_2016"
+      ]
+    ],
+    "treffer": 1,
+    "fehlalarme": 0
+  },
+  "laufzeit_s": 0.1
+}

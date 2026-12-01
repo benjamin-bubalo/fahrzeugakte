@@ -1,0 +1,210 @@
+{
+  "felder_gesamt": 132,
+  "trefferquote": 0.8787878787878788,
+  "je_feld": {
+    "dokumenttyp": 1.0,
+    "fahrgestellnummer": 0.8333333333333334,
+    "marke": 1.0,
+    "modell": 0.8333333333333334,
+    "baujahr": 0.8333333333333334,
+    "datum": 1.0,
+    "kilometerstand": 1.0,
+    "einheit": 1.0,
+    "betrag": 0.75,
+    "waehrung": 0.75,
+    "aussteller": 0.6666666666666666
+  },
+  "auto_uebernommen": 100,
+  "stille_fehler": 5,
+  "fehlerquote_auto": 0.05,
+  "pruefschleife": 32,
+  "anteil_pruefschleife": 0.24242424242424243,
+  "fehler_gesamt": 16,
+  "fehler_abgefangen": 11,
+  "kalibrierung": [
+    {
+      "bereich": "0.00–0.50",
+      "anzahl": 3,
+      "trefferquote": 0.3333333333333333
+    },
+    {
+      "bereich": "0.50–0.75",
+      "anzahl": 21,
+      "trefferquote": 0.9523809523809523
+    },
+    {
+      "bereich": "0.75–0.90",
+      "anzahl": 108,
+      "trefferquote": 0.8796296296296297
+    },
+    {
+      "bereich": "0.90–1.00",
+      "anzahl": 0,
+      "trefferquote": null
+    }
+  ],
+  "fehlerliste": [
+    {
+      "dokument": "A1_rechnung_1998",
+      "feld": "betrag",
+      "ist": null,
+      "soll": 3480.5,
+      "pruefen": true,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "A1_rechnung_1998",
+      "feld": "waehrung",
+      "ist": null,
+      "soll": "CHF",
+      "pruefen": true,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "A4_rechnung_1998_kopie",
+      "feld": "baujahr",
+      "ist": null,
+      "soll": 1972,
+      "pruefen": false,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "A4_rechnung_1998_kopie",
+      "feld": "aussteller",
+      "ist": "KOPIE",
+      "soll": "Garage Lindenhof AG",
+      "pruefen": false,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "B1_zertifikat_2015",
+      "feld": "modell",
+      "ist": null,
+      "soll": "280 SL",
+      "pruefen": true,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "B1_zertifikat_2015",
+      "feld": "aussteller",
+      "ist": "Klassik",
+      "soll": "Klassik-Expertise Huber GmbH",
+      "pruefen": false,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "B3_rechnung_2016",
+      "feld": "aussteller",
+      "ist": "Oldtimer",
+      "soll": "Oldtimer-Werkstatt Ammann AG",
+      "pruefen": false,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "C1_invoice_2011",
+      "feld": "baujahr",
+      "ist": null,
+      "soll": 1965,
+      "pruefen": false,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "C1_invoice_2011",
+      "feld": "betrag",
+      "ist": null,
+      "soll": 18450.0,
+      "pruefen": true,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "C1_invoice_2011",
+      "feld": "waehrung",
+      "ist": null,
+      "soll": "GBP",
+      "pruefen": true,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "C2_kaufvertrag_2018",
+      "feld": "fahrgestellnummer",
+      "ist": "NUMMER",
+      "soll": "1E10123",
+      "pruefen": true,
+      "konfidenz": 0.4
+    },
+    {
+      "dokument": "C3_zertifikat_2012",
+      "feld": "fahrgestellnummer",
+      "ist": "NUMBER",
+      "soll": "1E10123",
+      "pruefen": true,
+      "konfidenz": 0.36
+    },
+    {
+      "dokument": "C3_zertifikat_2012",
+      "feld": "modell",
+      "ist": null,
+      "soll": "E-Type Series 1 4.2 Roadster",
+      "pruefen": true,
+      "konfidenz": 0.72
+    },
+    {
+      "dokument": "D1_serviceheft_2001",
+      "feld": "aussteller",
+      "ist": null,
+      "soll": "Garage Seefeld AG",
+      "pruefen": true,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "D2_rechnung_2022",
+      "feld": "betrag",
+      "ist": null,
+      "soll": 6920.0,
+      "pruefen": true,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "D2_rechnung_2022",
+      "feld": "waehrung",
+      "ist": null,
+      "soll": "CHF",
+      "pruefen": true,
+      "konfidenz": 0.8
+    }
+  ],
+  "zuordnung": "10/12",
+  "duplikate": {
+    "gefunden": [
+      [
+        "A1_rechnung_1998",
+        "A4_rechnung_1998_kopie"
+      ]
+    ],
+    "erwartet": [
+      [
+        "A1_rechnung_1998",
+        "A4_rechnung_1998_kopie"
+      ]
+    ],
+    "treffer": 1,
+    "fehlalarme": 0
+  },
+  "km_konflikte": {
+    "gefunden": [
+      [
+        "B1_zertifikat_2015",
+        "B3_rechnung_2016"
+      ]
+    ],
+    "erwartet": [
+      [
+        "B1_zertifikat_2015",
+        "B3_rechnung_2016"
+      ]
+    ],
+    "treffer": 1,
+    "fehlalarme": 0
+  },
+  "laufzeit_s": 0.0
+}

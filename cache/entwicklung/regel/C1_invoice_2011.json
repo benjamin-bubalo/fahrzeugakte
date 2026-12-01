@@ -1,0 +1,60 @@
+{
+  "modell": "regex",
+  "felder": {
+    "dokumenttyp": {
+      "wert": "rechnung",
+      "zeile": 3,
+      "zitat": "INVOICE No. MCR-3381"
+    },
+    "fahrgestellnummer": {
+      "wert": "1E10123",
+      "zeile": 6,
+      "zitat": "Chassis No. 1E10123"
+    },
+    "marke": {
+      "wert": "Jaguar",
+      "zeile": 5,
+      "zitat": "Jaguar"
+    },
+    "modell": {
+      "wert": "E-Type Series 1 4.2 Roadster",
+      "zeile": 5,
+      "zitat": "E-Type Series 1 4.2 Roadster"
+    },
+    "baujahr": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "datum": {
+      "wert": "2011-08-18",
+      "zeile": 4,
+      "zitat": "Date: 18 August 2011"
+    },
+    "kilometerstand": {
+      "wert": "61,240",
+      "zeile": 7,
+      "zitat": "Odometer: 61,240 miles"
+    },
+    "einheit": {
+      "wert": "mi",
+      "zeile": 7,
+      "zitat": "Odometer: 61,240 miles"
+    },
+    "betrag": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "waehrung": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "aussteller": {
+      "wert": "Marston Classic Restorations Ltd",
+      "zeile": 1,
+      "zitat": "Marston Classic Restorations Ltd"
+    }
+  }
+}

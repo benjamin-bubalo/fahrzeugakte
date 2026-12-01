@@ -1,0 +1,59 @@
+{
+  "modell": "qwen2.5:7b",
+  "felder": {
+    "dokumenttyp": {
+      "wert": "serviceheft",
+      "zeile": 1,
+      "zitat": "Service-Nachweis",
+      "konfidenz": 1
+    },
+    "marke": {
+      "wert": "BMW",
+      "zeile": 2,
+      "zitat": "BMW M3 (E30)",
+      "konfidenz": 1
+    },
+    "modell": {
+      "wert": "M3 (E30)",
+      "zeile": 2,
+      "zitat": "BMW M3 (E30)",
+      "konfidenz": 1
+    },
+    "baujahr": {
+      "wert": 1988,
+      "zeile": 2,
+      "zitat": "Erstzulassung 1988",
+      "konfidenz": 1
+    },
+    "fahrgestellnummer": {
+      "wert": "WBSAK0309J2195472",
+      "zeile": 3,
+      "zitat": "FIN: WBSAK0309J2195472",
+      "konfidenz": 1
+    },
+    "datum": {
+      "wert": "2001-10-09",
+      "zeile": 4,
+      "zitat": "Inspektion II durchgeführt am 09.10.2001",
+      "konfidenz": 1
+    },
+    "kilometerstand": {
+      "wert": 152300,
+      "zeile": 5,
+      "zitat": "km-Stand: 152'300",
+      "konfidenz": 1
+    },
+    "einheit": {
+      "wert": "km",
+      "zeile": 5,
+      "zitat": "km-Stand: 152'300",
+      "konfidenz": 1
+    },
+    "aussteller": {
+      "wert": "Garage Seefeld AG, Zürich",
+      "zeile": 7,
+      "zitat": "Garage Seefeld AG, Zürich",
+      "konfidenz": 1
+    }
+  }
+}

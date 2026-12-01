@@ -1,0 +1,1337 @@
+[
+  {
+    "dokument": "E1_fattura_2009",
+    "backend": "regel",
+    "hinweise": [],
+    "felder": {
+      "dokumenttyp": {
+        "name": "dokumenttyp",
+        "wert": "serviceheft",
+        "roh": "serviceheft",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 1,
+          "zitat": "Rosso Corsa Service SA",
+          "bbox": [
+            50.0,
+            59.9,
+            182.0,
+            73.9
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "fahrgestellnummer": {
+        "name": "fahrgestellnummer",
+        "wert": "F106AB24567",
+        "roh": "F106AB 24567",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 6,
+          "zitat": "Fahrgestell: F106AB 24567",
+          "bbox": [
+            50.0,
+            135.7,
+            254.0,
+            148.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "marke": {
+        "name": "marke",
+        "wert": "Ferrari",
+        "roh": "Ferrari",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 5,
+          "zitat": "Ferrari",
+          "bbox": [
+            50.0,
+            120.7,
+            236.0,
+            133.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "modell": {
+        "name": "modell",
+        "wert": "308 GTB",
+        "roh": "308 GTB",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 5,
+          "zitat": "308 GTB",
+          "bbox": [
+            50.0,
+            120.7,
+            236.0,
+            133.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "baujahr": {
+        "name": "baujahr",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "datum": {
+        "name": "datum",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [
+          "Pflichtfeld für diesen Dokumenttyp fehlt"
+        ],
+        "pruefen": true
+      },
+      "kilometerstand": {
+        "name": "kilometerstand",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [
+          "Pflichtfeld für diesen Dokumenttyp fehlt"
+        ],
+        "pruefen": true
+      },
+      "einheit": {
+        "name": "einheit",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "betrag": {
+        "name": "betrag",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "waehrung": {
+        "name": "waehrung",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "aussteller": {
+        "name": "aussteller",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [
+          "Pflichtfeld für diesen Dokumenttyp fehlt"
+        ],
+        "pruefen": true
+      }
+    }
+  },
+  {
+    "dokument": "E2_certificat_2010",
+    "backend": "regel",
+    "hinweise": [],
+    "felder": {
+      "dokumenttyp": {
+        "name": "dokumenttyp",
+        "wert": "zertifikat",
+        "roh": "zertifikat",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "A",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 1,
+          "zitat": "Expertises Automobiles Romandes Sàrl",
+          "bbox": [
+            50.0,
+            59.9,
+            266.0,
+            73.9
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "fahrgestellnummer": {
+        "name": "fahrgestellnummer",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [
+          "Pflichtfeld für diesen Dokumenttyp fehlt"
+        ],
+        "pruefen": true
+      },
+      "marke": {
+        "name": "marke",
+        "wert": "Ferrari",
+        "roh": "Ferrari",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "A",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 3,
+          "zitat": "Ferrari",
+          "bbox": [
+            50.0,
+            105.7,
+            146.0,
+            118.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "modell": {
+        "name": "modell",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [
+          "Pflichtfeld für diesen Dokumenttyp fehlt"
+        ],
+        "pruefen": true
+      },
+      "baujahr": {
+        "name": "baujahr",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "datum": {
+        "name": "datum",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [
+          "Pflichtfeld für diesen Dokumenttyp fehlt"
+        ],
+        "pruefen": true
+      },
+      "kilometerstand": {
+        "name": "kilometerstand",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "einheit": {
+        "name": "einheit",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "betrag": {
+        "name": "betrag",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "waehrung": {
+        "name": "waehrung",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "aussteller": {
+        "name": "aussteller",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [
+          "Pflichtfeld für diesen Dokumenttyp fehlt"
+        ],
+        "pruefen": true
+      }
+    }
+  },
+  {
+    "dokument": "F1_kaufvertrag_2021",
+    "backend": "regel",
+    "hinweise": [],
+    "felder": {
+      "dokumenttyp": {
+        "name": "dokumenttyp",
+        "wert": "kaufvertrag",
+        "roh": "kaufvertrag",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "C",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 1,
+          "zitat": "Kaufvertrag zwischen Privatpersonen",
+          "bbox": [
+            50.0,
+            59.9,
+            260.0,
+            73.9
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "fahrgestellnummer": {
+        "name": "fahrgestellnummer",
+        "wert": "AR601234",
+        "roh": "AR 601234",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "C",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 5,
+          "zitat": "Fahrgestellnummer: AR 601234",
+          "bbox": [
+            50.0,
+            120.7,
+            218.0,
+            133.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "marke": {
+        "name": "marke",
+        "wert": "Alfa Romeo",
+        "roh": "Alfa Romeo",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "C",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 4,
+          "zitat": "Alfa Romeo",
+          "bbox": [
+            50.0,
+            105.7,
+            332.0,
+            118.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "modell": {
+        "name": "modell",
+        "wert": "Giulia Sprint GT",
+        "roh": "Giulia Sprint GT",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "C",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 4,
+          "zitat": "Giulia Sprint GT",
+          "bbox": [
+            50.0,
+            105.7,
+            332.0,
+            118.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "baujahr": {
+        "name": "baujahr",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "datum": {
+        "name": "datum",
+        "wert": "2021-05-16",
+        "roh": "2021-05-16",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "C",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 8,
+          "zitat": "Wädenswil, den 16.05.2021",
+          "bbox": [
+            50.0,
+            165.7,
+            200.0,
+            178.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "kilometerstand": {
+        "name": "kilometerstand",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "einheit": {
+        "name": "einheit",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "betrag": {
+        "name": "betrag",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [
+          "Pflichtfeld für diesen Dokumenttyp fehlt"
+        ],
+        "pruefen": true
+      },
+      "waehrung": {
+        "name": "waehrung",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [
+          "Pflichtfeld für diesen Dokumenttyp fehlt"
+        ],
+        "pruefen": true
+      },
+      "aussteller": {
+        "name": "aussteller",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [
+          "Pflichtfeld für diesen Dokumenttyp fehlt"
+        ],
+        "pruefen": true
+      }
+    }
+  },
+  {
+    "dokument": "F2_serviceheft_2023",
+    "backend": "regel",
+    "hinweise": [
+      "OCR, mittlere Erkennungssicherheit 94 % (gespeichertes OCR-Ergebnis, Tesseract hier nicht installiert)"
+    ],
+    "felder": {
+      "dokumenttyp": {
+        "name": "dokumenttyp",
+        "wert": "serviceheft",
+        "roh": "serviceheft",
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 1,
+          "zitat": "WARTUNGSNACHWEIS",
+          "bbox": [
+            149.0,
+            171.0,
+            415.0,
+            190.0
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": true
+      },
+      "fahrgestellnummer": {
+        "name": "fahrgestellnummer",
+        "wert": "AR601234",
+        "roh": "AR601234",
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 3,
+          "zitat": "Fahrgestell AR601234",
+          "bbox": [
+            150.0,
+            254.0,
+            479.0,
+            276.0
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": true
+      },
+      "marke": {
+        "name": "marke",
+        "wert": "Alfa Romeo",
+        "roh": "Alfa Romeo",
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 2,
+          "zitat": "Alfa Romeo",
+          "bbox": [
+            149.0,
+            212.0,
+            597.0,
+            237.0
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": true
+      },
+      "modell": {
+        "name": "modell",
+        "wert": "Giulia Sprint GT",
+        "roh": "Giulia Sprint GT",
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 2,
+          "zitat": "Giulia Sprint GT",
+          "bbox": [
+            149.0,
+            212.0,
+            597.0,
+            237.0
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": true
+      },
+      "baujahr": {
+        "name": "baujahr",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": true
+      },
+      "datum": {
+        "name": "datum",
+        "wert": "2023-06-02",
+        "roh": "2023-06-02",
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 4,
+          "zitat": "Service am 02.06.2023 bei km 76.120",
+          "bbox": [
+            150.0,
+            294.0,
+            728.0,
+            319.0
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": true
+      },
+      "kilometerstand": {
+        "name": "kilometerstand",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [
+          "Pflichtfeld für diesen Dokumenttyp fehlt"
+        ],
+        "pruefen": true
+      },
+      "einheit": {
+        "name": "einheit",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": true
+      },
+      "betrag": {
+        "name": "betrag",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": true
+      },
+      "waehrung": {
+        "name": "waehrung",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": true
+      },
+      "aussteller": {
+        "name": "aussteller",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.72,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [
+          "Pflichtfeld für diesen Dokumenttyp fehlt"
+        ],
+        "pruefen": true
+      }
+    }
+  },
+  {
+    "dokument": "G1_rechnung_1979",
+    "backend": "regel",
+    "hinweise": [],
+    "felder": {
+      "dokumenttyp": {
+        "name": "dokumenttyp",
+        "wert": "rechnung",
+        "roh": "rechnung",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 3,
+          "zitat": "Rechnung vom 21.09.1979",
+          "bbox": [
+            50.0,
+            90.7,
+            188.0,
+            103.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "fahrgestellnummer": {
+        "name": "fahrgestellnummer",
+        "wert": "5712345",
+        "roh": "5 712 345",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 5,
+          "zitat": "Fahrgestell-Nr. 5 712 345",
+          "bbox": [
+            50.0,
+            120.7,
+            200.0,
+            133.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "marke": {
+        "name": "marke",
+        "wert": "Volkswagen",
+        "roh": "VW",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 4,
+          "zitat": "VW",
+          "bbox": [
+            50.0,
+            105.7,
+            212.0,
+            118.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "modell": {
+        "name": "modell",
+        "wert": "Käfer 1200",
+        "roh": "Käfer 1200",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 4,
+          "zitat": "Käfer 1200",
+          "bbox": [
+            50.0,
+            105.7,
+            212.0,
+            118.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "baujahr": {
+        "name": "baujahr",
+        "wert": 1963,
+        "roh": "1963",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 4,
+          "zitat": "Baujahr 1963",
+          "bbox": [
+            50.0,
+            105.7,
+            212.0,
+            118.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "datum": {
+        "name": "datum",
+        "wert": "1979-09-21",
+        "roh": "1979-09-21",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 3,
+          "zitat": "Rechnung vom 21.09.1979",
+          "bbox": [
+            50.0,
+            90.7,
+            188.0,
+            103.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "kilometerstand": {
+        "name": "kilometerstand",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "einheit": {
+        "name": "einheit",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "betrag": {
+        "name": "betrag",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [
+          "Pflichtfeld für diesen Dokumenttyp fehlt"
+        ],
+        "pruefen": true
+      },
+      "waehrung": {
+        "name": "waehrung",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [
+          "Pflichtfeld für diesen Dokumenttyp fehlt"
+        ],
+        "pruefen": true
+      },
+      "aussteller": {
+        "name": "aussteller",
+        "wert": "Kfz",
+        "roh": "Kfz",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 1,
+          "zitat": "Kfz-Meisterbetrieb Hans Brenner",
+          "bbox": [
+            50.0,
+            59.9,
+            236.0,
+            73.9
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      }
+    }
+  },
+  {
+    "dokument": "G2_quittung_1985",
+    "backend": "regel",
+    "hinweise": [],
+    "felder": {
+      "dokumenttyp": {
+        "name": "dokumenttyp",
+        "wert": "rechnung",
+        "roh": "rechnung",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 1,
+          "zitat": "Quittung",
+          "bbox": [
+            50.0,
+            59.9,
+            98.0,
+            73.9
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "fahrgestellnummer": {
+        "name": "fahrgestellnummer",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "marke": {
+        "name": "marke",
+        "wert": "Volkswagen",
+        "roh": "VW",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 3,
+          "zitat": "VW",
+          "bbox": [
+            50.0,
+            90.7,
+            260.0,
+            103.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "modell": {
+        "name": "modell",
+        "wert": "Käfer",
+        "roh": "Käfer",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 3,
+          "zitat": "Käfer",
+          "bbox": [
+            50.0,
+            90.7,
+            260.0,
+            103.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "baujahr": {
+        "name": "baujahr",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "datum": {
+        "name": "datum",
+        "wert": "1985-04-30",
+        "roh": "1985-04-30",
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "B",
+        "evidenz": {
+          "seite": 1,
+          "zeile": 6,
+          "zitat": "Esslingen, 30.04.1985",
+          "bbox": [
+            50.0,
+            135.7,
+            176.0,
+            148.2
+          ],
+          "beleg": "exakt"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "kilometerstand": {
+        "name": "kilometerstand",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "einheit": {
+        "name": "einheit",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [],
+        "pruefen": false
+      },
+      "betrag": {
+        "name": "betrag",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [
+          "Pflichtfeld für diesen Dokumenttyp fehlt"
+        ],
+        "pruefen": true
+      },
+      "waehrung": {
+        "name": "waehrung",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [
+          "Pflichtfeld für diesen Dokumenttyp fehlt"
+        ],
+        "pruefen": true
+      },
+      "aussteller": {
+        "name": "aussteller",
+        "wert": null,
+        "roh": null,
+        "konfidenz_modell": null,
+        "konfidenz": 0.8,
+        "evidenzgrad": "D",
+        "evidenz": {
+          "seite": null,
+          "zeile": null,
+          "zitat": "",
+          "bbox": null,
+          "beleg": "nein"
+        },
+        "probleme": [
+          "Pflichtfeld für diesen Dokumenttyp fehlt"
+        ],
+        "pruefen": true
+      }
+    }
+  }
+]

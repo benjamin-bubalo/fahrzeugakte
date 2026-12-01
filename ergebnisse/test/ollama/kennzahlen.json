@@ -1,0 +1,94 @@
+{
+  "felder_gesamt": 66,
+  "trefferquote": 0.9393939393939394,
+  "je_feld": {
+    "dokumenttyp": 0.8333333333333334,
+    "fahrgestellnummer": 1.0,
+    "marke": 1.0,
+    "modell": 1.0,
+    "baujahr": 1.0,
+    "datum": 1.0,
+    "kilometerstand": 1.0,
+    "einheit": 1.0,
+    "betrag": 1.0,
+    "waehrung": 1.0,
+    "aussteller": 0.5
+  },
+  "auto_uebernommen": 49,
+  "stille_fehler": 0,
+  "fehlerquote_auto": 0.0,
+  "pruefschleife": 17,
+  "anteil_pruefschleife": 0.25757575757575757,
+  "fehler_gesamt": 4,
+  "fehler_abgefangen": 4,
+  "kalibrierung": [
+    {
+      "bereich": "0.00–0.50",
+      "anzahl": 7,
+      "trefferquote": 0.5714285714285714
+    },
+    {
+      "bereich": "0.50–0.75",
+      "anzahl": 9,
+      "trefferquote": 1.0
+    },
+    {
+      "bereich": "0.75–0.90",
+      "anzahl": 3,
+      "trefferquote": 0.6666666666666666
+    },
+    {
+      "bereich": "0.90–1.00",
+      "anzahl": 47,
+      "trefferquote": 1.0
+    }
+  ],
+  "fehlerliste": [
+    {
+      "dokument": "E2_certificat_2010",
+      "feld": "aussteller",
+      "ist": null,
+      "soll": "Expertises Automobiles Romandes Sàrl",
+      "pruefen": true,
+      "konfidenz": 0.8
+    },
+    {
+      "dokument": "F1_kaufvertrag_2021",
+      "feld": "aussteller",
+      "ist": null,
+      "soll": "Sandra Frei",
+      "pruefen": true,
+      "konfidenz": 0.0
+    },
+    {
+      "dokument": "G2_quittung_1985",
+      "feld": "dokumenttyp",
+      "ist": null,
+      "soll": "rechnung",
+      "pruefen": true,
+      "konfidenz": 0.0
+    },
+    {
+      "dokument": "G2_quittung_1985",
+      "feld": "aussteller",
+      "ist": null,
+      "soll": "Reifen Hug",
+      "pruefen": true,
+      "konfidenz": 0.0
+    }
+  ],
+  "zuordnung": "6/6",
+  "duplikate": {
+    "gefunden": [],
+    "erwartet": [],
+    "treffer": 0,
+    "fehlalarme": 0
+  },
+  "km_konflikte": {
+    "gefunden": [],
+    "erwartet": [],
+    "treffer": 0,
+    "fehlalarme": 0
+  },
+  "laufzeit_s": 0.1
+}

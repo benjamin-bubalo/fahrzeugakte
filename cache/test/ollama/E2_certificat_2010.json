@@ -1,0 +1,53 @@
+{
+  "modell": "qwen2.5:7b",
+  "felder": {
+    "dokumenttyp": {
+      "wert": "zertifikat",
+      "zeile": 2,
+      "zitat": "CERTIFICAT D'AUTHENTICITÉ",
+      "konfidenz": 1
+    },
+    "marke": {
+      "wert": "Ferrari",
+      "zeile": 3,
+      "zitat": "Marque : Ferrari",
+      "konfidenz": 1
+    },
+    "modell": {
+      "wert": "308 GTB Vetroresina",
+      "zeile": 4,
+      "zitat": "Modèle : 308 GTB Vetroresina",
+      "konfidenz": 1
+    },
+    "baujahr": {
+      "wert": 1978,
+      "zeile": 5,
+      "zitat": "Année de construction : 1978",
+      "konfidenz": 1
+    },
+    "fahrgestellnummer": {
+      "wert": "F106AB24567",
+      "zeile": 6,
+      "zitat": "Numéro de châssis : F106AB24567",
+      "konfidenz": 1
+    },
+    "kilometerstand": {
+      "wert": 41200,
+      "zeile": 7,
+      "zitat": "Kilométrage relevé : 41 200 km",
+      "konfidenz": 1
+    },
+    "einheit": {
+      "wert": "km",
+      "zeile": 7,
+      "zitat": "Kilométrage relevé : 41 200 km",
+      "konfidenz": 1
+    },
+    "datum": {
+      "wert": "2010-11-04",
+      "zeile": 8,
+      "zitat": "Genève, le 4 novembre 2010",
+      "konfidenz": 1
+    }
+  }
+}

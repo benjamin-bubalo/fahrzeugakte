@@ -1,0 +1,65 @@
+{
+ "hinweis": "OCR, mittlere Erkennungssicherheit 94 %",
+ "zeilen": [
+  {
+   "seite": 1,
+   "text": "WARTUNGSNACHWEIS",
+   "bbox": [
+    149.0,
+    171.0,
+    415.0,
+    190.0
+   ]
+  },
+  {
+   "seite": 1,
+   "text": "Alfa Romeo Giulia Sprint GT",
+   "bbox": [
+    149.0,
+    212.0,
+    597.0,
+    237.0
+   ]
+  },
+  {
+   "seite": 1,
+   "text": "Fahrgestell AR601234",
+   "bbox": [
+    150.0,
+    254.0,
+    479.0,
+    276.0
+   ]
+  },
+  {
+   "seite": 1,
+   "text": "Service am 02.06.2023 bei km 76.120",
+   "bbox": [
+    150.0,
+    294.0,
+    728.0,
+    319.0
+   ]
+  },
+  {
+   "seite": 1,
+   "text": "Ölwechsel, Ventilspiel, Zündung eingestellt",
+   "bbox": [
+    149.0,
+    333.0,
+    862.0,
+    365.0
+   ]
+  },
+  {
+   "seite": 1,
+   "text": "Garage Bellavista GmbH, Schaffhausen",
+   "bbox": [
+    149.0,
+    380.0,
+    745.0,
+    404.0
+   ]
+  }
+ ]
+}

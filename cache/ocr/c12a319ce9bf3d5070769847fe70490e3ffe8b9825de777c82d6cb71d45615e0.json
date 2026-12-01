@@ -1,0 +1,85 @@
+{
+ "hinweis": "OCR, mittlere Erkennungssicherheit 89 %",
+ "zeilen": [
+  {
+   "seite": 1,
+   "text": "SERVICEHEFT - Wartungsnachweis",
+   "bbox": [
+    155.0,
+    168.0,
+    652.0,
+    195.0
+   ]
+  },
+  {
+   "seite": 1,
+   "text": "Fahrzeug: Porsche 911. T 2.4",
+   "bbox": [
+    154.0,
+    251.0,
+    599.0,
+    275.0
+   ]
+  },
+  {
+   "seite": 1,
+   "text": "Fahrgestellnummer: 9112100456",
+   "bbox": [
+    153.0,
+    292.0,
+    633.0,
+    317.0
+   ]
+  },
+  {
+   "seite": 1,
+   "text": "Datum: 22.05.2004",
+   "bbox": [
+    152.0,
+    377.0,
+    431.0,
+    398.0
+   ]
+  },
+  {
+   "seite": 1,
+   "text": "Kilometerstand: 97'650. km",
+   "bbox": [
+    151.0,
+    417.0,
+    567.0,
+    440.0
+   ]
+  },
+  {
+   "seite": 1,
+   "text": "Ausgefiihrt: grosser Service, Öl- und Filterwechsel,",
+   "bbox": [
+    150.0,
+    460.0,
+    992.0,
+    496.0
+   ]
+  },
+  {
+   "seite": 1,
+   "text": "Ventilspiel geprüft, Keilriemen ersetzt",
+   "bbox": [
+    149.0,
+    502.0,
+    796.0,
+    528.0
+   ]
+  },
+  {
+   "seite": 1,
+   "text": "Stempel: Sportwagen Service Brunner, Uster",
+   "bbox": [
+    150.0,
+    585.0,
+    846.0,
+    614.0
+   ]
+  }
+ ]
+}

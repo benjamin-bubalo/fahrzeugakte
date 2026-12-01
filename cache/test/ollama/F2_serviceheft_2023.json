@@ -1,0 +1,53 @@
+{
+  "modell": "qwen2.5:7b",
+  "felder": {
+    "dokumenttyp": {
+      "wert": "serviceheft",
+      "zeile": 1,
+      "zitat": "WARTUNGSNACHWEIS",
+      "konfidenz": 1
+    },
+    "marke": {
+      "wert": "Alfa Romeo",
+      "zeile": 2,
+      "zitat": "Alfa Romeo Giulia Sprint GT",
+      "konfidenz": 1
+    },
+    "modell": {
+      "wert": "Giulia Sprint GT",
+      "zeile": 2,
+      "zitat": "Alfa Romeo Giulia Sprint GT",
+      "konfidenz": 1
+    },
+    "fahrgestellnummer": {
+      "wert": "AR601234",
+      "zeile": 3,
+      "zitat": "Fahrgestell AR601234",
+      "konfidenz": 1
+    },
+    "datum": {
+      "wert": "02.06.2023",
+      "zeile": 4,
+      "zitat": "Service am 02.06.2023",
+      "konfidenz": 1
+    },
+    "kilometerstand": {
+      "wert": 76120,
+      "zeile": 4,
+      "zitat": "km 76.120",
+      "konfidenz": 1
+    },
+    "einheit": {
+      "wert": "km",
+      "zeile": 4,
+      "zitat": "km 76.120",
+      "konfidenz": 1
+    },
+    "aussteller": {
+      "wert": "Garage Bellavista GmbH",
+      "zeile": 6,
+      "zitat": "Garage Bellavista GmbH, Schaffhausen",
+      "konfidenz": 1
+    }
+  }
+}

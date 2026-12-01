@@ -1,0 +1,234 @@
+{
+  "akten": [
+    {
+      "fahrgestellnummer": "9112100456",
+      "stammdaten": {
+        "marke": {
+          "wert": "Porsche",
+          "quelle": "A1_rechnung_1998",
+          "evidenz": "Originalbeleg Werkstatt oder Händler",
+          "belegt_durch": 4
+        },
+        "modell": {
+          "wert": "911 T 2.4 Coupé",
+          "quelle": "A1_rechnung_1998",
+          "evidenz": "Originalbeleg Werkstatt oder Händler",
+          "belegt_durch": 4
+        },
+        "baujahr": {
+          "wert": 1972,
+          "quelle": "A1_rechnung_1998",
+          "evidenz": "Originalbeleg Werkstatt oder Händler",
+          "belegt_durch": 2
+        }
+      },
+      "dokumente": [
+        "A1_rechnung_1998",
+        "A2_serviceheft_2004",
+        "A3_kaufvertrag_2019",
+        "A4_rechnung_1998_kopie"
+      ],
+      "duplikate": [
+        [
+          "A1_rechnung_1998",
+          "A4_rechnung_1998_kopie"
+        ]
+      ],
+      "km_historie": [
+        {
+          "datum": "1998-03-14",
+          "km": 84200,
+          "dokument": "A1_rechnung_1998",
+          "evidenzgrad": "B",
+          "original": "84200 km"
+        },
+        {
+          "datum": "2004-05-22",
+          "km": 97650,
+          "dokument": "A2_serviceheft_2004",
+          "evidenzgrad": "B",
+          "original": "97650 km"
+        },
+        {
+          "datum": "2019-09-03",
+          "km": 112000,
+          "dokument": "A3_kaufvertrag_2019",
+          "evidenzgrad": "C",
+          "original": "112000 km"
+        }
+      ],
+      "konflikte": [],
+      "pruefpunkte": []
+    },
+    {
+      "fahrgestellnummer": "11304412004567",
+      "stammdaten": {
+        "marke": {
+          "wert": "Mercedes-Benz",
+          "quelle": "B1_zertifikat_2015",
+          "evidenz": "Zertifikat / Herstellerbeleg",
+          "belegt_durch": 3
+        },
+        "modell": {
+          "wert": "280 SL",
+          "quelle": "B2_rechnung_1987",
+          "evidenz": "Originalbeleg Werkstatt oder Händler",
+          "belegt_durch": 2
+        },
+        "baujahr": {
+          "wert": 1969,
+          "quelle": "B1_zertifikat_2015",
+          "evidenz": "Zertifikat / Herstellerbeleg",
+          "belegt_durch": 1
+        }
+      },
+      "dokumente": [
+        "B1_zertifikat_2015",
+        "B2_rechnung_1987",
+        "B3_rechnung_2016"
+      ],
+      "duplikate": [],
+      "km_historie": [
+        {
+          "datum": "1987-11-02",
+          "km": 98300,
+          "dokument": "B2_rechnung_1987",
+          "evidenzgrad": "B",
+          "original": "98300 km"
+        },
+        {
+          "datum": "2015-06-11",
+          "km": 143500,
+          "dokument": "B1_zertifikat_2015",
+          "evidenzgrad": "A",
+          "original": "143500 km"
+        },
+        {
+          "datum": "2016-04-07",
+          "km": 141900,
+          "dokument": "B3_rechnung_2016",
+          "evidenzgrad": "B",
+          "original": "141900 km"
+        }
+      ],
+      "konflikte": [
+        {
+          "typ": "km_rueckgang",
+          "dokumente": [
+            "B1_zertifikat_2015",
+            "B3_rechnung_2016"
+          ],
+          "text": "Kilometerstand sinkt von 143'500 km (2015-06-11) auf 141'900 km (2016-04-07): Tachotausch, Ablesefehler oder Manipulation? Beleg prüfen."
+        }
+      ],
+      "pruefpunkte": [
+        {
+          "typ": "fgnr_schreibweise",
+          "dokument": "B3_rechnung_2016",
+          "fahrzeug": "11304412004567",
+          "text": "Fahrgestellnummer '113O4412004567' nur nach Korrektur O/0 bzw. I/1 identisch"
+        }
+      ]
+    },
+    {
+      "fahrgestellnummer": "1E10123",
+      "stammdaten": {
+        "marke": {
+          "wert": "Jaguar",
+          "quelle": "C1_invoice_2011",
+          "evidenz": "Originalbeleg Werkstatt oder Händler",
+          "belegt_durch": 1
+        },
+        "modell": {
+          "wert": "E-Type Series 1 4.2 Roadster",
+          "quelle": "C1_invoice_2011",
+          "evidenz": "Originalbeleg Werkstatt oder Händler",
+          "belegt_durch": 1
+        },
+        "baujahr": null
+      },
+      "dokumente": [
+        "C1_invoice_2011"
+      ],
+      "duplikate": [],
+      "km_historie": [
+        {
+          "datum": "2011-08-18",
+          "km": 98556,
+          "dokument": "C1_invoice_2011",
+          "evidenzgrad": "B",
+          "original": "61240 mi"
+        }
+      ],
+      "konflikte": [],
+      "pruefpunkte": []
+    },
+    {
+      "fahrgestellnummer": "WBSAK0309J2195472",
+      "stammdaten": {
+        "marke": {
+          "wert": "BMW",
+          "quelle": "D1_serviceheft_2001",
+          "evidenz": "Originalbeleg Werkstatt oder Händler",
+          "belegt_durch": 2
+        },
+        "modell": {
+          "wert": "M3",
+          "quelle": "D1_serviceheft_2001",
+          "evidenz": "Originalbeleg Werkstatt oder Händler",
+          "belegt_durch": 2
+        },
+        "baujahr": {
+          "wert": 1988,
+          "quelle": "D1_serviceheft_2001",
+          "evidenz": "Originalbeleg Werkstatt oder Händler",
+          "belegt_durch": 2
+        }
+      },
+      "dokumente": [
+        "D1_serviceheft_2001",
+        "D2_rechnung_2022"
+      ],
+      "duplikate": [],
+      "km_historie": [
+        {
+          "datum": "2001-10-09",
+          "km": 152300,
+          "dokument": "D1_serviceheft_2001",
+          "evidenzgrad": "B",
+          "original": "152300 km"
+        },
+        {
+          "datum": "2022-02-28",
+          "km": 187450,
+          "dokument": "D2_rechnung_2022",
+          "evidenzgrad": "B",
+          "original": "187450 km"
+        }
+      ],
+      "konflikte": [],
+      "pruefpunkte": [
+        {
+          "typ": "fgnr_abweichung",
+          "dokument": "D2_rechnung_2022",
+          "fahrzeug": "WBSAK0309J2195472",
+          "text": "Fahrgestellnummer 'WBSAK0309J2195427' weicht um 2 Zeichen von 'WBSAK0309J2195472' ab (Tippfehler oder anderes Fahrzeug?)"
+        }
+      ]
+    }
+  ],
+  "nicht_zugeordnet": [
+    {
+      "typ": "ohne_fgnr",
+      "dokument": "C3_zertifikat_2012",
+      "fahrzeug": null,
+      "text": "Keine Fahrgestellnummer erkannt – Zuordnung manuell nötig"
+    },
+    {
+      "typ": "ohne_fgnr",
+      "dokument": "C2_kaufvertrag_2018",
+      "fahrzeug": null,
+      "text": "Keine Fahrgestellnummer erkannt – Zuordnung manuell nötig"
+    }
+  ]
+}

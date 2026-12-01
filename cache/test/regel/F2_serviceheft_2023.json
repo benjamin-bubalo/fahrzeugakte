@@ -1,0 +1,60 @@
+{
+  "modell": "regex",
+  "felder": {
+    "dokumenttyp": {
+      "wert": "serviceheft",
+      "zeile": 1,
+      "zitat": "WARTUNGSNACHWEIS"
+    },
+    "fahrgestellnummer": {
+      "wert": "AR601234",
+      "zeile": 3,
+      "zitat": "Fahrgestell AR601234"
+    },
+    "marke": {
+      "wert": "Alfa Romeo",
+      "zeile": 2,
+      "zitat": "Alfa Romeo"
+    },
+    "modell": {
+      "wert": "Giulia Sprint GT",
+      "zeile": 2,
+      "zitat": "Giulia Sprint GT"
+    },
+    "baujahr": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "datum": {
+      "wert": "2023-06-02",
+      "zeile": 4,
+      "zitat": "Service am 02.06.2023 bei km 76.120"
+    },
+    "kilometerstand": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "einheit": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "betrag": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "waehrung": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "aussteller": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    }
+  }
+}

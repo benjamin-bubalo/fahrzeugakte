@@ -1,0 +1,60 @@
+{
+  "modell": "regex",
+  "felder": {
+    "dokumenttyp": {
+      "wert": "rechnung",
+      "zeile": 3,
+      "zitat": "Rechnung Nr. 22-0517   Datum: 28.02.2022"
+    },
+    "fahrgestellnummer": {
+      "wert": "WBSAK0309J2195427",
+      "zeile": 5,
+      "zitat": "FIN: WBSAK0309J2195427"
+    },
+    "marke": {
+      "wert": "BMW",
+      "zeile": 4,
+      "zitat": "BMW"
+    },
+    "modell": {
+      "wert": "M3",
+      "zeile": 4,
+      "zitat": "M3"
+    },
+    "baujahr": {
+      "wert": "1988",
+      "zeile": 4,
+      "zitat": "Baujahr 1988"
+    },
+    "datum": {
+      "wert": "2022-02-28",
+      "zeile": 3,
+      "zitat": "Rechnung Nr. 22-0517   Datum: 28.02.2022"
+    },
+    "kilometerstand": {
+      "wert": "187'450",
+      "zeile": 6,
+      "zitat": "Kilometerstand: 187'450 km"
+    },
+    "einheit": {
+      "wert": "km",
+      "zeile": 6,
+      "zitat": "Kilometerstand: 187'450 km"
+    },
+    "betrag": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "waehrung": {
+      "wert": null,
+      "zeile": null,
+      "zitat": ""
+    },
+    "aussteller": {
+      "wert": "Motorsport Technik Gerber GmbH",
+      "zeile": 1,
+      "zitat": "Motorsport Technik Gerber GmbH"
+    }
+  }
+}

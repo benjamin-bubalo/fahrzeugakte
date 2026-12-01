@@ -1,0 +1,29 @@
+﻿dokument;feld;wert;konfidenz;seite;zeile;zitat;grund
+E1_fattura_2009;datum;;0.8;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+E1_fattura_2009;kilometerstand;;0.8;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+E1_fattura_2009;aussteller;;0.8;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+E2_certificat_2010;fahrgestellnummer;;0.8;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+E2_certificat_2010;modell;;0.8;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+E2_certificat_2010;datum;;0.8;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+E2_certificat_2010;aussteller;;0.8;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+F1_kaufvertrag_2021;betrag;;0.8;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+F1_kaufvertrag_2021;waehrung;;0.8;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+F1_kaufvertrag_2021;aussteller;;0.8;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+F2_serviceheft_2023;dokumenttyp;serviceheft;0.72;1;1;WARTUNGSNACHWEIS;Konfidenz unter Schwelle
+F2_serviceheft_2023;fahrgestellnummer;AR601234;0.72;1;3;Fahrgestell AR601234;Konfidenz unter Schwelle
+F2_serviceheft_2023;marke;Alfa Romeo;0.72;1;2;Alfa Romeo;Konfidenz unter Schwelle
+F2_serviceheft_2023;modell;Giulia Sprint GT;0.72;1;2;Giulia Sprint GT;Konfidenz unter Schwelle
+F2_serviceheft_2023;baujahr;;0.72;;;;Konfidenz unter Schwelle
+F2_serviceheft_2023;datum;2023-06-02;0.72;1;4;Service am 02.06.2023 bei km 76.120;Konfidenz unter Schwelle
+F2_serviceheft_2023;kilometerstand;;0.72;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+F2_serviceheft_2023;einheit;;0.72;;;;Konfidenz unter Schwelle
+F2_serviceheft_2023;betrag;;0.72;;;;Konfidenz unter Schwelle
+F2_serviceheft_2023;waehrung;;0.72;;;;Konfidenz unter Schwelle
+F2_serviceheft_2023;aussteller;;0.72;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+G1_rechnung_1979;betrag;;0.8;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+G1_rechnung_1979;waehrung;;0.8;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+G2_quittung_1985;betrag;;0.8;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+G2_quittung_1985;waehrung;;0.8;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+G2_quittung_1985;aussteller;;0.8;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+E2_certificat_2010;ohne_fgnr;;;;;;Keine Fahrgestellnummer erkannt – Zuordnung manuell nötig
+G2_quittung_1985;ohne_fgnr;;;;;;Keine Fahrgestellnummer erkannt – Zuordnung manuell nötig

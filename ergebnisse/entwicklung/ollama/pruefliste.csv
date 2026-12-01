@@ -1,0 +1,17 @@
+﻿dokument;feld;wert;konfidenz;seite;zeile;zitat;grund
+A2_serviceheft_2004;baujahr;;0.72;;;;Konfidenz unter Schwelle
+A2_serviceheft_2004;betrag;;0.72;;;;Konfidenz unter Schwelle
+A2_serviceheft_2004;waehrung;;0.72;;;;Konfidenz unter Schwelle
+A3_kaufvertrag_2019;aussteller;;0.0;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+B1_zertifikat_2015;betrag;;0.0;;;;Konfidenz unter Schwelle
+B1_zertifikat_2015;waehrung;;0.0;;;;Konfidenz unter Schwelle
+B3_rechnung_2016;fahrgestellnummer;113O4412004567;0.5;1;3;Fahrgestell 113O4412004567;Buchstabe O in Fahrgestellnummer, möglicherweise Ziffer 0
+B3_rechnung_2016;baujahr;;0.0;;;;Konfidenz unter Schwelle
+C2_kaufvertrag_2018;aussteller;;0.0;;;;Pflichtfeld für diesen Dokumenttyp fehlt
+C3_zertifikat_2012;kilometerstand;;0.72;;;;Konfidenz unter Schwelle
+C3_zertifikat_2012;einheit;;0.72;;;;Konfidenz unter Schwelle
+C3_zertifikat_2012;betrag;;0.72;;;;Konfidenz unter Schwelle
+C3_zertifikat_2012;waehrung;;0.72;;;;Konfidenz unter Schwelle
+B3_rechnung_2016;fgnr_schreibweise;;;;;;Fahrgestellnummer '113O4412004567' nur nach Korrektur O/0 bzw. I/1 identisch
+B1_zertifikat_2015, B3_rechnung_2016;km_rueckgang;;;;;;Kilometerstand sinkt von 143'500 km (2015-06-11) auf 141'900 km (2016-04-07): Tachotausch, Ablesefehler oder Manipulation? Beleg prüfen.
+D2_rechnung_2022;fgnr_abweichung;;;;;;Fahrgestellnummer 'WBSAK0309J2195427' weicht um 2 Zeichen von 'WBSAK0309J2195472' ab (Tippfehler oder anderes Fahrzeug?)
