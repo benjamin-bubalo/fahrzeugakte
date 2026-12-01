@@ -263,5 +263,3 @@ fahrzeugakte/
   demo.py            erzeugt die eigenständige Demo-Seite docs/index.html
 tests/               33 Tests, u. a. Modell-Backend gegen Fake-Server, Backtest ohne Zukunftsdaten
 ```
-
-Entwickelt mit Unterstützung von KI-Coding-Werkzeugen; Ergebnisse, Messungen und Code von mir geprüft.
