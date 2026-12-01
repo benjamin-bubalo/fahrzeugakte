@@ -1,0 +1,904 @@
+quelle;datum;los;marke;modell;baujahr;fahrgestellnummer;kilometer;zustand;matching_numbers;dokumentation;ergebnis;preis;waehrung
+Alpen Classic Auctions (Gstaad);2016-01-01;L484;Alfa Romeo;Giulia Sprint GT;1966;AR001999;78840;2;nein;0.66;verkauft;45630.0;CHF
+Garage Klassik Huber (Händler);2016-01-02;L274;BMW;M3 (E30);1990;WBSAK0321100J2127330;117581;2;ja;0.2;angebot;54100.0;CHF
+Alpen Classic Auctions (Gstaad);2016-01-09;L117;Volkswagen;Käfer 1200;1964;0001518;221397;1;nein;0.37;verkauft;17270.0;CHF
+Oldtimer Galerie Rhein (Händler);2016-01-13;L296;Volkswagen;Käfer 1200;1964;0003331;93044;2;ja;0.56;angebot;16360.0;EUR
+Auktionshaus Seeblick (Zürich);2016-01-19;L837;Jaguar;E-Type Series 1 4.2 Roadster;1965;1E13146;88255;3;ja;0.6;nicht verkauft;;CHF
+Auktionshaus Seeblick (Zürich);2016-01-21;L374;Volkswagen;Käfer 1200;1965;0003701;120872;4;ja;0.53;verkauft;6040.0;CHF
+Auktionshaus Seeblick (Zürich);2016-01-21;L374;Volkswagen;Käfer 1200;1965;000370-1;120872;4;ja;0.53;verkauft;6040.0;CHF
+Rheinland Classic Auktionen (Köln);2016-02-03;L451;Jaguar;E-Type Series 1 4.2 Roadster;1964;1E12776;104537;2;nein;0.69;verkauft;146400.0;EUR
+Auktionshaus Seeblick (Zürich);2016-02-04;L288;BMW;M3 (E30);1989;WBSAK0310000J2100000;131775;3;ja;0.84;verkauft;43440.0;CHF
+Auktionshaus Seeblick (Zürich);2016-02-08;L789;Porsche;911 T 2.4 Coupé;1972;911203960;113173;1;ja;0.68;verkauft;297400.0;CHF
+Auktionshaus Seeblick (Zürich);2016-02-10;L681;Porsche;911 T 2.4 Coupé;1972;911203627;163629;3;ja;0.27;verkauft;106500.0;CHF
+Auktionshaus Seeblick (Zürich);2016-02-13;L927;Porsche;911 T 2.4 Coupé;1972;911202665;66991;4;ja;0.13;nicht verkauft;;CHF
+Rheinland Classic Auktionen (Köln);2016-02-19;L611;BMW;M3 (E30);1986;WBSAK0334420J2160126;194840;1;ja;0.71;verkauft;54200.0;EUR
+Alpen Classic Auctions (Gstaad);2016-02-25;L978;Porsche;911 T 2.4 Coupé;1973;911302221;90387;2;ja;0.63;verkauft;130600.0;CHF
+Rheinland Classic Auktionen (Köln);2016-02-27;L630;Porsche;911 T 2.4 Coupé;1973;911301-370;90863;3;ja;0.84;verkauft;73100.0;EUR
+Alpen Classic Auctions (Gstaad);2016-03-02;L850;BMW;M3 (E30);1990;WBSAK0330350J2150105;159532;3;ja;0.41;verkauft;31950.0;CHF
+Oldtimer Galerie Rhein (Händler);2016-03-02;L886;Ferrari;308 GTB;1978;F106AB02665;68611;2;nein;0.46;angebot;100100.0;EUR
+Garage Klassik Huber (Händler);2016-03-31;L839;Volkswagen;Käfer 1200;1966;0O01148;127829;2;ja;0.71;angebot;18040.0;CHF
+Marston Auctions (Coventry);2016-04-06;L302;BMW;M3 (E30);1989;WBSAK0331090J2151927;167486;4;ja;0.21;verkauft;13760.0;GBP
+Alpen Classic Auctions (Gstaad);2016-04-09;L271;Ferrari;308 GTB;1977;F106AB03664;29826;4;nein;0.69;verkauft;54800.0;CHF
+Rheinland Classic Auktionen (Köln);2016-04-11;L157;Porsche;911 T 2.4 Coupé;1973;911303553;126094;2;ja;0.4;verkauft;85700.0;EUR
+Oldtimer Galerie Rhein (Händler);2016-04-13;L684;Jaguar;E-Type Series 1 4.2 Roadster;1967;1E12110;97004;3;nein;0.76;angebot;124000.0;EUR
+Garage Klassik Huber (Händler);2016-04-18;L215;Alfa Romeo;Giulia Sprint GT;1965;AR002554;60333;3;ja;0.89;angebot;42590.0;CHF
+Garage Klassik Huber (Händler);2016-05-03;L690;Ferrari;308 GTB;1976;F106AB03553;48164;3;ja;0.67;angebot;128800.0;CHF
+Oldtimer Galerie Rhein (Händler);2016-05-04;L166;BMW;M3 (E30);1988;WBSAK0331830J2153749;222433;2;ja;0.62;angebot;75800.0;EUR
+Auktionshaus Seeblick (Zürich);2016-05-11;L179;Mercedes-Benz;280 SL;1970;1130440002295;65439;2;ja;0.49;verkauft;144000.0;CHF
+Rheinland Classic Auktionen (Köln);2016-05-13;L723;Ferrari;308 GTB;1977;F106AB03701;90574;2;nein;0.64;verkauft;83900.0;EUR
+Alpen Classic Auctions (Gstaad);2016-05-16;L433;Volkswagen;Käfer 1200;1961;0002813;124363;3;ja;0.28;verkauft;9410.0;CHF
+Oldtimer Galerie Rhein (Händler);2016-05-18;L983;BMW;M3 (E30);1986;WBSAK0327390J2142817;119755;2;ja;0.35;angebot;78900.0;EUR
+Marston Auctions (Coventry);2016-05-21;L929;BMW;M3 (E30);1987;WBSAK0316660J2116398;81344;2;nein;0.6;verkauft;32440.0;GBP
+Garage Klassik Huber (Händler);2016-05-22;L142;BMW;M3 (E30);1988;WBSAKO312960J2107288;116231;1;nein;0.88;angebot;95200.0;CHF
+Auktionshaus Seeblick (Zürich);2016-05-27;L339;Mercedes-Benz;280 SL;1968;113 044 8002850;188589;2;ja;0.51;verkauft;91700.0;CHF
+Auktionshaus Seeblick (Zürich);2016-06-03;L543;Alfa Romeo;Giulia Sprint GT;1964;AR003590;92385;2;nein;0.58;verkauft;42530.0;CHF
+Garage Klassik Huber (Händler);2016-06-05;L978;Alfa Romeo;Giulia Sprint GT;1964;AR0 019 62;56268;2;ja;0.51;angebot;89800.0;CHF
+Alpen Classic Auctions (Gstaad);2016-06-07;L780;Ferrari;308 GTB;1980;F106AB02184;47425;3;ja;0.72;verkauft;61700.0;CHF
+Alpen Classic Auctions (Gstaad);2016-06-13;L741;Jaguar;E-Type Series 1 4.2 Roadster;1965;1E12813;39781;2;ja;0.89;verkauft;153600.0;CHF
+Alpen Classic Auctions (Gstaad);2016-06-19;L683;Ferrari;308 GTB;1977;F10 6AB 02480;77391;3;ja;0.68;verkauft;76000.0;CHF
+Rheinland Classic Auktionen (Köln);2016-06-23;L510;Porsche;911 T 2.4 Coupé;1972;911202887;78116;1;nein;0.47;nicht verkauft;;EUR
+Rheinland Classic Auktionen (Köln);2016-06-23;L510;Porsche;911 T 2.4 Coupé;1972;911 202 887;78116;1;nein;0.47;nicht verkauft;;EUR
+Garage Klassik Huber (Händler);2016-06-24;L392;Jaguar;E-Type Series 1 4.2 Roadster;1965;1E13035;76561;4;ja;0.81;angebot;69100.0;CHF
+Garage Klassik Huber (Händler);2016-06-24;L761;Mercedes-Benz;280 SL;1970;113044-0004108;129474;2;ja;0.23;angebot;146900.0;CHF
+Alpen Classic Auctions (Gstaad);2016-06-25;L211;Porsche;911 T 2.4 Coupé;1972;911201481;229895;2;nein;0.22;verkauft;85100.0;CHF
+Alpen Classic Auctions (Gstaad);2016-06-28;L887;Alfa Romeo;Giulia Sprint GT;1966;AR003701;67555;2;ja;0.85;verkauft;67900.0;CHF
+Rheinland Classic Auktionen (Köln);2016-07-05;L554;Jaguar;E-Type Series 1 4.2 Roadster;1964;1E12887;81807;3;ja;0.4;verkauft;141900.0;EUR
+Alpen Classic Auctions (Gstaad);2016-07-10;L836;Ferrari;308 GTB;1979;F106AB03812;51664;4;ja;0.39;verkauft;34270.0;CHF
+Alpen Classic Auctions (Gstaad);2016-07-20;L276;BMW;M3 (E30);1988;WBSAK0338490J2170147;108425;2;ja;0.22;verkauft;42130.0;CHF
+Auktionshaus Seeblick (Zürich);2016-07-25;L273;Mercedes-Benz;280 SL;1970;1130440002110;114577;3;ja;0.73;verkauft;61300.0;CHF
+Marston Auctions (Coventry);2016-07-26;L978;Mercedes-Benz;280 SL;1971;1130441002591;147797;3;ja;0.79;verkauft;60700.0;GBP
+Rheinland Classic Auktionen (Köln);2016-07-31;L244;Ferrari;308 GTB;1976;F1O6AB03146;55130;2;ja;0.62;verkauft;93800.0;EUR
+Garage Klassik Huber (Händler);2016-08-02;L490;Alfa Romeo;Giulia Sprint GT;1963;AR003960;80305;3;ja;0.45;angebot;40000.0;CHF
+Rheinland Classic Auktionen (Köln);2016-08-05;L741;Ferrari;308 GTB;1980;F10 6AB 02554;89271;2;nein;0.28;verkauft;77000.0;EUR
+Rheinland Classic Auktionen (Köln);2016-08-05;L741;Ferrari;308 GTB;1980;F106AB02554;89271;2;nein;0.28;verkauft;77000.0;EUR
+Rheinland Classic Auktionen (Köln);2016-08-08;L646;Mercedes-Benz;280 SL;1970;113 044 0003442;111844;4;ja;0.24;verkauft;35480.0;EUR
+Marston Auctions (Coventry);2016-08-10;L410;Mercedes-Benz;280 SL;1970;113 044 0002480;163341;4;nein;0.29;verkauft;22000.0;GBP
+Auktionshaus Seeblick (Zürich);2016-08-15;L426;Volkswagen;Käfer 1200;1961;0002813;127948;3;ja;0.28;verkauft;13050.0;CHF
+Auktionshaus Seeblick (Zürich);2016-08-15;L662;Ferrari;308 GTB;1976;F106AB02591;51826;1;nein;0.48;verkauft;103900.0;CHF
+Oldtimer Galerie Rhein (Händler);2016-09-01;L463;Alfa Romeo;Giulia Sprint GT;1966;AR001999;79625;2;nein;0.66;angebot;53200.0;EUR
+Oldtimer Galerie Rhein (Händler);2016-09-01;L463;Alfa Romeo;Giulia Sprint GT;1966;AR001999;79625;2;nein;0.66;angebot;53200.0;EUR
+Alpen Classic Auctions (Gstaad);2016-09-05;L704;Alfa Romeo;Giulia Sprint GT;1964;AR002184;144230;4;ja;0.72;verkauft;19750.0;CHF
+Oldtimer Galerie Rhein (Händler);2016-09-06;L467;Porsche;911 T 2.4 Coupé;1973;911301296;97511;3;ja;0.35;angebot;101700.0;EUR
+Marston Auctions (Coventry);2016-09-07;L301;Ferrari;308 GTB;1980;F106AB02702;39454;3;nein;0.41;verkauft;32410.0;GBP
+Oldtimer Galerie Rhein (Händler);2016-09-08;L144;Porsche;911 T 2.4 Coupé;1972;911202998;64293;1;ja;0.71;angebot;272000.0;EUR
+Auktionshaus Seeblick (Zürich);2016-09-09;L610;Alfa Romeo;Giulia Sprint GT;1963;AR002480;101218;2;ja;0.34;verkauft;54500.0;CHF
+Rheinland Classic Auktionen (Köln);2016-09-12;L539;Volkswagen;Käfer 1200;1961;0003072;114300;2;nein;0.58;verkauft;9210.0;EUR
+Alpen Classic Auctions (Gstaad);2016-09-15;L481;BMW;M3 (E30);1988;WBSAK0-331460J2152838;182603;3;ja;0.66;verkauft;41300.0;CHF
+Garage Klassik Huber (Händler);2016-09-25;L342;Alfa Romeo;Giulia Sprint GT;1966;AR002258;101850;2;ja;0.18;angebot;51200.0;CHF
+Marston Auctions (Coventry);2016-10-08;L639;Porsche;911 T 2.4 Coupé;1973;911301333;60507;4;nein;0.8;verkauft;32190.0;GBP
+Auktionshaus Seeblick (Zürich);2016-10-09;L253;BMW;M3 (E30);1990;WBSAK0332570J2155571;190648;2;nein;0.59;verkauft;58600.0;CHF
+Auktionshaus Seeblick (Zürich);2016-10-15;L474;Mercedes-Benz;280 SL;1970;113O440001148;99718;2;nein;0.22;verkauft;124500.0;CHF
+Auktionshaus Seeblick (Zürich);2016-10-15;L503;Porsche;911 T 2.4 Coupé;1972;911202591;126485;1;ja;0.72;verkauft;139900.0;CHF
+Marston Auctions (Coventry);2016-10-16;L388;Mercedes-Benz;280 SL;1970;113044-0001222;68425;3;ja;0.8;verkauft;61600.0;GBP
+Auktionshaus Seeblick (Zürich);2016-10-27;L817;BMW;M3 (E30);1989;WBSAKO319620J2123686;180708;2;ja;0.28;verkauft;51700.0;CHF
+Alpen Classic Auctions (Gstaad);2016-11-06;L551;BMW;M3 (E30);1987;WBSAK0325170J2137351;197041;2;nein;0.71;verkauft;44210.0;CHF
+Oldtimer Galerie Rhein (Händler);2016-11-28;L361;Porsche;911 T 2.4 Coupé;1972;911201074;129953;1;ja;0.2;angebot;193500.0;EUR
+Oldtimer Galerie Rhein (Händler);2016-11-30;L636;Mercedes-Benz;280 SL;1968;1130448002702;65370;2;ja;0.42;angebot;93200.0;EUR
+Marston Auctions (Coventry);2016-12-01;L351;Volkswagen;Käfer 1200;1960;000340-5;234128;2;nein;0.66;verkauft;7970.0;GBP
+Marston Auctions (Coventry);2016-12-02;L349;Alfa Romeo;Giulia Sprint GT;1966;AR002887;84732;2;ja;0.25;nicht verkauft;;GBP
+Marston Auctions (Coventry);2016-12-05;L710;Mercedes-Benz;280 SL;1969;1130449001888;162238;3;ja;0.63;nicht verkauft;;GBP
+Garage Klassik Huber (Händler);2016-12-16;L233;Ferrari;308 GTB;1978;F106AB04034;77791;2;ja;0.82;angebot;149700.0;CHF
+Rheinland Classic Auktionen (Köln);2016-12-17;L480;Alfa Romeo;Giulia Sprint GT;1964;AR0036-64;72371;3;ja;0.77;verkauft;26940.0;EUR
+Rheinland Classic Auktionen (Köln);2016-12-17;L480;Alfa Romeo;Giulia Sprint GT;1964;AR0 036 64;72371;3;ja;0.77;verkauft;26940.0;EUR
+Alpen Classic Auctions (Gstaad);2016-12-24;L949;Porsche;911 T 2.4 Coupé;1972;911 202 480;86593;2;nein;0.59;verkauft;115400.0;CHF
+Alpen Classic Auctions (Gstaad);2016-12-26;L982;BMW;M3 (E30);1986;WBSAK0323690J2133707;74190;4;nein;0.56;nicht verkauft;;CHF
+Alpen Classic Auctions (Gstaad);2016-12-26;L352;Porsche;911 T 2.4 Coupé;1973;911303886;158509;2;ja;0.84;verkauft;86900.0;CHF
+Alpen Classic Auctions (Gstaad);2016-12-27;L537;Mercedes-Benz;280 SL;1968;1130448003923;122135;2;ja;0.81;verkauft;115300.0;CHF
+Auktionshaus Seeblick (Zürich);2016-12-30;L539;Ferrari;308 GTB;1978;F106AB04108;69984;2;ja;0.74;verkauft;136400.0;CHF
+Oldtimer Galerie Rhein (Händler);2017-01-06;L591;Alfa Romeo;Giulia Sprint GT;1965;AR003775;87150;2;ja;0.34;angebot;56000.0;EUR
+Auktionshaus Seeblick (Zürich);2017-01-07;L209;Alfa Romeo;Giulia Sprint GT;1963;ARO02665;94587;1;nein;0.56;verkauft;62400.0;CHF
+Alpen Classic Auctions (Gstaad);2017-02-07;L617;Mercedes-Benz;280 SL;1968;1130448001814;99519;1;nein;0.53;verkauft;150400.0;CHF
+Garage Klassik Huber (Händler);2017-02-08;L409;Mercedes-Benz;280 SL;1969;113O449002739;77888;2;ja;0.28;angebot;171700.0;CHF
+Auktionshaus Seeblick (Zürich);2017-02-11;L500;Mercedes-Benz;280 SL;1968;1130448003146;161074;2;nein;0.39;verkauft;111700.0;CHF
+Alpen Classic Auctions (Gstaad);2017-02-24;L933;Mercedes-Benz;280 SL;1970;113044-0003405;268086;3;nein;0.44;verkauft;64900.0;CHF
+Auktionshaus Seeblick (Zürich);2017-03-01;L521;Ferrari;308 GTB;1977;F10 6AB 01888;46888;2;ja;0.62;verkauft;115600.0;CHF
+Marston Auctions (Coventry);2017-03-14;L730;Mercedes-Benz;280 SL;1969;1130449002369;160494;4;nein;0.36;verkauft;22890.0;GBP
+Oldtimer Galerie Rhein (Händler);2017-03-25;L782;Ferrari;308 GTB;1976;F106AB03331;91404;2;nein;0.38;angebot;96800.0;EUR
+Marston Auctions (Coventry);2017-03-27;L669;Volkswagen;Käfer 1200;1960;0003405;236834;2;nein;0.66;verkauft;7090.0;GBP
+Garage Klassik Huber (Händler);2017-04-01;L694;BMW;M3 (E30);1987;WBSAK0312590J2106377;133889;3;ja;0.55;angebot;50100.0;CHF
+Rheinland Classic Auktionen (Köln);2017-04-01;L830;Volkswagen;Käfer 1200;1965;0002480;196342;2;nein;0.32;nicht verkauft;;EUR
+Rheinland Classic Auktionen (Köln);2017-04-03;L651;Ferrari;308 GTB;1978;F106AB01148;32869;3;ja;0.89;verkauft;83500.0;EUR
+Auktionshaus Seeblick (Zürich);2017-04-04;L935;Ferrari;308 GTB;1980;F106AB02554;89580;2;nein;0.28;verkauft;93400.0;CHF
+Auktionshaus Seeblick (Zürich);2017-04-04;L935;Ferrari;308 GTB;1980;F106AB02554;89580;2;nein;0.28;verkauft;93400.0;CHF
+Rheinland Classic Auktionen (Köln);2017-04-13;L792;Porsche;911 T 2.4 Coupé;1972;9112O3516;147466;3;nein;0.3;nicht verkauft;;EUR
+Rheinland Classic Auktionen (Köln);2017-04-13;L792;Porsche;911 T 2.4 Coupé;1972;911203516;147466;3;nein;0.3;nicht verkauft;;EUR
+Marston Auctions (Coventry);2017-04-22;L373;Volkswagen;Käfer 1200;1966;0002295;86049;2;nein;0.56;verkauft;8960.0;GBP
+Rheinland Classic Auktionen (Köln);2017-04-22;L636;Volkswagen;Käfer 1200;1964;0003516;93625;3;ja;0.3;verkauft;7000.0;EUR
+Marston Auctions (Coventry);2017-04-23;L281;Porsche;911 T 2.4 Coupé;1972;9112O3479;73773;2;ja;0.26;verkauft;86600.0;GBP
+Garage Klassik Huber (Händler);2017-04-28;L472;Mercedes-Benz;280 SL;1968;1130448001444;195600;3;ja;0.63;angebot;67400.0;CHF
+Garage Klassik Huber (Händler);2017-05-05;L669;BMW;M3 (E30);1989;WBSAK0310000J2100000;135754;3;ja;0.84;angebot;59800.0;CHF
+Auktionshaus Seeblick (Zürich);2017-05-08;L351;BMW;M3 (E30);1987;WBSAK0311850J2104555;175145;3;nein;0.6;verkauft;34660.0;CHF
+Marston Auctions (Coventry);2017-05-10;L717;Ferrari;308 GTB;1979;F106AB01333;46245;2;nein;0.59;verkauft;58800.0;GBP
+Rheinland Classic Auktionen (Köln);2017-05-15;L110;Ferrari;308 GTB;1978;F106AB01370;102197;2;nein;0.9;verkauft;106800.0;EUR
+Alpen Classic Auctions (Gstaad);2017-05-15;L627;Ferrari;308 GTB;1980;F106AB03960;51711;2;nein;0.35;verkauft;105500.0;CHF
+Auktionshaus Seeblick (Zürich);2017-05-20;L868;Mercedes-Benz;280 SL;1969;113044 12 004567;128000;2;ja;0.6;verkauft;130300.0;CHF
+Rheinland Classic Auktionen (Köln);2017-05-20;L523;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E13109;95366;3;ja;0.52;verkauft;111000.0;EUR
+Auktionshaus Seeblick (Zürich);2017-05-28;L660;Volkswagen;Käfer 1200;1964;0003516;97232;3;ja;0.3;verkauft;8020.0;CHF
+Alpen Classic Auctions (Gstaad);2017-05-30;L284;Alfa Romeo;Giulia Sprint GT;1963;AR001777;57774;1;nein;0.25;verkauft;62700.0;CHF
+Oldtimer Galerie Rhein (Händler);2017-06-01;L640;Ferrari;308 GTB;1979;F106AB03812;51984;4;ja;0.39;angebot;39010.0;EUR
+Auktionshaus Seeblick (Zürich);2017-06-04;L447;Volkswagen;Käfer 1200;1960;0003405;238702;2;nein;0.66;verkauft;10500.0;CHF
+Auktionshaus Seeblick (Zürich);2017-06-04;L568;Alfa Romeo;Giulia Sprint GT;1963;AR002110;82498;4;ja;0.4;verkauft;23420.0;CHF
+Garage Klassik Huber (Händler);2017-06-06;L850;Alfa Romeo;Giulia Sprint GT;1963;AR002739;149106;2;ja;0.03;angebot;59600.0;CHF
+Alpen Classic Auctions (Gstaad);2017-06-10;L808;Ferrari;308 GTB;1980;F106AB01037;40622;1;nein;0.52;verkauft;113200.0;CHF
+Alpen Classic Auctions (Gstaad);2017-06-10;L808;Ferrari;308 GTB;1980;F10 6AB 01037;40622;1;nein;0.52;verkauft;113200.0;CHF
+Marston Auctions (Coventry);2017-06-13;L164;Ferrari;308 GTB;1976;F106AB02591;55161;1;nein;0.48;verkauft;74500.0;GBP
+Alpen Classic Auctions (Gstaad);2017-06-15;L166;Porsche;911 T 2.4 Coupé;1972;911202406;150189;3;nein;0.98;verkauft;79600.0;CHF
+Rheinland Classic Auktionen (Köln);2017-06-17;L672;Jaguar;E-Type Series 1 4.2 Roadster;1964;1E11111;124280;2;ja;0.68;verkauft;158800.0;EUR
+Rheinland Classic Auktionen (Köln);2017-06-19;L482;Alfa Romeo;Giulia Sprint GT;1966;AR001148;54327;3;ja;0.83;verkauft;36560.0;EUR
+Rheinland Classic Auktionen (Köln);2017-06-19;L482;Alfa Romeo;Giulia Sprint GT;1966;AR001148;54327;3;ja;0.83;verkauft;36560.0;EUR
+Garage Klassik Huber (Händler);2017-06-22;L288;Porsche;911 T 2.4 Coupé;1973;911302813;101597;4;nein;0.67;angebot;53600.0;CHF
+Alpen Classic Auctions (Gstaad);2017-06-22;L951;Volkswagen;Käfer 1200;1963;000344-2;83230;2;ja;0.29;verkauft;16980.0;CHF
+Marston Auctions (Coventry);2017-06-23;L435;Porsche;911 T 2.4 Coupé;1972;911203109;191631;2;nein;0.2;verkauft;66400.0;GBP
+Marston Auctions (Coventry);2017-07-23;L233;Volkswagen;Käfer 1200;1962;0003294;117200;2;ja;0.33;verkauft;8230.0;GBP
+Rheinland Classic Auktionen (Köln);2017-07-25;L231;Alfa Romeo;Giulia Sprint GT;1966;AR001148;58119;3;ja;0.83;nicht verkauft;;EUR
+Alpen Classic Auctions (Gstaad);2017-07-28;L639;Porsche;911 T 2.4 Coupé;1972;911204071;65531;3;ja;0.42;verkauft;83200.0;CHF
+Alpen Classic Auctions (Gstaad);2017-07-29;L708;Volkswagen;Käfer 1200;1966;000155-5;85337;2;ja;0.53;nicht verkauft;;CHF
+Garage Klassik Huber (Händler);2017-08-14;L845;Porsche;911 T 2.4 Coupé;1973;911303072;220180;2;ja;0.3;angebot;135400.0;CHF
+Alpen Classic Auctions (Gstaad);2017-08-22;L409;Ferrari;308 GTB;1979;F106AB02147;72847;3;ja;0.97;verkauft;60300.0;CHF
+Alpen Classic Auctions (Gstaad);2017-08-26;L544;Jaguar;E-Type Series 1 4.2 Roadster;1967;1E13331;134032;2;ja;0.61;nicht verkauft;;CHF
+Garage Klassik Huber (Händler);2017-08-28;L981;Mercedes-Benz;280 SL;1969;113 044 9002369;162417;4;nein;0.36;angebot;40530.0;CHF
+Alpen Classic Auctions (Gstaad);2017-08-29;L837;Alfa Romeo;Giulia Sprint GT;1963;AR002776;55855;2;nein;0.21;verkauft;47390.0;CHF
+Garage Klassik Huber (Händler);2017-09-03;L227;Porsche;911 T 2.4 Coupé;1972;911203627;164692;3;ja;0.27;angebot;121800.0;CHF
+Alpen Classic Auctions (Gstaad);2017-09-05;L435;Ferrari;308 GTB;1980;F10 6AB 03849;37146;3;nein;0.37;verkauft;47360.0;CHF
+Rheinland Classic Auktionen (Köln);2017-09-16;L620;Volkswagen;Käfer 1200;1964;0003738;109348;1;ja;0.65;verkauft;12040.0;EUR
+Auktionshaus Seeblick (Zürich);2017-09-18;L222;Ferrari;308 GTB;1978;F106AB01814;63103;2;ja;0.62;verkauft;120800.0;CHF
+Alpen Classic Auctions (Gstaad);2017-09-30;L937;Porsche;911 T 2.4 Coupé;1973;911301814;122567;1;ja;0.58;verkauft;130000.0;CHF
+Alpen Classic Auctions (Gstaad);2017-10-10;L285;Porsche;911 T 2.4 Coupé;1973;911302628;99682;4;ja;0.61;verkauft;75100.0;CHF
+Alpen Classic Auctions (Gstaad);2017-10-10;L285;Porsche;911 T 2.4 Coupé;1973;911302628;99682;4;ja;0.61;verkauft;75100.0;CHF
+Alpen Classic Auctions (Gstaad);2017-10-13;L195;Volkswagen;Käfer 1200;1962;0002073;103760;4;ja;0.64;verkauft;6940.0;CHF
+Alpen Classic Auctions (Gstaad);2017-10-13;L195;Volkswagen;Käfer 1200;1962;0002073;103760;4;ja;0.64;verkauft;6940.0;CHF
+Rheinland Classic Auktionen (Köln);2017-10-18;L630;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E11222;246769;4;nein;0.8;verkauft;73400.0;EUR
+Rheinland Classic Auktionen (Köln);2017-10-18;L577;BMW;M3 (E30);1991;WBS AK0 337750J2168325;127635;2;nein;0.73;verkauft;41950.0;EUR
+Auktionshaus Seeblick (Zürich);2017-10-31;L327;Jaguar;E-Type Series 1 4.2 Roadster;1965;1E11555;88556;1;nein;0.46;nicht verkauft;;CHF
+Rheinland Classic Auktionen (Köln);2017-11-01;L566;Mercedes-Benz;280 SL;1971;1130441002036;91991;2;ja;0.29;verkauft;96000.0;EUR
+Rheinland Classic Auktionen (Köln);2017-11-16;L586;Ferrari;308 GTB;1979;F106AB01925;58642;1;nein;0.85;verkauft;128300.0;EUR
+Alpen Classic Auctions (Gstaad);2017-11-27;L432;Porsche;911 T 2.4 Coupé;1972;911 202 443;70501;3;ja;0.82;verkauft;79400.0;CHF
+Oldtimer Galerie Rhein (Händler);2017-12-02;L773;Ferrari;308 GTB;1976;F10 6AB 03516;57181;3;nein;0.8;angebot;60500.0;EUR
+Marston Auctions (Coventry);2017-12-02;L599;Volkswagen;Käfer 1200;1961;0003664;88521;2;ja;0.2;verkauft;10460.0;GBP
+Alpen Classic Auctions (Gstaad);2017-12-05;L785;Mercedes-Benz;280 SL;1971;1130441001777;111606;2;nein;0.71;verkauft;85600.0;CHF
+Alpen Classic Auctions (Gstaad);2017-12-08;L880;Volkswagen;Käfer 1200;1964;0003331;94764;2;ja;0.56;verkauft;12110.0;CHF
+Rheinland Classic Auktionen (Köln);2017-12-13;L266;Jaguar;E-Type Series 1 4.2 Roadster;1967;1E13220;59377;3;ja;0.39;verkauft;76900.0;EUR
+Alpen Classic Auctions (Gstaad);2017-12-14;L825;Porsche;911 T 2.4 Coupé;1973;911304034;76106;2;ja;0.83;nicht verkauft;;CHF
+Auktionshaus Seeblick (Zürich);2017-12-15;L110;Porsche;911 T 2.4 Coupé;1972;911202295;74540;2;ja;0.91;verkauft;140000.0;CHF
+Alpen Classic Auctions (Gstaad);2017-12-15;L833;Ferrari;308 GTB;1976;F106AB03997;76623;2;nein;0.48;verkauft;74200.0;CHF
+Marston Auctions (Coventry);2017-12-17;L203;Ferrari;308 GTB;1978;F106AB02036;38955;2;ja;0.28;nicht verkauft;;GBP
+Auktionshaus Seeblick (Zürich);2017-12-31;L372;Ferrari;308 GTB;1976;F1O6AB02221;71845;2;ja;0.55;verkauft;97200.0;CHF
+Alpen Classic Auctions (Gstaad);2018-01-03;L923;BMW;M3 (E30);1991;WBSAK0327760J2143728;188076;3;ja;0.16;verkauft;44970.0;CHF
+Rheinland Classic Auktionen (Köln);2018-01-05;L867;Volkswagen;Käfer 1200;1962;000133-3;83636;3;ja;0.34;verkauft;7450.0;EUR
+Rheinland Classic Auktionen (Köln);2018-01-05;L867;Volkswagen;Käfer 1200;1962;0001333;83636;3;ja;0.34;verkauft;7450.0;EUR
+Oldtimer Galerie Rhein (Händler);2018-01-12;L283;Volkswagen;Käfer 1200;1966;0002776;162820;2;ja;0.87;angebot;16360.0;EUR
+Alpen Classic Auctions (Gstaad);2018-01-18;L412;Volkswagen;Käfer 1200;1966;0002776;165275;2;ja;0.87;verkauft;16330.0;CHF
+Marston Auctions (Coventry);2018-01-20;L991;Ferrari;308 GTB;1978;F106AB03220;95425;2;nein;0.23;nicht verkauft;;GBP
+Auktionshaus Seeblick (Zürich);2018-01-22;L339;Porsche;911 T 2.4 Coupé;1973;911301629;106357;3;ja;0.75;verkauft;106100.0;CHF
+Rheinland Classic Auktionen (Köln);2018-01-26;L469;Mercedes-Benz;280 SL;1969;1130449001666;96617;3;nein;0.4;verkauft;63000.0;EUR
+Oldtimer Galerie Rhein (Händler);2018-01-26;L192;Alfa Romeo;Giulia Sprint GT;1965;AR001222;99841;2;ja;0.33;angebot;59900.0;EUR
+Auktionshaus Seeblick (Zürich);2018-02-19;L169;Mercedes-Benz;280 SL;1971;1130441003590;108583;2;nein;0.63;verkauft;99300.0;CHF
+Auktionshaus Seeblick (Zürich);2018-02-19;L169;Mercedes-Benz;280 SL;1971;113044-1003590;108583;2;nein;0.63;verkauft;99300.0;CHF
+Alpen Classic Auctions (Gstaad);2018-02-22;L805;Ferrari;308 GTB;1980;F106AB-03886;75236;3;ja;0.73;verkauft;63000.0;CHF
+Garage Klassik Huber (Händler);2018-02-26;L711;Ferrari;308 GTB;1976;F106AB01629;69842;3;nein;0.33;angebot;60300.0;CHF
+Alpen Classic Auctions (Gstaad);2018-03-06;L456;Ferrari;308 GTB;1978;F106AB02258;84953;3;nein;0.12;verkauft;49060.0;CHF
+Alpen Classic Auctions (Gstaad);2018-03-08;L818;Mercedes-Benz;280 SL;1971;1130441002443;82672;2;nein;0.86;verkauft;116600.0;CHF
+Rheinland Classic Auktionen (Köln);2018-03-12;L374;Ferrari;308 GTB;1979;F106AB01481;49051;3;nein;0.39;verkauft;52400.0;EUR
+Auktionshaus Seeblick (Zürich);2018-03-18;L787;Volkswagen;Käfer 1200;1964;0002887;67424;1;ja;0.39;verkauft;19940.0;CHF
+Auktionshaus Seeblick (Zürich);2018-03-19;L126;BMW;M3 (E30);1991;WBSAK0319250J2122775;306887;2;ja;0.27;nicht verkauft;;CHF
+Auktionshaus Seeblick (Zürich);2018-03-22;L124;Porsche;911 T 2.4 Coupé;1973;911303923;154743;3;nein;0.81;verkauft;88900.0;CHF
+Oldtimer Galerie Rhein (Händler);2018-03-22;L390;Alfa Romeo;Giulia Sprint GT;1964;AR002073;128548;1;nein;0.75;angebot;61000.0;EUR
+Marston Auctions (Coventry);2018-03-23;L136;Alfa Romeo;Giulia Sprint GT;1964;AR001740;57540;4;nein;0.38;verkauft;12140.0;GBP
+Auktionshaus Seeblick (Zürich);2018-03-23;L407;Ferrari;308 GTB;1979;F106AB02813;31195;3;nein;0.67;verkauft;73300.0;CHF
+Rheinland Classic Auktionen (Köln);2018-03-26;L959;Mercedes-Benz;280 SL;1970;1130440001296;123876;2;ja;0.24;verkauft;85700.0;EUR
+Garage Klassik Huber (Händler);2018-04-02;L764;BMW;M3 (E30);1988;WBSAK0315550J2113665;170517;4;ja;0.53;angebot;22330.0;CHF
+Garage Klassik Huber (Händler);2018-04-12;L867;Ferrari;308 GTB;1976;F106AB01629;72917;3;nein;0.33;angebot;58300.0;CHF
+Alpen Classic Auctions (Gstaad);2018-05-01;L196;Volkswagen;Käfer 1200;1965;000 236 9;122562;3;ja;0.46;nicht verkauft;;CHF
+Alpen Classic Auctions (Gstaad);2018-05-15;L657;Ferrari;308 GTB;1980;F106AB01037;43515;1;nein;0.52;nicht verkauft;;CHF
+Garage Klassik Huber (Händler);2018-05-16;L139;Porsche;911 T 2.4 Coupé;1972;911203220;77432;2;nein;0.55;angebot;142000.0;CHF
+Auktionshaus Seeblick (Zürich);2018-05-18;L428;BMW;M3 (E30);1991;WBSAK0337750J2168325;130323;2;nein;0.73;verkauft;53800.0;CHF
+Auktionshaus Seeblick (Zürich);2018-05-25;L314;Porsche;911 T 2.4 Coupé;1973;911302961;131385;1;nein;0.41;verkauft;148700.0;CHF
+Garage Klassik Huber (Händler);2018-06-09;L745;Jaguar;E-Type Series 1 4.2 Roadster;1967;1E12295;64676;2;ja;0.74;angebot;291000.0;CHF
+Marston Auctions (Coventry);2018-06-10;L620;Alfa Romeo;Giulia Sprint GT;1965;AR001555;53679;3;nein;0.17;verkauft;25990.0;GBP
+Oldtimer Galerie Rhein (Händler);2018-06-27;L327;BMW;M3 (E30);1989;WBSAK0313330J2108199;168265;2;nein;0.65;angebot;61200.0;EUR
+Garage Klassik Huber (Händler);2018-06-30;L257;Ferrari;308 GTB;1978;F106AB01259;105160;4;nein;0.36;angebot;43770.0;CHF
+Alpen Classic Auctions (Gstaad);2018-07-01;L348;Alfa Romeo;Giulia Sprint GT;1964;AR001074;64656;3;ja;0.08;verkauft;47790.0;CHF
+Alpen Classic Auctions (Gstaad);2018-07-01;L348;Alfa Romeo;Giulia Sprint GT;1964;AR001074;64656;3;ja;0.08;verkauft;47790.0;CHF
+Auktionshaus Seeblick (Zürich);2018-07-04;L770;Ferrari;308 GTB;1977;F106AB01185;52069;3;nein;0.92;verkauft;82900.0;CHF
+Rheinland Classic Auktionen (Köln);2018-07-05;L531;Porsche;911 T 2.4 Coupé;1972;911 201 592;68562;4;nein;0.82;verkauft;46950.0;EUR
+Auktionshaus Seeblick (Zürich);2018-07-06;L796;Jaguar;E-Type Series 1 4.2 Roadster;1967;1E11814;48344;2;ja;0.64;verkauft;180100.0;CHF
+Alpen Classic Auctions (Gstaad);2018-07-07;L198;BMW;M3 (E30);1986;WBSAK0320360J2125508;159869;4;ja;0.48;verkauft;25320.0;CHF
+Auktionshaus Seeblick (Zürich);2018-07-09;L111;Mercedes-Benz;280 SL;1968;1130448002776;124223;3;ja;0.71;nicht verkauft;;CHF
+Alpen Classic Auctions (Gstaad);2018-07-12;L372;BMW;M3 (E30);1991;WBSAK0325910J2139173;181570;4;nein;0.59;verkauft;28830.0;CHF
+Alpen Classic Auctions (Gstaad);2018-07-16;L631;Jaguar;E-Type Series 1 4.2 Roadster;1964;1E11592;162738;1;ja;0.45;nicht verkauft;;CHF
+Auktionshaus Seeblick (Zürich);2018-07-24;L854;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E12369;77020;2;nein;0.6;verkauft;153200.0;CHF
+Auktionshaus Seeblick (Zürich);2018-07-27;L832;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E11000;96664;2;nein;0.62;nicht verkauft;;CHF
+Rheinland Classic Auktionen (Köln);2018-07-29;L238;Volkswagen;Käfer 1200;1964;0003516;97740;3;ja;0.3;verkauft;5640.0;EUR
+Auktionshaus Seeblick (Zürich);2018-07-29;L733;Porsche;911 T 2.4 Coupé;1973;911303146;128881;4;ja;0.5;verkauft;58400.0;CHF
+Alpen Classic Auctions (Gstaad);2018-07-30;L599;Mercedes-Benz;280 SL;1969;1130449001555;173903;3;nein;0.71;verkauft;43890.0;CHF
+Rheinland Classic Auktionen (Köln);2018-07-30;L387;Volkswagen;Käfer 1200;1966;0002554;128964;1;ja;0.25;verkauft;12950.0;EUR
+Rheinland Classic Auktionen (Köln);2018-08-05;L868;Volkswagen;Käfer 1200;1961;0001185;78799;2;nein;0.75;verkauft;11710.0;EUR
+Rheinland Classic Auktionen (Köln);2018-08-05;L719;Jaguar;E-Type Series 1 4.2 Roadster;1965;1E12591;119160;2;ja;0.17;verkauft;162000.0;EUR
+Auktionshaus Seeblick (Zürich);2018-08-07;L974;Volkswagen;Käfer 1200;1960;0001777;114445;2;ja;0.35;verkauft;15750.0;CHF
+Marston Auctions (Coventry);2018-08-17;L662;Volkswagen;Käfer 1200;1964;0001259;115397;1;ja;0.18;verkauft;12970.0;GBP
+Alpen Classic Auctions (Gstaad);2018-08-21;L277;Jaguar;E-Type Series 1 4.2 Roadster;1967;1E13368;99849;3;ja;0.65;verkauft;137100.0;CHF
+Auktionshaus Seeblick (Zürich);2018-09-08;L876;BMW;M3 (E30);1991;WBSAK0325910J2139173;183295;4;nein;0.59;verkauft;36530.0;CHF
+Garage Klassik Huber (Händler);2018-09-29;L287;Mercedes-Benz;280 SL;1969;1130449001592;133449;2;nein;0.72;angebot;104100.0;CHF
+Marston Auctions (Coventry);2018-10-06;L834;Jaguar;E-Type Series 1 4.2 Roadster;1964;1E1 129 6;166407;2;nein;0.46;verkauft;100000.0;GBP
+Rheinland Classic Auktionen (Köln);2018-10-14;L306;BMW;M3 (E30);1988;WBSAK0-332200J2154660;129461;3;ja;0.31;verkauft;38400.0;EUR
+Auktionshaus Seeblick (Zürich);2018-10-20;L597;Porsche;911 T 2.4 Coupé;1972;911204108;120090;1;ja;0.37;verkauft;208600.0;CHF
+Alpen Classic Auctions (Gstaad);2018-10-20;L461;Ferrari;308 GTB;1976;F106AB02887;51281;2;nein;0.61;verkauft;73100.0;CHF
+Auktionshaus Seeblick (Zürich);2018-10-21;L842;Mercedes-Benz;280 SL;1969;1130449003701;126603;4;ja;0.42;verkauft;45260.0;CHF
+Garage Klassik Huber (Händler);2018-10-23;L289;Mercedes-Benz;280 SL;1968;1130448001629;161623;1;nein;0.88;angebot;233000.0;CHF
+Auktionshaus Seeblick (Zürich);2018-10-29;L111;Porsche;911 T 2.4 Coupé;1973;911303553;128117;2;ja;0.4;verkauft;105600.0;CHF
+Auktionshaus Seeblick (Zürich);2018-11-04;L267;Mercedes-Benz;280 SL;1970;113 044 0002073;132329;3;ja;0.78;verkauft;92400.0;CHF
+Alpen Classic Auctions (Gstaad);2018-11-06;L340;Ferrari;308 GTB;1978;F106AB03479;51771;2;ja;0.46;nicht verkauft;;CHF
+Garage Klassik Huber (Händler);2018-11-09;L123;Mercedes-Benz;280 SL;1970;1130440003886;198913;2;ja;0.26;angebot;106500.0;CHF
+Oldtimer Galerie Rhein (Händler);2018-11-09;L791;Alfa Romeo;Giulia Sprint GT;1963;AR002665;98136;1;nein;0.56;angebot;55700.0;EUR
+Alpen Classic Auctions (Gstaad);2018-11-16;L124;Mercedes-Benz;280 SL;1970;1130440002998;110431;3;nein;0.63;verkauft;68600.0;CHF
+Alpen Classic Auctions (Gstaad);2018-11-16;L463;Mercedes-Benz;280 SL;1969;1130449002813;173564;4;ja;0.18;verkauft;34290.0;CHF
+Rheinland Classic Auktionen (Köln);2018-11-18;L511;BMW;M3 (E30);1990;WBSAK0330350J2150105;161560;3;ja;0.41;verkauft;30630.0;EUR
+Marston Auctions (Coventry);2018-11-20;L857;Volkswagen;Käfer 1200;1966;000 277 6;166098;2;ja;0.87;verkauft;12330.0;GBP
+Garage Klassik Huber (Händler);2018-11-26;L557;BMW;M3 (E30);1986;WBSAK0322210J2130063;172075;1;nein;0.69;angebot;109300.0;CHF
+Alpen Classic Auctions (Gstaad);2018-11-28;L815;Volkswagen;Käfer 1200;1965;0002332;152313;4;nein;0.44;verkauft;3980.0;CHF
+Auktionshaus Seeblick (Zürich);2018-12-02;L882;Volkswagen;Käfer 1200;1963;0002221;163352;1;nein;0.82;verkauft;17270.0;CHF
+Auktionshaus Seeblick (Zürich);2018-12-08;L279;Jaguar;E-Type Series 1 4.2 Roadster;1965;1E12850;81163;2;ja;0.26;verkauft;159200.0;CHF
+Alpen Classic Auctions (Gstaad);2018-12-09;L877;Volkswagen;Käfer 1200;1964;0O01518;221865;1;nein;0.37;verkauft;14790.0;CHF
+Marston Auctions (Coventry);2018-12-10;L270;Alfa Romeo;Giulia Sprint GT;1964;AR003368;70483;4;ja;0.24;verkauft;11020.0;GBP
+Marston Auctions (Coventry);2018-12-18;L117;Ferrari;308 GTB;1977;F106AB01851;88399;1;nein;0.86;verkauft;80800.0;GBP
+Marston Auctions (Coventry);2018-12-18;L117;Ferrari;308 GTB;1977;F106AB01851;88399;1;nein;0.86;verkauft;80800.0;GBP
+Auktionshaus Seeblick (Zürich);2018-12-25;L478;Volkswagen;Käfer 1200;1961;0001074;131725;2;ja;0.56;nicht verkauft;;CHF
+Garage Klassik Huber (Händler);2018-12-29;L424;Mercedes-Benz;280 SL;1971;113 044 1001037;67685;3;ja;0.89;angebot;109900.0;CHF
+Rheinland Classic Auktionen (Köln);2019-01-11;L155;Mercedes-Benz;280 SL;1970;1130440002147;58792;2;ja;0.43;nicht verkauft;;EUR
+Alpen Classic Auctions (Gstaad);2019-01-15;L917;Porsche;911 T 2.4 Coupé;1972;911204108;120674;1;ja;0.37;verkauft;169000.0;CHF
+Alpen Classic Auctions (Gstaad);2019-01-26;L508;Volkswagen;Käfer 1200;1966;0002443;112783;3;nein;0.86;verkauft;8920.0;CHF
+Alpen Classic Auctions (Gstaad);2019-01-30;L509;Mercedes-Benz;280 SL;1969;1130449004034;92689;3;nein;0.61;verkauft;85800.0;CHF
+Alpen Classic Auctions (Gstaad);2019-01-31;L207;Volkswagen;Käfer 1200;1963;0002665;53693;2;ja;0.61;verkauft;11080.0;CHF
+Oldtimer Galerie Rhein (Händler);2019-02-12;L268;Volkswagen;Käfer 1200;1961;0003109;109011;2;ja;0.84;angebot;15140.0;EUR
+Alpen Classic Auctions (Gstaad);2019-02-21;L794;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E11518;85650;1;nein;0.73;verkauft;212100.0;CHF
+Alpen Classic Auctions (Gstaad);2019-02-24;L661;Mercedes-Benz;280 SL;1969;1130449001666;99553;3;nein;0.4;verkauft;77300.0;CHF
+Marston Auctions (Coventry);2019-03-02;L372;Alfa Romeo;Giulia Sprint GT;1966;AR003442;68626;2;ja;0.75;verkauft;35620.0;GBP
+Auktionshaus Seeblick (Zürich);2019-03-05;L954;Porsche;911 T 2.4 Coupé;1973;911301222;143112;4;ja;0.73;verkauft;72200.0;CHF
+Marston Auctions (Coventry);2019-03-08;L472;Mercedes-Benz;280 SL;1971;1130441001185;178421;2;ja;0.38;verkauft;87600.0;GBP
+Oldtimer Galerie Rhein (Händler);2019-03-09;L400;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E12221;127591;3;ja;0.25;angebot;104700.0;EUR
+Rheinland Classic Auktionen (Köln);2019-03-21;L400;Mercedes-Benz;280 SL;1969;1130449003701;128370;4;ja;0.42;verkauft;33920.0;EUR
+Rheinland Classic Auktionen (Köln);2019-03-21;L400;Mercedes-Benz;280 SL;1969;113044-9003701;128370;4;ja;0.42;verkauft;33920.0;EUR
+Auktionshaus Seeblick (Zürich);2019-04-06;L354;BMW;M3 (E30);1991;WBSAK0-327020J2141906;211664;2;ja;0.12;verkauft;67200.0;CHF
+Auktionshaus Seeblick (Zürich);2019-04-15;L562;Alfa Romeo;Giulia Sprint GT;1965;AR0 037 75;88768;2;ja;0.34;verkauft;46720.0;CHF
+Auktionshaus Seeblick (Zürich);2019-04-18;L720;BMW;M3 (E30);1991;WBSAK0334050J2159215;107046;3;ja;0.37;verkauft;36340.0;CHF
+Alpen Classic Auctions (Gstaad);2019-05-12;L214;Porsche;911 T 2.4 Coupé;1972;911203516;150690;3;nein;0.3;verkauft;92300.0;CHF
+Oldtimer Galerie Rhein (Händler);2019-05-22;L335;Alfa Romeo;Giulia Sprint GT;1964;AR001370;42051;2;ja;0.12;angebot;48290.0;EUR
+Oldtimer Galerie Rhein (Händler);2019-05-22;L335;Alfa Romeo;Giulia Sprint GT;1964;AR0 013 70;42051;2;ja;0.12;angebot;48290.0;EUR
+Auktionshaus Seeblick (Zürich);2019-05-23;L744;Volkswagen;Käfer 1200;1963;0002147;68969;2;ja;0.37;verkauft;12210.0;CHF
+Alpen Classic Auctions (Gstaad);2019-05-24;L450;BMW;M3 (E30);1988;WBSAK0324060J2134618;127423;3;nein;0.5;nicht verkauft;;CHF
+Oldtimer Galerie Rhein (Händler);2019-05-26;L840;Alfa Romeo;Giulia Sprint GT;1963;AR001703;97394;2;nein;0.6;angebot;53900.0;EUR
+Oldtimer Galerie Rhein (Händler);2019-06-12;L777;Volkswagen;Käfer 1200;1964;0001999;109654;3;ja;0.6;angebot;10080.0;EUR
+Alpen Classic Auctions (Gstaad);2019-06-22;L968;Porsche;911 T 2.4 Coupé;1973;911303886;160787;2;ja;0.84;verkauft;87800.0;CHF
+Oldtimer Galerie Rhein (Händler);2019-06-29;L654;Volkswagen;Käfer 1200;1960;0002961;139053;1;ja;0.61;angebot;15700.0;EUR
+Alpen Classic Auctions (Gstaad);2019-07-02;L573;Jaguar;E-Type Series 1 4.2 Roadster;1965;1E12591;122413;2;ja;0.17;verkauft;195600.0;CHF
+Auktionshaus Seeblick (Zürich);2019-07-11;L916;BMW;M3 (E30);1988;WBSAK0337010J2166503;274018;3;nein;0.64;verkauft;33030.0;CHF
+Auktionshaus Seeblick (Zürich);2019-07-21;L893;Ferrari;308 GTB;1977;F106AB02850;54419;4;nein;0.45;verkauft;37700.0;CHF
+Oldtimer Galerie Rhein (Händler);2019-07-25;L829;Ferrari;308 GTB;1977;F106AB03590;50012;3;nein;0.61;angebot;74600.0;EUR
+Marston Auctions (Coventry);2019-07-25;L841;Alfa Romeo;Giulia Sprint GT;1966;AR002813;82772;1;ja;0.34;verkauft;43230.0;GBP
+Rheinland Classic Auktionen (Köln);2019-07-29;L690;Ferrari;308 GTB;1980;F106AB03960;53287;2;nein;0.35;verkauft;89200.0;EUR
+Rheinland Classic Auktionen (Köln);2019-08-08;L264;Porsche;911 T 2.4 Coupé;1972;911201-074;132137;1;ja;0.2;verkauft;146900.0;EUR
+Alpen Classic Auctions (Gstaad);2019-08-20;L896;Porsche;911 T 2.4 Coupé;1972;911202295;77086;2;ja;0.91;verkauft;126700.0;CHF
+Rheinland Classic Auktionen (Köln);2019-08-27;L960;BMW;M3 (E30);1988;WBSAK0321470J2128241;175203;2;ja;0.88;nicht verkauft;;EUR
+Marston Auctions (Coventry);2019-08-27;L380;Alfa Romeo;Giulia Sprint GT;1964;ARO02295;55351;4;nein;0.39;verkauft;11890.0;GBP
+Marston Auctions (Coventry);2019-08-27;L380;Alfa Romeo;Giulia Sprint GT;1964;AR002295;55351;4;nein;0.39;verkauft;11890.0;GBP
+Oldtimer Galerie Rhein (Händler);2019-08-28;L984;Porsche;911 T 2.4 Coupé;1973;911302813;102011;4;nein;0.67;angebot;46230.0;EUR
+Marston Auctions (Coventry);2019-09-12;L251;Mercedes-Benz;280 SL;1969;1130449002665;116810;2;ja;0.37;nicht verkauft;;GBP
+Alpen Classic Auctions (Gstaad);2019-10-03;L345;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E12073;63026;2;nein;0.96;nicht verkauft;;CHF
+Marston Auctions (Coventry);2019-10-25;L719;BMW;M3 (E30);1991;WBSAK0333310J2157393;181039;2;ja;0.61;verkauft;42810.0;GBP
+Oldtimer Galerie Rhein (Händler);2019-10-28;L986;Porsche;911 T 2.4 Coupé;1973;911 301 296;98311;3;ja;0.35;angebot;112800.0;EUR
+Alpen Classic Auctions (Gstaad);2019-11-04;L383;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E11481;117540;2;ja;0.08;verkauft;131000.0;CHF
+Auktionshaus Seeblick (Zürich);2019-11-09;L210;BMW;M3 (E30);1987;WBSAK0332940J2156482;186255;3;nein;0.54;verkauft;47190.0;CHF
+Auktionshaus Seeblick (Zürich);2019-11-11;L631;Alfa Romeo;Giulia Sprint GT;1965;AR003257;87242;2;ja;0.26;verkauft;47340.0;CHF
+Rheinland Classic Auktionen (Köln);2019-11-12;L129;Mercedes-Benz;280 SL;1968;1130448003997;158656;2;nein;0.45;verkauft;70600.0;EUR
+Rheinland Classic Auktionen (Köln);2019-11-12;L129;Mercedes-Benz;280 SL;1968;1130448003997;158656;2;nein;0.45;verkauft;70600.0;EUR
+Garage Klassik Huber (Händler);2019-11-17;L177;Porsche;911 T 2.4 Coupé;1972;911 202 665;70069;4;ja;0.13;angebot;66300.0;CHF
+Garage Klassik Huber (Händler);2019-11-17;L177;Porsche;911 T 2.4 Coupé;1972;911202665;70069;4;ja;0.13;angebot;66300.0;CHF
+Oldtimer Galerie Rhein (Händler);2019-11-22;L616;Mercedes-Benz;280 SL;1970;1130440003738;109218;1;nein;0.8;angebot;135000.0;EUR
+Alpen Classic Auctions (Gstaad);2019-11-22;L665;Porsche;911 T 2.4 Coupé;1973;911301888;146308;2;ja;0.26;verkauft;141200.0;CHF
+Rheinland Classic Auktionen (Köln);2019-12-01;L186;BMW;M3 (E30);1987;WBS AK0 311110J2102733;81563;3;nein;0.59;verkauft;40550.0;EUR
+Alpen Classic Auctions (Gstaad);2019-12-02;L264;Mercedes-Benz;280 SL;1969;1130449002924;129696;2;nein;0.53;verkauft;109000.0;CHF
+Oldtimer Galerie Rhein (Händler);2019-12-21;L758;Alfa Romeo;Giulia Sprint GT;1966;AR0036-27;90529;2;nein;0.1;angebot;57400.0;EUR
+Oldtimer Galerie Rhein (Händler);2019-12-22;L934;Volkswagen;Käfer 1200;1961;0003109;110062;2;ja;0.84;angebot;15160.0;EUR
+Oldtimer Galerie Rhein (Händler);2019-12-23;L256;Jaguar;E-Type Series 1 4.2 Roadster;1967;1E1 255 4;109250;2;ja;0.67;angebot;190600.0;EUR
+Marston Auctions (Coventry);2019-12-23;L840;Alfa Romeo;Giulia Sprint GT;1963;AR004034;113818;2;ja;0.09;nicht verkauft;;GBP
+Marston Auctions (Coventry);2019-12-24;L594;Mercedes-Benz;280 SL;1969;1130449001888;164530;3;ja;0.63;verkauft;55300.0;GBP
+Rheinland Classic Auktionen (Köln);2019-12-25;L953;Alfa Romeo;Giulia Sprint GT;1966;AR003294;74063;3;nein;0.41;verkauft;21590.0;EUR
+Rheinland Classic Auktionen (Köln);2019-12-25;L953;Alfa Romeo;Giulia Sprint GT;1966;AR003294;74063;3;nein;0.41;verkauft;21590.0;EUR
+Marston Auctions (Coventry);2020-01-02;L900;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E1 225 8;76863;4;nein;0.3;verkauft;61200.0;GBP
+Auktionshaus Seeblick (Zürich);2020-01-06;L155;Ferrari;308 GTB;1978;F10 6AB 01111;117800;2;nein;0.36;nicht verkauft;;CHF
+Alpen Classic Auctions (Gstaad);2020-01-06;L976;Volkswagen;Käfer 1200;1963;0002147;70595;2;ja;0.37;verkauft;9870.0;CHF
+Rheinland Classic Auktionen (Köln);2020-01-08;L664;Porsche;911 T 2.4 Coupé;1973;911 301 851;148613;2;ja;0.19;verkauft;98200.0;EUR
+Marston Auctions (Coventry);2020-01-13;L343;Ferrari;308 GTB;1979;F106AB01481;49385;3;nein;0.39;verkauft;59100.0;GBP
+Auktionshaus Seeblick (Zürich);2020-01-14;L622;Porsche;911 T 2.4 Coupé;1972;911202-480;89126;2;nein;0.59;verkauft;134200.0;CHF
+Oldtimer Galerie Rhein (Händler);2020-01-18;L479;Alfa Romeo;Giulia Sprint GT;1965;AR003997;76680;2;ja;0.3;angebot;62000.0;EUR
+Auktionshaus Seeblick (Zürich);2020-01-22;L472;Porsche;911 T 2.4 Coupé;1972;911202480;92292;2;nein;0.59;verkauft;127200.0;CHF
+Auktionshaus Seeblick (Zürich);2020-01-22;L913;Alfa Romeo;Giulia Sprint GT;1963;AR002924;71069;4;nein;0.51;verkauft;14900.0;CHF
+Auktionshaus Seeblick (Zürich);2020-01-22;L472;Porsche;911 T 2.4 Coupé;1972;911202480;92292;2;nein;0.59;verkauft;127200.0;CHF
+Oldtimer Galerie Rhein (Händler);2020-01-24;L660;Volkswagen;Käfer 1200;1964;0001814;106289;2;nein;0.5;angebot;13150.0;EUR
+Rheinland Classic Auktionen (Köln);2020-01-27;L194;Alfa Romeo;Giulia Sprint GT;1966;ARO02813;85626;1;ja;0.34;verkauft;50700.0;EUR
+Alpen Classic Auctions (Gstaad);2020-01-29;L168;Mercedes-Benz;280 SL;1971;1130441003775;152968;2;ja;0.66;verkauft;125400.0;CHF
+Auktionshaus Seeblick (Zürich);2020-02-11;L702;Volkswagen;Käfer 1200;1961;0002998;105281;2;ja;0.34;verkauft;12190.0;CHF
+Oldtimer Galerie Rhein (Händler);2020-02-20;L516;Mercedes-Benz;280 SL;1971;1130441003257;123538;2;nein;0.47;angebot;79900.0;EUR
+Auktionshaus Seeblick (Zürich);2020-02-24;L105;Ferrari;308 GTB;1977;F106AB04071;97194;2;ja;0.15;verkauft;127700.0;CHF
+Auktionshaus Seeblick (Zürich);2020-03-05;L376;Mercedes-Benz;280 SL;1971;1130441001111;104037;2;nein;0.63;nicht verkauft;;CHF
+Auktionshaus Seeblick (Zürich);2020-03-10;L208;Volkswagen;Käfer 1200;1966;0O02406;139550;4;ja;0.78;verkauft;5630.0;CHF
+Marston Auctions (Coventry);2020-03-14;L288;Ferrari;308 GTB;1978;F106AB01592;32799;2;nein;0.33;verkauft;95800.0;GBP
+Alpen Classic Auctions (Gstaad);2020-03-29;L541;Ferrari;308 GTB;1977;F10 6AB 02295;84196;2;ja;0.1;verkauft;76300.0;CHF
+Marston Auctions (Coventry);2020-03-30;L548;Mercedes-Benz;280 SL;1970;113 044 0003553;158870;3;ja;0.42;verkauft;60900.0;GBP
+Marston Auctions (Coventry);2020-03-30;L907;Mercedes-Benz;280 SL;1968;1130448003960;74063;3;ja;0.21;verkauft;57200.0;GBP
+Auktionshaus Seeblick (Zürich);2020-04-03;L414;Volkswagen;Käfer 1200;1964;0002258;155176;3;ja;0.27;verkauft;8310.0;CHF
+Marston Auctions (Coventry);2020-04-04;L397;Mercedes-Benz;280 SL;1970;1130440002110;115817;3;ja;0.73;verkauft;44060.0;GBP
+Auktionshaus Seeblick (Zürich);2020-04-10;L717;Mercedes-Benz;280 SL;1970;1130440002184;140964;3;ja;0.59;verkauft;112800.0;CHF
+Auktionshaus Seeblick (Zürich);2020-04-10;L717;Mercedes-Benz;280 SL;1970;1130440002184;140964;3;ja;0.59;verkauft;112800.0;CHF
+Marston Auctions (Coventry);2020-04-13;L309;Volkswagen;Käfer 1200;1962;0001592;107443;3;ja;0.18;nicht verkauft;;GBP
+Alpen Classic Auctions (Gstaad);2020-04-14;L812;Volkswagen;Käfer 1200;1960;0003146;99469;3;ja;0.12;verkauft;6390.0;CHF
+Auktionshaus Seeblick (Zürich);2020-04-17;L773;Ferrari;308 GTB;1980;F106AB03035;68541;2;ja;0.72;verkauft;142700.0;CHF
+Rheinland Classic Auktionen (Köln);2020-04-17;L894;Porsche;911 T 2.4 Coupé;1973;911301-000;152615;4;ja;0.4;nicht verkauft;;EUR
+Oldtimer Galerie Rhein (Händler);2020-04-28;L678;Mercedes-Benz;280 SL;1971;1130441001037;69366;3;ja;0.89;angebot;90200.0;EUR
+Auktionshaus Seeblick (Zürich);2020-05-05;L570;BMW;M3 (E30);1986;WBSAK0336640J2165592;109424;3;nein;0.06;nicht verkauft;;CHF
+Auktionshaus Seeblick (Zürich);2020-05-05;L570;BMW;M3 (E30);1986;WBSAK0336640J2165592;109424;3;nein;0.06;nicht verkauft;;CHF
+Garage Klassik Huber (Händler);2020-05-12;L356;Alfa Romeo;Giulia Sprint GT;1964;AR002221;61136;3;ja;0.47;angebot;48660.0;CHF
+Oldtimer Galerie Rhein (Händler);2020-05-14;L754;Mercedes-Benz;280 SL;1969;1130449002924;132974;2;nein;0.53;angebot;113600.0;EUR
+Rheinland Classic Auktionen (Köln);2020-05-19;L450;Mercedes-Benz;280 SL;1969;1130449001000;138014;1;nein;0.89;verkauft;155100.0;EUR
+Alpen Classic Auctions (Gstaad);2020-05-20;L476;Mercedes-Benz;280 SL;1971;1130441003183;189890;4;ja;0.22;verkauft;36690.0;CHF
+Alpen Classic Auctions (Gstaad);2020-05-23;L749;BMW;M3 (E30);1989;WBSAK0318880J2121864;143035;2;nein;0.43;verkauft;53000.0;CHF
+Auktionshaus Seeblick (Zürich);2020-05-27;L512;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E12073;63422;2;nein;0.96;verkauft;207700.0;CHF
+Garage Klassik Huber (Händler);2020-05-27;L242;Volkswagen;Käfer 1200;1964;0001629;196464;2;nein;0.67;angebot;17680.0;CHF
+Alpen Classic Auctions (Gstaad);2020-05-31;L422;Ferrari;308 GTB;1978;F106AB01592;35686;2;nein;0.33;verkauft;111900.0;CHF
+Marston Auctions (Coventry);2020-06-08;L246;Volkswagen;Käfer 1200;1965;0001851;85742;3;ja;0.6;verkauft;9600.0;GBP
+Rheinland Classic Auktionen (Köln);2020-06-10;L730;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E12739;112658;3;ja;0.3;verkauft;81300.0;EUR
+Alpen Classic Auctions (Gstaad);2020-06-10;L681;Jaguar;E-Type Series 1 4.2 Roadster;1965;1E11333;101116;2;ja;0.75;verkauft;134300.0;CHF
+Alpen Classic Auctions (Gstaad);2020-06-17;L293;Ferrari;308 GTB;1978;F106AB04034;81655;2;ja;0.82;verkauft;81900.0;CHF
+Garage Klassik Huber (Händler);2020-06-22;L387;Jaguar;E-Type Series 1 4.2 Roadster;1967;1E12480;118021;2;ja;0.07;angebot;162100.0;CHF
+Garage Klassik Huber (Händler);2020-06-24;L914;BMW;M3 (E30);1986;WBSAK0337380J2167414;149713;2;nein;0.62;angebot;66300.0;CHF
+Alpen Classic Auctions (Gstaad);2020-06-27;L513;Mercedes-Benz;280 SL;1969;1130449003294;157701;2;ja;0.35;verkauft;105300.0;CHF
+Garage Klassik Huber (Händler);2020-06-30;L931;BMW;M3 (E30);1989;WBSAK0335160J2161948;150910;2;ja;0.77;angebot;78300.0;CHF
+Garage Klassik Huber (Händler);2020-06-30;L931;BMW;M3 (E30);1989;WBSAK0335160J2161948;150910;2;ja;0.77;angebot;78300.0;CHF
+Alpen Classic Auctions (Gstaad);2020-07-05;L493;Alfa Romeo;Giulia Sprint GT;1964;ARO03368;70983;4;ja;0.24;verkauft;14710.0;CHF
+Rheinland Classic Auktionen (Köln);2020-07-06;L459;Porsche;911 T 2.4 Coupé;1973;9113O1518;71078;3;nein;0.83;verkauft;74300.0;EUR
+Alpen Classic Auctions (Gstaad);2020-07-07;L726;Alfa Romeo;Giulia Sprint GT;1966;AR003035;78870;3;ja;0.54;nicht verkauft;;CHF
+Marston Auctions (Coventry);2020-07-08;L593;Mercedes-Benz;280 SL;1968;113O448003923;123403;2;ja;0.81;verkauft;80200.0;GBP
+Marston Auctions (Coventry);2020-07-14;L150;Volkswagen;Käfer 1200;1962;0001037;122970;4;nein;0.68;verkauft;3870.0;GBP
+Marston Auctions (Coventry);2020-08-03;L164;Jaguar;E-Type Series 1 4.2 Roadster;1967;1E13220;63346;3;ja;0.39;verkauft;77600.0;GBP
+Rheinland Classic Auktionen (Köln);2020-08-04;L304;Mercedes-Benz;280 SL;1970;113 044 0002887;73298;4;ja;0.4;nicht verkauft;;EUR
+Rheinland Classic Auktionen (Köln);2020-08-05;L940;Mercedes-Benz;280 SL;1971;1130441003183;191948;4;ja;0.22;verkauft;33060.0;EUR
+Auktionshaus Seeblick (Zürich);2020-08-09;L438;Alfa Romeo;Giulia Sprint GT;1963;AR001814;100488;2;nein;0.16;verkauft;49000.0;CHF
+Auktionshaus Seeblick (Zürich);2020-08-11;L570;Alfa Romeo;Giulia Sprint GT;1965;AR001111;104350;2;ja;0.24;nicht verkauft;;CHF
+Marston Auctions (Coventry);2020-08-13;L879;Porsche;911 T 2.4 Coupé;1973;911 302 110;130755;3;ja;0.8;verkauft;51700.0;GBP
+Auktionshaus Seeblick (Zürich);2020-08-15;L866;Mercedes-Benz;280 SL;1970;1130440003738;113112;1;nein;0.8;nicht verkauft;;CHF
+Oldtimer Galerie Rhein (Händler);2020-08-17;L904;Ferrari;308 GTB;1980;F106AB03886;76846;3;ja;0.73;angebot;80100.0;EUR
+Marston Auctions (Coventry);2020-08-20;L163;Porsche;911 T 2.4 Coupé;1972;911 203 738;192732;4;ja;0.75;verkauft;29420.0;GBP
+Rheinland Classic Auktionen (Köln);2020-08-26;L401;Jaguar;E-Type Series 1 4.2 Roadster;1967;1E13368;101203;3;ja;0.65;verkauft;114000.0;EUR
+Alpen Classic Auctions (Gstaad);2020-08-29;L694;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E1 114 8;103914;4;ja;0.73;verkauft;68900.0;CHF
+Rheinland Classic Auktionen (Köln);2020-09-06;L201;Alfa Romeo;Giulia Sprint GT;1966;AR001518;87316;2;nein;0.89;verkauft;40020.0;EUR
+Rheinland Classic Auktionen (Köln);2020-09-06;L201;Alfa Romeo;Giulia Sprint GT;1966;AR0 015 18;87316;2;nein;0.89;verkauft;40020.0;EUR
+Oldtimer Galerie Rhein (Händler);2020-09-09;L806;Volkswagen;Käfer 1200;1965;0002591;114275;2;nein;0.58;angebot;9910.0;EUR
+Marston Auctions (Coventry);2020-09-09;L482;Ferrari;308 GTB;1977;F106AB03701;92806;2;nein;0.64;verkauft;77500.0;GBP
+Garage Klassik Huber (Händler);2020-09-12;L684;BMW;M3 (E30);1988;WBSAK0319990J2124597;198466;3;nein;0.92;angebot;54400.0;CHF
+Garage Klassik Huber (Händler);2020-09-12;L684;BMW;M3 (E30);1988;WBSAK0319990J2124597;198466;3;nein;0.92;angebot;54400.0;CHF
+Oldtimer Galerie Rhein (Händler);2020-09-14;L908;Porsche;911 T 2.4 Coupé;1972;911203701;133106;1;ja;0.66;angebot;178600.0;EUR
+Rheinland Classic Auktionen (Köln);2020-09-14;L279;Mercedes-Benz;280 SL;1970;113 044 0001703;90342;3;ja;0.09;verkauft;44340.0;EUR
+Auktionshaus Seeblick (Zürich);2020-09-16;L318;Alfa Romeo;Giulia Sprint GT;1966;AR002258;104879;2;ja;0.18;verkauft;38090.0;CHF
+Oldtimer Galerie Rhein (Händler);2020-09-18;L407;Mercedes-Benz;280 SL;1970;1130440001222;72418;3;ja;0.8;angebot;98900.0;EUR
+Oldtimer Galerie Rhein (Händler);2020-09-20;L637;Volkswagen;Käfer 1200;1965;000 359 0;84563;2;nein;0.36;angebot;11650.0;EUR
+Rheinland Classic Auktionen (Köln);2020-09-20;L817;Mercedes-Benz;280 SL;1971;1130441002554;130745;3;nein;0.26;verkauft;49330.0;EUR
+Garage Klassik Huber (Händler);2020-10-02;L629;Jaguar;E-Type Series 1 4.2 Roadster;1965;1E13072;73449;3;nein;0.95;angebot;121900.0;CHF
+Oldtimer Galerie Rhein (Händler);2020-10-09;L146;Mercedes-Benz;280 SL;1970;1130440002295;68538;2;ja;0.49;angebot;159400.0;EUR
+Rheinland Classic Auktionen (Köln);2020-10-11;L839;Jaguar;E-Type Series 1 4.2 Roadster;1964;1E11259;148312;4;nein;0.07;nicht verkauft;;EUR
+Auktionshaus Seeblick (Zürich);2020-10-14;L378;BMW;M3 (E30);1986;WBSAK0335530J2162859;154390;2;ja;0.56;verkauft;69200.0;CHF
+Alpen Classic Auctions (Gstaad);2020-10-16;L205;BMW;M3 (E30);1991;WBSAK0326280J2140084;110508;2;ja;0.4;verkauft;78600.0;CHF
+Auktionshaus Seeblick (Zürich);2020-10-31;L382;Jaguar;E-Type Series 1 4.2 Roadster;1964;1E1296-1;147730;4;ja;0.53;verkauft;51800.0;CHF
+Oldtimer Galerie Rhein (Händler);2020-11-07;L965;Volkswagen;Käfer 1200;1961;0003257;161620;2;nein;0.28;angebot;13950.0;EUR
+Garage Klassik Huber (Händler);2020-11-12;L672;Volkswagen;Käfer 1200;1961;0001185;81291;2;nein;0.75;angebot;17050.0;CHF
+Oldtimer Galerie Rhein (Händler);2020-11-13;L367;Mercedes-Benz;280 SL;1969;1130449003701;131702;4;ja;0.42;angebot;55700.0;EUR
+Auktionshaus Seeblick (Zürich);2020-11-15;L726;Volkswagen;Käfer 1200;1960;0001481;134602;2;nein;0.77;verkauft;14540.0;CHF
+Auktionshaus Seeblick (Zürich);2020-11-20;L143;Porsche;911 T 2.4 Coupé;1973;9113O1962;107090;2;ja;0.86;verkauft;134300.0;CHF
+Auktionshaus Seeblick (Zürich);2020-11-24;L418;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E11037;108511;2;ja;0.71;verkauft;219100.0;CHF
+Marston Auctions (Coventry);2020-11-28;L568;BMW;M3 (E30);1989;WBSAK0-310740J2101822;218509;3;nein;0.34;verkauft;27850.0;GBP
+Alpen Classic Auctions (Gstaad);2020-11-28;L712;BMW;M3 (E30);1991;WBSAK0340340J2174702;191581;4;ja;0.45;verkauft;30690.0;CHF
+Auktionshaus Seeblick (Zürich);2020-12-01;L685;Porsche;911 T 2.4 Coupé;1973;911301222;144454;4;ja;0.73;verkauft;66500.0;CHF
+Rheinland Classic Auktionen (Köln);2020-12-10;L593;Alfa Romeo;Giulia Sprint GT;1964;AR001037;131072;2;nein;0.28;verkauft;45120.0;EUR
+Garage Klassik Huber (Händler);2020-12-11;L175;Porsche;911 T 2.4 Coupé;1972;911 201 703;86455;3;ja;0.51;angebot;89100.0;CHF
+Auktionshaus Seeblick (Zürich);2020-12-12;L659;Alfa Romeo;Giulia Sprint GT;1966;AR004071;55724;2;ja;0.17;verkauft;75100.0;CHF
+Oldtimer Galerie Rhein (Händler);2020-12-13;L629;Jaguar;E-Type Series 1 4.2 Roadster;1965;1E12443;118158;2;nein;0.09;angebot;172900.0;EUR
+Alpen Classic Auctions (Gstaad);2020-12-14;L819;Alfa Romeo;Giulia Sprint GT;1965;AR002036;75062;4;ja;0.46;nicht verkauft;;CHF
+Alpen Classic Auctions (Gstaad);2020-12-14;L819;Alfa Romeo;Giulia Sprint GT;1965;AR0 020 36;75062;4;ja;0.46;nicht verkauft;;CHF
+Auktionshaus Seeblick (Zürich);2020-12-19;L254;Alfa Romeo;Giulia Sprint GT;1966;AR002628;88024;2;ja;0.84;verkauft;64700.0;CHF
+Auktionshaus Seeblick (Zürich);2020-12-22;L745;Ferrari;308 GTB;1978;F106AB01000;26649;3;nein;0.41;nicht verkauft;;CHF
+Alpen Classic Auctions (Gstaad);2021-01-07;L505;Alfa Romeo;Giulia Sprint GT;1964;AR002998;65427;2;ja;0.86;nicht verkauft;;CHF
+Rheinland Classic Auktionen (Köln);2021-01-10;L240;Ferrari;308 GTB;1978;F106AB02924;77214;2;ja;0.56;verkauft;81900.0;EUR
+Oldtimer Galerie Rhein (Händler);2021-01-10;L517;Jaguar;E-Type Series 1 4.2 Roadster;1967;1E12665;78758;4;nein;0.47;angebot;74500.0;EUR
+Auktionshaus Seeblick (Zürich);2021-01-12;L717;Alfa Romeo;Giulia Sprint GT;1963;AR0 039 60;81637;3;ja;0.45;verkauft;35400.0;CHF
+Auktionshaus Seeblick (Zürich);2021-01-19;L378;Ferrari;308 GTB;1978;F106AB-03183;64474;1;ja;0.24;verkauft;134800.0;CHF
+Alpen Classic Auctions (Gstaad);2021-01-22;L405;Porsche;911 T 2.4 Coupé;1972;911203997;83032;3;ja;0.76;verkauft;75100.0;CHF
+Marston Auctions (Coventry);2021-01-26;L266;BMW;M3 (E30);1986;WBSAK0324800J2136440;121983;1;nein;0.18;verkauft;39670.0;GBP
+Marston Auctions (Coventry);2021-02-02;L397;Ferrari;308 GTB;1979;F106AB01333;47078;2;nein;0.59;verkauft;67400.0;GBP
+Alpen Classic Auctions (Gstaad);2021-02-10;L115;Porsche;911 T 2.4 Coupé;1973;911302813;103490;4;nein;0.67;verkauft;38110.0;CHF
+Alpen Classic Auctions (Gstaad);2021-02-27;L574;Porsche;911 T 2.4 Coupé;1972;911202998;65654;1;ja;0.71;verkauft;236000.0;CHF
+Rheinland Classic Auktionen (Köln);2021-03-06;L650;Mercedes-Benz;280 SL;1969;1130449003849;188477;2;ja;0.5;verkauft;89600.0;EUR
+Auktionshaus Seeblick (Zürich);2021-03-08;L450;Ferrari;308 GTB;1976;F106AB01999;58779;4;ja;0.67;verkauft;41900.0;CHF
+Garage Klassik Huber (Händler);2021-03-09;L252;Mercedes-Benz;280 SL;1970;113 044 0003479;86002;2;ja;0.67;angebot;121000.0;CHF
+Oldtimer Galerie Rhein (Händler);2021-03-22;L514;Ferrari;308 GTB;1976;F106AB02887;53729;2;nein;0.61;angebot;91300.0;EUR
+Marston Auctions (Coventry);2021-03-22;L749;Alfa Romeo;Giulia Sprint GT;1966;AR0024-06;86462;3;ja;0.79;verkauft;27270.0;GBP
+Marston Auctions (Coventry);2021-04-02;L697;Jaguar;E-Type Series 1 4.2 Roadster;1967;1E12554;111447;2;ja;0.67;verkauft;113200.0;GBP
+Auktionshaus Seeblick (Zürich);2021-04-06;L626;Ferrari;308 GTB;1977;F106AB02961;57329;2;nein;0.32;verkauft;127600.0;CHF
+Garage Klassik Huber (Händler);2021-04-08;L773;BMW;M3 (E30);1991;WBSAKO333310J2157393;183412;2;ja;0.61;angebot;72400.0;CHF
+Auktionshaus Seeblick (Zürich);2021-04-10;L753;Jaguar;E-Type Series 1 4.2 Roadster;1967;1E1 137 0;110007;1;nein;0.26;nicht verkauft;;CHF
+Alpen Classic Auctions (Gstaad);2021-04-11;L962;Alfa Romeo;Giulia Sprint GT;1965;AR001629;83801;1;nein;0.48;nicht verkauft;;CHF
+Alpen Classic Auctions (Gstaad);2021-04-12;L427;Volkswagen;Käfer 1200;1963;0003553;77231;2;ja;0.37;verkauft;11280.0;CHF
+Marston Auctions (Coventry);2021-04-12;L954;Porsche;911 T 2.4 Coupé;1973;911301148;153607;2;ja;0.07;verkauft;94900.0;GBP
+Rheinland Classic Auktionen (Köln);2021-04-15;L258;Alfa Romeo;Giulia Sprint GT;1965;AR001629;87282;1;nein;0.48;nicht verkauft;;EUR
+Rheinland Classic Auktionen (Köln);2021-04-22;L518;Mercedes-Benz;280 SL;1971;1130441002332;120702;2;ja;0.14;verkauft;61000.0;EUR
+Auktionshaus Seeblick (Zürich);2021-05-05;L901;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E12628;85334;4;ja;0.79;verkauft;51700.0;CHF
+Rheinland Classic Auktionen (Köln);2021-05-13;L269;BMW;M3 (E30);1990;WBSAK0332570J2155571;192510;2;nein;0.59;verkauft;59700.0;EUR
+Marston Auctions (Coventry);2021-05-19;L976;Mercedes-Benz;280 SL;1968;1130448003146;164763;2;nein;0.39;verkauft;83300.0;GBP
+Marston Auctions (Coventry);2021-05-19;L976;Mercedes-Benz;280 SL;1968;1130448003146;164763;2;nein;0.39;verkauft;83300.0;GBP
+Alpen Classic Auctions (Gstaad);2021-05-19;L669;Volkswagen;Käfer 1200;1964;000 137 0;136856;3;ja;0.28;verkauft;10880.0;CHF
+Rheinland Classic Auktionen (Köln);2021-05-22;L323;Volkswagen;Käfer 1200;1965;000 100 0;101089;3;ja;0.3;verkauft;5350.0;EUR
+Marston Auctions (Coventry);2021-05-24;L428;BMW;M3 (E30);1988;WBSAKO326650J2140995;242086;2;nein;0.62;verkauft;50000.0;GBP
+Marston Auctions (Coventry);2021-05-24;L428;BMW;M3 (E30);1988;WBSAK0326650J2140995;242086;2;nein;0.62;verkauft;50000.0;GBP
+Oldtimer Galerie Rhein (Händler);2021-06-01;L249;Ferrari;308 GTB;1976;F10 6AB 03294;36099;2;ja;0.33;angebot;115200.0;EUR
+Rheinland Classic Auktionen (Köln);2021-06-03;L786;Ferrari;308 GTB;1976;F1O6AB03923;34909;1;nein;0.53;verkauft;101400.0;EUR
+Alpen Classic Auctions (Gstaad);2021-06-07;L768;Porsche;911 T 2.4 Coupé;1973;911302924;72484;1;ja;0.84;verkauft;237400.0;CHF
+Rheinland Classic Auktionen (Köln);2021-06-11;L654;Alfa Romeo;Giulia Sprint GT;1964;AR001074;68347;3;ja;0.08;verkauft;39480.0;EUR
+Rheinland Classic Auktionen (Köln);2021-06-12;L542;Porsche;911 T 2.4 Coupé;1973;911302036;140844;2;ja;0.61;verkauft;145100.0;EUR
+Rheinland Classic Auktionen (Köln);2021-06-13;L210;Ferrari;308 GTB;1978;F106AB02924;79270;2;ja;0.56;verkauft;93500.0;EUR
+Garage Klassik Huber (Händler);2021-06-14;L780;Porsche;911 T 2.4 Coupé;1973;9113O1111;121765;2;ja;0.27;angebot;132400.0;CHF
+Auktionshaus Seeblick (Zürich);2021-06-15;L856;Ferrari;308 GTB;1979;F106AB-01444;47429;3;ja;0.4;verkauft;111700.0;CHF
+Auktionshaus Seeblick (Zürich);2021-06-15;L142;Mercedes-Benz;280 SL;1969;1130449001481;135808;4;ja;0.49;verkauft;70900.0;CHF
+Auktionshaus Seeblick (Zürich);2021-06-22;L240;BMW;M3 (E30);1987;WBSAK0325170J2137351;197694;2;nein;0.71;nicht verkauft;;CHF
+Rheinland Classic Auktionen (Köln);2021-06-28;L978;Porsche;911 T 2.4 Coupé;1972;911204071;68940;3;ja;0.42;verkauft;87400.0;EUR
+Oldtimer Galerie Rhein (Händler);2021-07-07;L246;Mercedes-Benz;280 SL;1968;113 044 8003997;160626;2;nein;0.45;angebot;102500.0;EUR
+Alpen Classic Auctions (Gstaad);2021-07-08;L996;Porsche;911 T 2.4 Coupé;1972;911201074;135132;1;ja;0.2;nicht verkauft;;CHF
+Alpen Classic Auctions (Gstaad);2021-07-09;L537;Mercedes-Benz;280 SL;1968;1130448002961;137463;2;nein;0.61;verkauft;93800.0;CHF
+Marston Auctions (Coventry);2021-07-09;L934;Jaguar;E-Type Series 1 4.2 Roadster;1967;1E11962;82124;4;ja;0.3;verkauft;46950.0;GBP
+Marston Auctions (Coventry);2021-07-12;L813;Porsche;911 T 2.4 Coupé;1972;911203109;192788;2;nein;0.2;verkauft;75900.0;GBP
+Marston Auctions (Coventry);2021-07-12;L813;Porsche;911 T 2.4 Coupé;1972;911203109;192788;2;nein;0.2;verkauft;75900.0;GBP
+Auktionshaus Seeblick (Zürich);2021-07-15;L236;Alfa Romeo;Giulia Sprint GT;1964;AR003886;104056;3;ja;0.61;verkauft;33720.0;CHF
+Auktionshaus Seeblick (Zürich);2021-07-16;L522;Ferrari;308 GTB;1978;F106AB01407;64812;2;ja;0.57;verkauft;104000.0;CHF
+Auktionshaus Seeblick (Zürich);2021-07-22;L943;Porsche;911 T 2.4 Coupé;1973;911302-628;101771;4;ja;0.61;verkauft;91000.0;CHF
+Alpen Classic Auctions (Gstaad);2021-07-28;L806;Alfa Romeo;Giulia Sprint GT;1964;AR002961;67006;2;ja;0.37;verkauft;52800.0;CHF
+Auktionshaus Seeblick (Zürich);2021-07-30;L123;Volkswagen;Käfer 1200;1963;0003442;86939;2;ja;0.29;verkauft;14760.0;CHF
+Alpen Classic Auctions (Gstaad);2021-08-14;L995;Ferrari;308 GTB;1976;F106AB03442;61398;1;ja;0.05;verkauft;140800.0;CHF
+Alpen Classic Auctions (Gstaad);2021-08-14;L995;Ferrari;308 GTB;1976;F106AB03442;61398;1;ja;0.05;verkauft;140800.0;CHF
+Marston Auctions (Coventry);2021-08-16;L487;BMW;M3 (E30);1990;WBSAK0329980J2149194;190340;3;ja;0.56;verkauft;42820.0;GBP
+Alpen Classic Auctions (Gstaad);2021-08-22;L221;Volkswagen;Käfer 1200;1962;0O01444;130540;2;ja;0.54;nicht verkauft;;CHF
+Auktionshaus Seeblick (Zürich);2021-08-23;L318;Ferrari;308 GTB;1978;F106AB02998;42853;4;nein;0.65;verkauft;35960.0;CHF
+Auktionshaus Seeblick (Zürich);2021-08-23;L485;Mercedes-Benz;280 SL;1970;1130440002147;60849;2;ja;0.43;nicht verkauft;;CHF
+Oldtimer Galerie Rhein (Händler);2021-08-29;L641;Jaguar;E-Type Series 1 4.2 Roadster;1967;1E12480;118505;2;ja;0.07;angebot;149100.0;EUR
+Alpen Classic Auctions (Gstaad);2021-08-29;L747;Mercedes-Benz;280 SL;1971;1130441003257;125888;2;nein;0.47;verkauft;77600.0;CHF
+Auktionshaus Seeblick (Zürich);2021-09-05;L299;Volkswagen;Käfer 1200;1966;0001148;130497;2;ja;0.71;verkauft;12280.0;CHF
+Marston Auctions (Coventry);2021-09-07;L293;Alfa Romeo;Giulia Sprint GT;1964;AR003849;83218;4;ja;0.13;verkauft;20570.0;GBP
+Auktionshaus Seeblick (Zürich);2021-09-08;L192;Alfa Romeo;Giulia Sprint GT;1965;AR003331;115622;2;nein;0.13;verkauft;48970.0;CHF
+Rheinland Classic Auktionen (Köln);2021-09-13;L687;BMW;M3 (E30);1986;WBSAK0336640J2165592;111466;3;nein;0.06;verkauft;32570.0;EUR
+Rheinland Classic Auktionen (Köln);2021-09-13;L687;BMW;M3 (E30);1986;WBSAK0336640J2165592;111466;3;nein;0.06;verkauft;32570.0;EUR
+Auktionshaus Seeblick (Zürich);2021-09-16;L430;Volkswagen;Käfer 1200;1962;000 129 6;106422;2;nein;0.3;verkauft;12490.0;CHF
+Auktionshaus Seeblick (Zürich);2021-09-22;L624;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E1222-1;129955;3;ja;0.25;verkauft;107800.0;CHF
+Rheinland Classic Auktionen (Köln);2021-09-26;L762;Alfa Romeo;Giulia Sprint GT;1966;AR003701;70159;2;ja;0.85;verkauft;50100.0;EUR
+Marston Auctions (Coventry);2021-09-26;L393;BMW;M3 (E30);1987;WBSAK0313700J2109110;138582;2;ja;0.11;verkauft;55200.0;GBP
+Garage Klassik Huber (Händler);2021-09-27;L913;Ferrari;308 GTB;1978;F10 6AB 03220;96433;2;nein;0.23;angebot;108600.0;CHF
+Alpen Classic Auctions (Gstaad);2021-09-29;L391;Jaguar;E-Type Series 1 4.2 Roadster;1965;1E1 174 0;107064;4;nein;0.87;nicht verkauft;;CHF
+Oldtimer Galerie Rhein (Händler);2021-10-01;L619;BMW;M3 (E30);1988;WBSAKO328130J2144639;140428;2;ja;0.67;angebot;112100.0;EUR
+Rheinland Classic Auktionen (Köln);2021-10-08;L376;Alfa Romeo;Giulia Sprint GT;1964;AR001925;133393;4;nein;0.29;verkauft;14980.0;EUR
+Oldtimer Galerie Rhein (Händler);2021-10-22;L514;Mercedes-Benz;280 SL;1970;1130440001407;99476;4;ja;0.34;angebot;40570.0;EUR
+Marston Auctions (Coventry);2021-10-26;L133;Porsche;911 T 2.4 Coupé;1973;9113O3294;71893;2;nein;0.1;verkauft;100900.0;GBP
+Auktionshaus Seeblick (Zürich);2021-11-08;L324;Porsche;911 T 2.4 Coupé;1973;911 301 962;107729;2;ja;0.86;verkauft;133700.0;CHF
+Oldtimer Galerie Rhein (Händler);2021-11-10;L959;BMW;M3 (E30);1986;WBSAKO323690J2133707;77905;4;nein;0.56;angebot;45240.0;EUR
+Marston Auctions (Coventry);2021-11-11;L326;Mercedes-Benz;280 SL;1968;113044-8003997;162427;2;nein;0.45;verkauft;80300.0;GBP
+Auktionshaus Seeblick (Zürich);2021-11-12;L262;Ferrari;308 GTB;1980;F106AB03775;38025;3;nein;0.23;verkauft;63200.0;CHF
+Marston Auctions (Coventry);2021-11-16;L526;Volkswagen;Käfer 1200;1965;0002369;125177;3;ja;0.46;verkauft;6250.0;GBP
+Oldtimer Galerie Rhein (Händler);2021-11-23;L870;Alfa Romeo;Giulia Sprint GT;1965;ARO02036;76647;4;ja;0.46;angebot;37140.0;EUR
+Auktionshaus Seeblick (Zürich);2021-12-01;L629;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E12332;144835;1;ja;0.4;verkauft;198300.0;CHF
+Marston Auctions (Coventry);2021-12-03;L791;Alfa Romeo;Giulia Sprint GT;1965;AR003146;94733;3;ja;0.54;verkauft;29580.0;GBP
+Rheinland Classic Auktionen (Köln);2021-12-07;L954;Volkswagen;Käfer 1200;1961;0001962;197419;2;nein;0.85;verkauft;13760.0;EUR
+Alpen Classic Auctions (Gstaad);2021-12-11;L354;BMW;M3 (E30);1986;WBSAK0325540J2138262;95182;2;ja;0.29;verkauft;64100.0;CHF
+Auktionshaus Seeblick (Zürich);2021-12-17;L259;Mercedes-Benz;280 SL;1971;1130441001333;255337;1;ja;0.61;verkauft;164600.0;CHF
+Oldtimer Galerie Rhein (Händler);2021-12-20;L233;Alfa Romeo;Giulia Sprint GT;1965;AR003516;72211;4;ja;0.52;angebot;24820.0;EUR
+Marston Auctions (Coventry);2021-12-20;L111;Jaguar;E-Type Series 1 4.2 Roadster;1965;1E11703;79794;4;ja;0.34;verkauft;47010.0;GBP
+Alpen Classic Auctions (Gstaad);2021-12-24;L468;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E11629;145141;3;nein;0.5;verkauft;80500.0;CHF
+Marston Auctions (Coventry);2022-01-05;L526;Jaguar;E-Type Series 1 4.2 Roadster;1965;1E12147;90384;2;ja;0.3;verkauft;128400.0;GBP
+Oldtimer Galerie Rhein (Händler);2022-01-14;L267;Porsche;911 T 2.4 Coupé;1973;911303257;68240;1;ja;0.92;angebot;300900.0;EUR
+Marston Auctions (Coventry);2022-01-22;L621;Volkswagen;Käfer 1200;1961;0001962;203499;2;nein;0.85;verkauft;12880.0;GBP
+Marston Auctions (Coventry);2022-01-24;L524;BMW;M3 (E30);1986;WBSAK0310370J2100911;207284;2;ja;0.85;verkauft;71800.0;GBP
+Marston Auctions (Coventry);2022-01-28;L682;Ferrari;308 GTB;1976;F106AB03331;95600;2;nein;0.38;verkauft;72600.0;GBP
+Auktionshaus Seeblick (Zürich);2022-02-02;L248;Mercedes-Benz;280 SL;1970;1130440003553;166186;3;ja;0.42;verkauft;92500.0;CHF
+Oldtimer Galerie Rhein (Händler);2022-02-03;L342;Volkswagen;Käfer 1200;1961;0002702;152462;2;ja;0.4;angebot;14910.0;EUR
+Alpen Classic Auctions (Gstaad);2022-02-11;L444;Volkswagen;Käfer 1200;1963;0002665;59823;2;ja;0.61;verkauft;12740.0;CHF
+Alpen Classic Auctions (Gstaad);2022-02-22;L690;Porsche;911 T 2.4 Coupé;1972;911 201 777;137783;2;nein;0.52;verkauft;129800.0;CHF
+Alpen Classic Auctions (Gstaad);2022-02-22;L690;Porsche;911 T 2.4 Coupé;1972;911201777;137783;2;nein;0.52;verkauft;129800.0;CHF
+Alpen Classic Auctions (Gstaad);2022-02-24;L281;Volkswagen;Käfer 1200;1964;0002850;171907;1;ja;0.79;verkauft;19370.0;CHF
+Auktionshaus Seeblick (Zürich);2022-03-02;L998;Alfa Romeo;Giulia Sprint GT;1966;AR002147;160198;2;ja;0.62;verkauft;63600.0;CHF
+Marston Auctions (Coventry);2022-03-05;L952;Jaguar;E-Type Series 1 4.2 Roadster;1965;1E1 140 7;115721;4;ja;0.33;verkauft;57500.0;GBP
+Auktionshaus Seeblick (Zürich);2022-03-11;L173;Porsche;911 T 2.4 Coupé;1973;911301185;89871;1;ja;0.72;verkauft;234900.0;CHF
+Oldtimer Galerie Rhein (Händler);2022-03-18;L121;Alfa Romeo;Giulia Sprint GT;1963;AR004034;114704;2;ja;0.09;angebot;50800.0;EUR
+Auktionshaus Seeblick (Zürich);2022-03-20;L980;Mercedes-Benz;280 SL;1970;1130440001999;132449;2;nein;0.55;verkauft;92100.0;CHF
+Garage Klassik Huber (Händler);2022-03-21;L374;Porsche;911 T 2.4 Coupé;1972;911204108;126858;1;ja;0.37;angebot;234200.0;CHF
+Alpen Classic Auctions (Gstaad);2022-03-22;L132;Porsche;911 T 2.4 Coupé;1973;911301814;127365;1;ja;0.58;verkauft;173200.0;CHF
+Marston Auctions (Coventry);2022-03-24;L687;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E13257;56847;4;ja;0.72;verkauft;66200.0;GBP
+Alpen Classic Auctions (Gstaad);2022-03-26;L370;Porsche;911 T 2.4 Coupé;1972;911202554;71396;4;ja;0.4;nicht verkauft;;CHF
+Rheinland Classic Auktionen (Köln);2022-04-06;L105;BMW;M3 (E30);1991;WBSAK0333310J2157393;185204;2;ja;0.61;verkauft;70100.0;EUR
+Marston Auctions (Coventry);2022-04-09;L437;Ferrari;308 GTB;1977;F106AB01740;54683;2;ja;0.69;verkauft;93700.0;GBP
+Auktionshaus Seeblick (Zürich);2022-04-11;L370;Porsche;911 T 2.4 Coupé;1972;911202332;127046;3;nein;0.64;verkauft;110300.0;CHF
+Oldtimer Galerie Rhein (Händler);2022-04-18;L459;BMW;M3 (E30);1986;WBSAK0338120J2169236;172897;2;nein;0.58;angebot;99500.0;EUR
+Garage Klassik Huber (Händler);2022-04-19;L182;Alfa Romeo;Giulia Sprint GT;1963;AR001888;72923;1;ja;0.52;angebot;100500.0;CHF
+Marston Auctions (Coventry);2022-04-21;L916;Ferrari;308 GTB;1980;F10 6AB 01777;38171;2;ja;0.92;verkauft;86300.0;GBP
+Marston Auctions (Coventry);2022-04-21;L916;Ferrari;308 GTB;1980;F106AB01777;38171;2;ja;0.92;verkauft;86300.0;GBP
+Rheinland Classic Auktionen (Köln);2022-05-05;L269;Ferrari;308 GTB;1978;F106AB03627;55923;3;ja;0.24;nicht verkauft;;EUR
+Rheinland Classic Auktionen (Köln);2022-05-06;L329;Jaguar;E-Type Series 1 4.2 Roadster;1964;1E11259;150412;4;nein;0.07;verkauft;50300.0;EUR
+Marston Auctions (Coventry);2022-05-19;L649;Ferrari;308 GTB;1976;F106AB02221;75911;2;ja;0.55;verkauft;94500.0;GBP
+Auktionshaus Seeblick (Zürich);2022-05-30;L794;Volkswagen;Käfer 1200;1963;0003035;160639;3;ja;0.41;verkauft;10060.0;CHF
+Garage Klassik Huber (Händler);2022-06-08;L209;Mercedes-Benz;280 SL;1969;1130449001740;202730;2;ja;0.41;angebot;130800.0;CHF
+Auktionshaus Seeblick (Zürich);2022-06-18;L558;BMW;M3 (E30);1989;WBSAK0338860J2171058;103829;3;ja;0.76;nicht verkauft;;CHF
+Auktionshaus Seeblick (Zürich);2022-07-09;L422;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E11518;89024;1;nein;0.73;verkauft;294700.0;CHF
+Alpen Classic Auctions (Gstaad);2022-07-10;L363;BMW;M3 (E30);1990;WBSAK0314810J2111843;118493;1;ja;0.28;verkauft;119500.0;CHF
+Rheinland Classic Auktionen (Köln);2022-07-14;L906;BMW;M3 (E30);1986;WBSAK0336270J2164681;119250;3;nein;0.14;verkauft;63700.0;EUR
+Rheinland Classic Auktionen (Köln);2022-07-28;L908;Jaguar;E-Type Series 1 4.2 Roadster;1965;1E13183;81889;1;ja;0.53;verkauft;195400.0;EUR
+Rheinland Classic Auktionen (Köln);2022-07-30;L220;Porsche;911 T 2.4 Coupé;1972;911201999;155008;1;nein;0.66;nicht verkauft;;EUR
+Auktionshaus Seeblick (Zürich);2022-08-02;L728;Ferrari;308 GTB;1977;F106AB02406;66632;2;ja;0.78;verkauft;129200.0;CHF
+Alpen Classic Auctions (Gstaad);2022-08-03;L480;Volkswagen;Käfer 1200;1965;0001000;101863;3;ja;0.3;verkauft;6590.0;CHF
+Rheinland Classic Auktionen (Köln);2022-08-16;L257;Volkswagen;Käfer 1200;1966;0003479;130689;3;nein;0.74;verkauft;7640.0;EUR
+Rheinland Classic Auktionen (Köln);2022-08-16;L257;Volkswagen;Käfer 1200;1966;0003479;130689;3;nein;0.74;verkauft;7640.0;EUR
+Auktionshaus Seeblick (Zürich);2022-08-19;L853;Jaguar;E-Type Series 1 4.2 Roadster;1964;1E11925;107676;2;nein;0.21;verkauft;125800.0;CHF
+Oldtimer Galerie Rhein (Händler);2022-08-23;L556;Ferrari;308 GTB;1978;F106AB01222;78172;3;ja;0.75;angebot;151300.0;EUR
+Rheinland Classic Auktionen (Köln);2022-09-02;L790;BMW;M3 (E30);1989;WBSAK0317770J2119131;124381;3;nein;0.36;verkauft;70100.0;EUR
+Marston Auctions (Coventry);2022-09-07;L169;Mercedes-Benz;280 SL;1970;1130440002147;65119;2;ja;0.43;nicht verkauft;;GBP
+Auktionshaus Seeblick (Zürich);2022-09-13;L598;Porsche;911 T 2.4 Coupé;1973;911303405;74771;2;ja;0.62;verkauft;209900.0;CHF
+Auktionshaus Seeblick (Zürich);2022-09-13;L534;Porsche;911 T 2.4 Coupé;1972;911202887;80528;1;nein;0.47;verkauft;330200.0;CHF
+Garage Klassik Huber (Händler);2022-09-15;L589;Porsche;911 T 2.4 Coupé;1973;911302776;69624;2;ja;0.75;angebot;251300.0;CHF
+Auktionshaus Seeblick (Zürich);2022-09-16;L914;BMW;M3 (E30);1986;WBSAK0327390J2142817;122651;2;ja;0.35;verkauft;143300.0;CHF
+Auktionshaus Seeblick (Zürich);2022-09-27;L765;Alfa Romeo;Giulia Sprint GT;1966;AR003442;72860;2;ja;0.75;verkauft;65400.0;CHF
+Rheinland Classic Auktionen (Köln);2022-09-28;L865;Mercedes-Benz;280 SL;1968;1130448003516;92859;4;ja;0.37;verkauft;50800.0;EUR
+Auktionshaus Seeblick (Zürich);2022-10-18;L476;Volkswagen;Käfer 1200;1961;000211-0;183444;1;ja;0.76;verkauft;20740.0;CHF
+Alpen Classic Auctions (Gstaad);2022-10-26;L670;Volkswagen;Käfer 1200;1961;0003257;165984;2;nein;0.28;verkauft;15220.0;CHF
+Alpen Classic Auctions (Gstaad);2022-11-01;L572;Mercedes-Benz;280 SL;1970;1130440002480;166961;4;nein;0.29;nicht verkauft;;CHF
+Rheinland Classic Auktionen (Köln);2022-11-04;L471;Porsche;911 T 2.4 Coupé;1972;911202147;145695;2;nein;0.16;verkauft;140100.0;EUR
+Rheinland Classic Auktionen (Köln);2022-11-15;L178;Ferrari;308 GTB;1978;F106AB01296;38704;1;nein;0.53;verkauft;136700.0;EUR
+Auktionshaus Seeblick (Zürich);2022-11-16;L661;Alfa Romeo;Giulia Sprint GT;1964;AR0 036 64;76769;3;ja;0.77;verkauft;40460.0;CHF
+Auktionshaus Seeblick (Zürich);2022-11-27;L960;Mercedes-Benz;280 SL;1970;1130440002517;104526;2;ja;0.34;verkauft;165600.0;CHF
+Oldtimer Galerie Rhein (Händler);2022-12-04;L408;Ferrari;308 GTB;1979;F106AB02110;58273;3;ja;0.94;angebot;137600.0;EUR
+Auktionshaus Seeblick (Zürich);2022-12-08;L411;Mercedes-Benz;280 SL;1971;1130441003220;94775;2;ja;0.28;verkauft;99900.0;CHF
+Alpen Classic Auctions (Gstaad);2022-12-19;L177;Alfa Romeo;Giulia Sprint GT;1966;AR001148;64213;3;ja;0.83;verkauft;52900.0;CHF
+Alpen Classic Auctions (Gstaad);2022-12-23;L976;Alfa Romeo;Giulia Sprint GT;1966;AR003479;105223;2;ja;0.45;verkauft;63900.0;CHF
+Marston Auctions (Coventry);2022-12-29;L363;Porsche;911 T 2.4 Coupé;1972;9112O3738;196446;4;ja;0.75;verkauft;40650.0;GBP
+Garage Klassik Huber (Händler);2023-01-07;L403;Ferrari;308 GTB;1980;F106AB02369;56748;2;nein;0.36;angebot;236300.0;CHF
+Alpen Classic Auctions (Gstaad);2023-01-12;L792;Mercedes-Benz;280 SL;1969;1130449003849;192519;2;ja;0.5;verkauft;140100.0;CHF
+Alpen Classic Auctions (Gstaad);2023-01-16;L888;Volkswagen;Käfer 1200;1965;0003220;75620;2;ja;0.8;verkauft;23020.0;CHF
+Auktionshaus Seeblick (Zürich);2023-01-26;L600;BMW;M3 (E30);1989;WBSAK0319620J2123686;181626;2;ja;0.28;verkauft;82300.0;CHF
+Oldtimer Galerie Rhein (Händler);2023-01-29;L512;Mercedes-Benz;280 SL;1969;1130449002369;167221;4;nein;0.36;angebot;51700.0;EUR
+Rheinland Classic Auktionen (Köln);2023-02-03;L243;Mercedes-Benz;280 SL;1970;1130440003664;115198;1;nein;0.21;verkauft;151800.0;EUR
+Garage Klassik Huber (Händler);2023-02-10;L461;BMW;M3 (E30);1987;WBS AK0 314440J2110932;115106;2;nein;0.7;angebot;110900.0;CHF
+Alpen Classic Auctions (Gstaad);2023-02-16;L180;Porsche;911 T 2.4 Coupé;1972;911203479;80165;2;ja;0.26;verkauft;129800.0;CHF
+Alpen Classic Auctions (Gstaad);2023-02-16;L180;Porsche;911 T 2.4 Coupé;1972;911203-479;80165;2;ja;0.26;verkauft;129800.0;CHF
+Alpen Classic Auctions (Gstaad);2023-02-17;L567;BMW;M3 (E30);1986;WBSAK0337380J2167414;156085;2;nein;0.62;nicht verkauft;;CHF
+Rheinland Classic Auktionen (Köln);2023-02-20;L321;Ferrari;308 GTB;1977;F106AB02850;56159;4;nein;0.45;verkauft;40930.0;EUR
+Marston Auctions (Coventry);2023-02-20;L595;Mercedes-Benz;280 SL;1971;1130441001037;71120;3;ja;0.89;verkauft;90000.0;GBP
+Rheinland Classic Auktionen (Köln);2023-03-11;L436;Alfa Romeo;Giulia Sprint GT;1964;AR002184;147698;4;ja;0.72;verkauft;24470.0;EUR
+Oldtimer Galerie Rhein (Händler);2023-03-14;L574;BMW;M3 (E30);1989;WBSAK0310000J2100000;138850;3;ja;0.84;angebot;110500.0;EUR
+Auktionshaus Seeblick (Zürich);2023-03-17;L268;Mercedes-Benz;280 SL;1971;1130441001074;225561;2;nein;0.62;verkauft;134400.0;CHF
+Marston Auctions (Coventry);2023-03-23;L333;Volkswagen;Käfer 1200;1961;0003257;170564;2;nein;0.28;verkauft;12190.0;GBP
+Oldtimer Galerie Rhein (Händler);2023-03-27;L675;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E11999;113406;3;ja;0.53;angebot;133200.0;EUR
+Oldtimer Galerie Rhein (Händler);2023-03-28;L694;Porsche;911 T 2.4 Coupé;1972;911 201 037;102115;1;ja;0.38;angebot;213900.0;EUR
+Oldtimer Galerie Rhein (Händler);2023-03-28;L694;Porsche;911 T 2.4 Coupé;1972;911201037;102115;1;ja;0.38;angebot;213900.0;EUR
+Oldtimer Galerie Rhein (Händler);2023-04-05;L925;Mercedes-Benz;280 SL;1971;113 044 1002221;150133;2;ja;0.25;angebot;164100.0;EUR
+Alpen Classic Auctions (Gstaad);2023-04-11;L872;BMW;M3 (E30);1988;WBS AK0 338490J2170147;113357;2;ja;0.22;verkauft;82100.0;CHF
+Rheinland Classic Auktionen (Köln);2023-04-15;L232;Ferrari;308 GTB;1978;F106AB01370;103715;2;nein;0.9;verkauft;151100.0;EUR
+Auktionshaus Seeblick (Zürich);2023-04-19;L782;Mercedes-Benz;280 SL;1970;1130440002295;72096;2;ja;0.49;verkauft;190300.0;CHF
+Auktionshaus Seeblick (Zürich);2023-04-22;L708;Mercedes-Benz;280 SL;1971;1130441002221;155985;2;ja;0.25;verkauft;163500.0;CHF
+Marston Auctions (Coventry);2023-04-26;L617;Alfa Romeo;Giulia Sprint GT;1964;AR001851;63538;2;nein;0.57;verkauft;45560.0;GBP
+Alpen Classic Auctions (Gstaad);2023-05-12;L520;Mercedes-Benz;280 SL;1970;113 044 0003886;201513;2;ja;0.26;verkauft;104600.0;CHF
+Alpen Classic Auctions (Gstaad);2023-05-15;L871;Alfa Romeo;Giulia Sprint GT;1965;AR003923;130120;4;ja;0.21;verkauft;24690.0;CHF
+Rheinland Classic Auktionen (Köln);2023-05-24;L355;Volkswagen;Käfer 1200;1965;0001925;171719;3;nein;0.26;verkauft;12310.0;EUR
+Marston Auctions (Coventry);2023-05-27;L402;Porsche;911 T 2.4 Coupé;1973;911301962;111525;2;ja;0.86;verkauft;129500.0;GBP
+Marston Auctions (Coventry);2023-05-27;L402;Porsche;911 T 2.4 Coupé;1973;911301962;111525;2;ja;0.86;verkauft;129500.0;GBP
+Alpen Classic Auctions (Gstaad);2023-06-02;L359;Alfa Romeo;Giulia Sprint GT;1964;AR0 014 07;64245;4;ja;0.23;verkauft;17030.0;CHF
+Alpen Classic Auctions (Gstaad);2023-06-02;L979;Jaguar;E-Type Series 1 4.2 Roadster;1967;1E12998;125132;2;ja;0.87;verkauft;152700.0;CHF
+Auktionshaus Seeblick (Zürich);2023-06-05;L308;BMW;M3 (E30);1986;WBSAK0325540J2138262;97516;2;ja;0.29;verkauft;87100.0;CHF
+Auktionshaus Seeblick (Zürich);2023-06-06;L844;Ferrari;308 GTB;1980;F10 6AB 02443;80459;1;ja;0.07;nicht verkauft;;CHF
+Auktionshaus Seeblick (Zürich);2023-06-13;L138;Porsche;911 T 2.4 Coupé;1972;911202295;79204;2;ja;0.91;verkauft;175200.0;CHF
+Alpen Classic Auctions (Gstaad);2023-06-16;L245;BMW;M3 (E30);1986;WBS AK0 336640J2165592;115372;3;nein;0.06;verkauft;47400.0;CHF
+Auktionshaus Seeblick (Zürich);2023-06-22;L234;Mercedes-Benz;280 SL;1968;1130448002628;198260;3;ja;0.18;verkauft;83400.0;CHF
+Alpen Classic Auctions (Gstaad);2023-07-06;L163;Alfa Romeo;Giulia Sprint GT;1966;AR001481;150417;3;nein;0.75;verkauft;38200.0;CHF
+Oldtimer Galerie Rhein (Händler);2023-07-07;L413;Mercedes-Benz;280 SL;1970;1130440002998;118253;3;nein;0.63;angebot;120200.0;EUR
+Alpen Classic Auctions (Gstaad);2023-07-08;L377;Ferrari;308 GTB;1976;F106AB03257;55843;1;nein;0.81;verkauft;168600.0;CHF
+Alpen Classic Auctions (Gstaad);2023-07-10;L330;Alfa Romeo;Giulia Sprint GT;1963;AR001814;102228;2;nein;0.16;nicht verkauft;;CHF
+Alpen Classic Auctions (Gstaad);2023-07-15;L438;Volkswagen;Käfer 1200;1966;0001148;135689;2;ja;0.71;verkauft;13770.0;CHF
+Alpen Classic Auctions (Gstaad);2023-07-17;L664;Porsche;911 T 2.4 Coupé;1973;911302924;73582;1;ja;0.84;verkauft;242400.0;CHF
+Alpen Classic Auctions (Gstaad);2023-07-17;L547;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E12702;74601;3;ja;0.32;verkauft;127700.0;CHF
+Auktionshaus Seeblick (Zürich);2023-07-18;L647;Ferrari;308 GTB;1976;F106AB01629;76183;3;nein;0.33;nicht verkauft;;CHF
+Alpen Classic Auctions (Gstaad);2023-07-20;L278;Volkswagen;Käfer 1200;1963;0002184;135187;4;nein;0.55;verkauft;3900.0;CHF
+Auktionshaus Seeblick (Zürich);2023-07-30;L981;Alfa Romeo;Giulia Sprint GT;1964;AR003368;74893;4;ja;0.24;verkauft;24150.0;CHF
+Auktionshaus Seeblick (Zürich);2023-08-05;L161;Volkswagen;Käfer 1200;1965;0002739;178220;3;nein;0.26;verkauft;12960.0;CHF
+Marston Auctions (Coventry);2023-08-11;L690;BMW;M3 (E30);1986;WBSAK0324430J2135529;134134;2;nein;0.14;nicht verkauft;;GBP
+Auktionshaus Seeblick (Zürich);2023-08-12;L137;Porsche;911 T 2.4 Coupé;1973;911302036;148600;2;ja;0.61;nicht verkauft;;CHF
+Auktionshaus Seeblick (Zürich);2023-08-12;L295;Porsche;911 T 2.4 Coupé;1973;911303886;163727;2;ja;0.84;verkauft;123500.0;CHF
+Auktionshaus Seeblick (Zürich);2023-08-13;L594;BMW;M3 (E30);1989;WBSAK0340710J2175613;145177;3;ja;0.59;nicht verkauft;;CHF
+Marston Auctions (Coventry);2023-08-20;L857;Porsche;911 T 2.4 Coupé;1972;911202665;72669;4;ja;0.13;verkauft;49340.0;GBP
+Alpen Classic Auctions (Gstaad);2023-08-23;L177;Porsche;911 T 2.4 Coupé;1973;9113O1333;65573;4;nein;0.8;nicht verkauft;;CHF
+Marston Auctions (Coventry);2023-08-30;L177;Alfa Romeo;Giulia Sprint GT;1966;AR002702;122689;3;nein;0.69;verkauft;39150.0;GBP
+Auktionshaus Seeblick (Zürich);2023-09-02;L208;BMW;M3 (E30);1990;WBSAK0-318140J2120042;98935;2;ja;0.59;nicht verkauft;;CHF
+Marston Auctions (Coventry);2023-09-04;L441;Mercedes-Benz;280 SL;1971;1130441002332;122666;2;ja;0.14;verkauft;83900.0;GBP
+Marston Auctions (Coventry);2023-09-06;L818;Alfa Romeo;Giulia Sprint GT;1964;AR003183;193846;2;ja;0.85;verkauft;43760.0;GBP
+Auktionshaus Seeblick (Zürich);2023-09-09;L866;BMW;M3 (E30);1990;WBSAK0312220J2105466;171906;3;nein;0.76;verkauft;107000.0;CHF
+Garage Klassik Huber (Händler);2023-09-09;L220;BMW;M3 (E30);1988;WBSAK0330720J2151016;245509;2;ja;0.59;angebot;95800.0;CHF
+Alpen Classic Auctions (Gstaad);2023-09-11;L224;Alfa Romeo;Giulia Sprint GT;1963;AR003960;85597;3;ja;0.45;verkauft;43450.0;CHF
+Auktionshaus Seeblick (Zürich);2023-09-11;L792;BMW;M3 (E30);1988;WBSAK0333680J2158304;179090;2;ja;0.36;verkauft;132900.0;CHF
+Rheinland Classic Auktionen (Köln);2023-09-16;L784;Mercedes-Benz;280 SL;1971;1130441001777;115682;2;nein;0.71;nicht verkauft;;EUR
+Alpen Classic Auctions (Gstaad);2023-09-16;L938;BMW;M3 (E30);1988;WBSAK0309J2195472;171000;2;ja;0.5;verkauft;107600.0;CHF
+Alpen Classic Auctions (Gstaad);2023-09-18;L131;Ferrari;308 GTB;1978;F10 6AB 03627;56979;3;ja;0.24;verkauft;78300.0;CHF
+Alpen Classic Auctions (Gstaad);2023-09-21;L250;Ferrari;308 GTB;1977;F10 6AB 01962;70552;4;ja;0.39;verkauft;51600.0;CHF
+Rheinland Classic Auktionen (Köln);2023-09-25;L416;BMW;M3 (E30);1989;WBSAK0311480J2103644;271007;2;nein;0.63;verkauft;84800.0;EUR
+Garage Klassik Huber (Händler);2023-09-27;L964;Volkswagen;Käfer 1200;1961;0001962;207791;2;nein;0.85;angebot;20910.0;CHF
+Oldtimer Galerie Rhein (Händler);2023-10-02;L807;Alfa Romeo;Giulia Sprint GT;1966;AR002332;70494;2;ja;0.73;angebot;81300.0;EUR
+Rheinland Classic Auktionen (Köln);2023-10-06;L716;Alfa Romeo;Giulia Sprint GT;1966;AR0 026 28;93738;2;ja;0.84;verkauft;70200.0;EUR
+Auktionshaus Seeblick (Zürich);2023-10-12;L397;Ferrari;308 GTB;1978;F106AB02998;49635;4;nein;0.65;verkauft;40190.0;CHF
+Marston Auctions (Coventry);2023-10-15;L305;Porsche;911 T 2.4 Coupé;1973;911303072;224898;2;ja;0.3;nicht verkauft;;GBP
+Oldtimer Galerie Rhein (Händler);2023-10-16;L960;BMW;M3 (E30);1988;WBSAK0319990J2124597;203218;3;nein;0.92;angebot;87200.0;EUR
+Garage Klassik Huber (Händler);2023-11-02;L841;Volkswagen;Käfer 1200;1966;0003479;132145;3;nein;0.74;angebot;10180.0;CHF
+Marston Auctions (Coventry);2023-11-05;L659;Alfa Romeo;Giulia Sprint GT;1965;AR003220;66943;3;ja;0.67;nicht verkauft;;GBP
+Oldtimer Galerie Rhein (Händler);2023-11-07;L484;Porsche;911 T 2.4 Coupé;1973;911303035;125803;2;ja;0.08;angebot;148900.0;EUR
+Oldtimer Galerie Rhein (Händler);2023-11-09;L547;Alfa Romeo;Giulia Sprint GT;1965;AR002517;114257;4;ja;0.76;angebot;33450.0;EUR
+Marston Auctions (Coventry);2023-11-09;L605;Porsche;911 T 2.4 Coupé;1973;911301666;139183;3;ja;0.93;nicht verkauft;;GBP
+Auktionshaus Seeblick (Zürich);2023-11-13;L868;Volkswagen;Käfer 1200;1965;0001925;176519;3;nein;0.26;verkauft;13050.0;CHF
+Garage Klassik Huber (Händler);2023-11-14;L940;Ferrari;308 GTB;1976;F10 6AB 02776;66936;2;nein;0.39;angebot;134400.0;CHF
+Auktionshaus Seeblick (Zürich);2023-11-19;L343;Mercedes-Benz;280 SL;1968;1130448003368;186994;2;ja;0.18;verkauft;102200.0;CHF
+Garage Klassik Huber (Händler);2023-11-20;L133;Ferrari;308 GTB;1978;F106AB01592;41822;2;nein;0.33;angebot;162400.0;CHF
+Marston Auctions (Coventry);2023-11-20;L422;Ferrari;308 GTB;1976;F106AB03294;38257;2;ja;0.33;verkauft;94600.0;GBP
+Auktionshaus Seeblick (Zürich);2023-11-25;L792;Volkswagen;Käfer 1200;1962;0001703;116982;1;nein;0.3;verkauft;19700.0;CHF
+Auktionshaus Seeblick (Zürich);2023-11-27;L813;BMW;M3 (E30);1990;WBSAK0321100J2127330;125381;2;ja;0.2;verkauft;108200.0;CHF
+Auktionshaus Seeblick (Zürich);2023-12-02;L418;BMW;M3 (E30);1987;WBSAK0-332940J2156482;191005;3;nein;0.54;verkauft;82300.0;CHF
+Auktionshaus Seeblick (Zürich);2023-12-05;L416;Porsche;911 T 2.4 Coupé;1973;911303553;130351;2;ja;0.4;verkauft;122900.0;CHF
+Rheinland Classic Auktionen (Köln);2023-12-06;L119;BMW;M3 (E30);1989;WBSAK0335900J2163770;128035;1;nein;0.73;verkauft;133200.0;EUR
+Oldtimer Galerie Rhein (Händler);2023-12-09;L972;BMW;M3 (E30);1989;WBSAK0328500J2145550;271573;2;nein;0.63;angebot;88200.0;EUR
+Marston Auctions (Coventry);2023-12-18;L173;Jaguar;E-Type Series 1 4.2 Roadster;1967;1E12036;65688;1;ja;0.41;nicht verkauft;;GBP
+Marston Auctions (Coventry);2023-12-18;L173;Jaguar;E-Type Series 1 4.2 Roadster;1967;1E1 203 6;65688;1;ja;0.41;nicht verkauft;;GBP
+Oldtimer Galerie Rhein (Händler);2023-12-19;L567;BMW;M3 (E30);1989;WBSAK0335900J2163770;132431;1;nein;0.73;angebot;192900.0;EUR
+Rheinland Classic Auktionen (Köln);2023-12-20;L542;Ferrari;308 GTB;1977;F106AB02480;85125;3;ja;0.68;verkauft;85900.0;EUR
+Marston Auctions (Coventry);2023-12-20;L232;BMW;M3 (E30);1987;WBSAK0339230J2171969;114166;2;ja;0.65;verkauft;106400.0;GBP
+Marston Auctions (Coventry);2023-12-30;L579;Volkswagen;Käfer 1200;1961;0003183;150357;2;ja;0.76;verkauft;12220.0;GBP
+Marston Auctions (Coventry);2023-12-30;L579;Volkswagen;Käfer 1200;1961;000 318 3;150357;2;ja;0.76;verkauft;12220.0;GBP
+Rheinland Classic Auktionen (Köln);2024-01-03;L205;Ferrari;308 GTB;1977;F106AB01518;49659;3;ja;0.82;verkauft;78100.0;EUR
+Rheinland Classic Auktionen (Köln);2024-01-03;L205;Ferrari;308 GTB;1977;F10 6AB 01518;49659;3;ja;0.82;verkauft;78100.0;EUR
+Auktionshaus Seeblick (Zürich);2024-01-04;L528;Alfa Romeo;Giulia Sprint GT;1963;ARO02369;144966;2;nein;0.34;verkauft;57900.0;CHF
+Rheinland Classic Auktionen (Köln);2024-01-07;L147;Alfa Romeo;Giulia Sprint GT;1966;AR002628;101510;2;ja;0.84;verkauft;70600.0;EUR
+Alpen Classic Auctions (Gstaad);2024-01-12;L274;Jaguar;E-Type Series 1 4.2 Roadster;1964;1E11666;100510;3;nein;0.78;verkauft;97500.0;CHF
+Auktionshaus Seeblick (Zürich);2024-01-12;L482;Mercedes-Benz;280 SL;1970;1130440001296;127756;2;ja;0.24;verkauft;156000.0;CHF
+Rheinland Classic Auktionen (Köln);2024-01-12;L397;Mercedes-Benz;280 SL;1969;1130449003627;100635;2;nein;0.45;verkauft;123800.0;EUR
+Marston Auctions (Coventry);2024-01-22;L394;Volkswagen;Käfer 1200;1961;0002924;139580;2;ja;0.48;nicht verkauft;;GBP
+Auktionshaus Seeblick (Zürich);2024-01-22;L902;Volkswagen;Käfer 1200;1961;000336-8;168879;2;ja;0.41;verkauft;17750.0;CHF
+Oldtimer Galerie Rhein (Händler);2024-01-23;L885;Ferrari;308 GTB;1976;F106AB03368;30263;3;ja;0.85;angebot;139800.0;EUR
+Marston Auctions (Coventry);2024-01-30;L307;Ferrari;308 GTB;1978;F106AB03072;57479;2;ja;0.53;verkauft;148300.0;GBP
+Marston Auctions (Coventry);2024-01-30;L307;Ferrari;308 GTB;1978;F106AB03072;57479;2;ja;0.53;verkauft;148300.0;GBP
+Marston Auctions (Coventry);2024-02-05;L755;Alfa Romeo;Giulia Sprint GT;1964;ARO01370;45093;2;ja;0.12;verkauft;45340.0;GBP
+Alpen Classic Auctions (Gstaad);2024-02-09;L243;BMW;M3 (E30);1990;WBSAK0317400J2118220;111554;2;nein;0.41;verkauft;104800.0;CHF
+Alpen Classic Auctions (Gstaad);2024-02-10;L958;Mercedes-Benz;280 SL;1969;1130449001000;141214;1;nein;0.89;verkauft;195300.0;CHF
+Marston Auctions (Coventry);2024-02-10;L390;Alfa Romeo;Giulia Sprint GT;1964;AR003886;106498;3;ja;0.61;verkauft;29220.0;GBP
+Oldtimer Galerie Rhein (Händler);2024-02-13;L815;BMW;M3 (E30);1987;WBSAK0316660J2116398;85974;2;nein;0.6;angebot;126100.0;EUR
+Oldtimer Galerie Rhein (Händler);2024-02-15;L976;Volkswagen;Käfer 1200;1962;0001703;123080;1;nein;0.3;angebot;22090.0;EUR
+Auktionshaus Seeblick (Zürich);2024-02-19;L667;Ferrari;308 GTB;1980;F106AB02739;92399;2;ja;0.39;verkauft;147900.0;CHF
+Rheinland Classic Auktionen (Köln);2024-02-22;L660;Ferrari;308 GTB;1980;F106AB01666;85003;1;nein;0.36;verkauft;209700.0;EUR
+Auktionshaus Seeblick (Zürich);2024-02-27;L737;Volkswagen;Käfer 1200;1960;0001666;83610;4;ja;0.06;verkauft;5650.0;CHF
+Auktionshaus Seeblick (Zürich);2024-02-27;L295;Ferrari;308 GTB;1979;F106AB02517;35760;2;ja;0.76;verkauft;159000.0;CHF
+Auktionshaus Seeblick (Zürich);2024-03-01;L157;Jaguar;E-Type Series 1 4.2 Roadster;1967;1E11074;207961;1;nein;0.8;verkauft;160800.0;CHF
+Auktionshaus Seeblick (Zürich);2024-03-03;L789;Mercedes-Benz;280 SL;1971;1130441001333;258311;1;ja;0.61;verkauft;169000.0;CHF
+Alpen Classic Auctions (Gstaad);2024-03-15;L530;Mercedes-Benz;280 SL;1968;1130448003812;149300;3;ja;0.4;verkauft;89000.0;CHF
+Oldtimer Galerie Rhein (Händler);2024-03-21;L931;Mercedes-Benz;280 SL;1968;1130448001259;141047;3;nein;0.76;angebot;109500.0;EUR
+Auktionshaus Seeblick (Zürich);2024-03-25;L175;Jaguar;E-Type Series 1 4.2 Roadster;1965;1E1 329 4;97605;2;ja;0.64;verkauft;230800.0;CHF
+Alpen Classic Auctions (Gstaad);2024-03-31;L486;Mercedes-Benz;280 SL;1971;113 044 1001370;121538;1;ja;0.98;verkauft;156900.0;CHF
+Garage Klassik Huber (Händler);2024-04-02;L485;BMW;M3 (E30);1989;WBSAK0340710J2175613;152669;3;ja;0.59;angebot;144200.0;CHF
+Marston Auctions (Coventry);2024-04-04;L568;Ferrari;308 GTB;1978;F106AB02628;27809;1;ja;0.55;verkauft;151900.0;GBP
+Marston Auctions (Coventry);2024-04-08;L507;Alfa Romeo;Giulia Sprint GT;1963;AR003738;121452;4;ja;0.57;nicht verkauft;;GBP
+Marston Auctions (Coventry);2024-04-12;L332;Ferrari;308 GTB;1977;F106AB01962;74162;4;ja;0.39;verkauft;43720.0;GBP
+Alpen Classic Auctions (Gstaad);2024-04-13;L606;BMW;M3 (E30);1987;WBSAK0312590J2106377;140267;3;ja;0.55;nicht verkauft;;CHF
+Auktionshaus Seeblick (Zürich);2024-04-16;L810;Ferrari;308 GTB;1977;F106AB01518;56105;3;ja;0.82;verkauft;87600.0;CHF
+Alpen Classic Auctions (Gstaad);2024-04-17;L605;Mercedes-Benz;280 SL;1970;1130440001518;165817;2;ja;0.86;verkauft;112400.0;CHF
+Oldtimer Galerie Rhein (Händler);2024-04-18;L995;Porsche;911 T 2.4 Coupé;1972;911201703;94133;3;ja;0.51;angebot;137000.0;EUR
+Auktionshaus Seeblick (Zürich);2024-04-23;L731;Jaguar;E-Type Series 1 4.2 Roadster;1964;1E12406;120746;4;nein;0.41;verkauft;121600.0;CHF
+Marston Auctions (Coventry);2024-05-02;L790;Jaguar;E-Type Series 1 4.2 Roadster;1965;1E12517;195578;3;nein;0.55;verkauft;73300.0;GBP
+Garage Klassik Huber (Händler);2024-05-03;L808;BMW;M3 (E30);1988;WBSAK0328130J2144639;143956;2;ja;0.67;angebot;165300.0;CHF
+Garage Klassik Huber (Händler);2024-05-13;L878;Ferrari;308 GTB;1976;F106AB03997;83379;2;nein;0.48;angebot;111100.0;CHF
+Garage Klassik Huber (Händler);2024-05-16;L501;BMW;M3 (E30);1990;WBSAK0312220J2105466;178512;3;nein;0.76;angebot;118400.0;CHF
+Auktionshaus Seeblick (Zürich);2024-05-18;L841;Porsche;911 T 2.4 Coupé;1973;911 303 183;104952;3;nein;0.22;verkauft;87200.0;CHF
+Marston Auctions (Coventry);2024-05-24;L255;Ferrari;308 GTB;1978;F106AB02036;45405;2;ja;0.28;verkauft;103100.0;GBP
+Auktionshaus Seeblick (Zürich);2024-05-30;L822;Alfa Romeo;Giulia Sprint GT;1963;AR001592;100602;2;nein;0.63;verkauft;42490.0;CHF
+Auktionshaus Seeblick (Zürich);2024-06-02;L248;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E11851;168828;3;ja;0.36;verkauft;156700.0;CHF
+Alpen Classic Auctions (Gstaad);2024-06-04;L690;Mercedes-Benz;280 SL;1970;1130440003738;117164;1;nein;0.8;verkauft;141800.0;CHF
+Garage Klassik Huber (Händler);2024-06-05;L604;Mercedes-Benz;280 SL;1970;113044-0003664;121678;1;nein;0.21;angebot;215800.0;CHF
+Rheinland Classic Auktionen (Köln);2024-06-11;L444;Porsche;911 T 2.4 Coupé;1973;911303849;166526;2;ja;0.04;verkauft;122100.0;EUR
+Oldtimer Galerie Rhein (Händler);2024-06-12;L607;Porsche;911 T 2.4 Coupé;1972;911202517;85507;1;ja;0.26;angebot;317900.0;EUR
+Marston Auctions (Coventry);2024-06-14;L851;Porsche;911 T 2.4 Coupé;1972;911202073;112315;3;nein;0.54;verkauft;97600.0;GBP
+Rheinland Classic Auktionen (Köln);2024-06-20;L975;Mercedes-Benz;280 SL;1970;1130440002073;135579;3;ja;0.78;verkauft;95400.0;EUR
+Alpen Classic Auctions (Gstaad);2024-06-20;L615;Mercedes-Benz;280 SL;1969;113 044 9001000;145044;1;nein;0.89;verkauft;202900.0;CHF
+Auktionshaus Seeblick (Zürich);2024-06-26;L432;BMW;M3 (E30);1990;WBSAK0318510J2120953;281145;3;ja;0.44;verkauft;96300.0;CHF
+Alpen Classic Auctions (Gstaad);2024-06-28;L960;BMW;M3 (E30);1988;WBSAK0-329610J2148283;183722;1;nein;0.99;verkauft;138000.0;CHF
+Alpen Classic Auctions (Gstaad);2024-06-30;L568;Alfa Romeo;Giulia Sprint GT;1964;AR0 029 61;70594;2;ja;0.37;verkauft;56800.0;CHF
+Alpen Classic Auctions (Gstaad);2024-07-06;L237;BMW;M3 (E30);1990;WBSAK0323320J2132796;118818;2;ja;0.53;verkauft;142300.0;CHF
+Marston Auctions (Coventry);2024-07-09;L989;Alfa Romeo;Giulia Sprint GT;1966;AR002443;66048;3;nein;0.19;verkauft;31000.0;GBP
+Garage Klassik Huber (Händler);2024-07-12;L516;Alfa Romeo;Giulia Sprint GT;1963;AR0 037 38;128172;4;ja;0.57;angebot;29390.0;CHF
+Garage Klassik Huber (Händler);2024-07-19;L815;Porsche;911 T 2.4 Coupé;1972;911 202 850;101042;4;nein;0.44;angebot;55600.0;CHF
+Rheinland Classic Auktionen (Köln);2024-07-27;L361;Alfa Romeo;Giulia Sprint GT;1964;AR001740;62428;4;nein;0.38;verkauft;22370.0;EUR
+Garage Klassik Huber (Händler);2024-07-30;L977;Alfa Romeo;Giulia Sprint GT;1966;AR003035;80716;3;ja;0.54;angebot;57900.0;CHF
+Marston Auctions (Coventry);2024-08-01;L352;Alfa Romeo;Giulia Sprint GT;1966;AR0 040 71;60720;2;ja;0.17;verkauft;63200.0;GBP
+Rheinland Classic Auktionen (Köln);2024-08-06;L446;Jaguar;E-Type Series 1 4.2 Roadster;1967;1E1203-6;70442;1;ja;0.41;verkauft;211300.0;EUR
+Garage Klassik Huber (Händler);2024-08-09;L456;Alfa Romeo;Giulia Sprint GT;1964;AR001333;58453;2;ja;0.39;angebot;59800.0;CHF
+Auktionshaus Seeblick (Zürich);2024-08-19;L983;Alfa Romeo;Giulia Sprint GT;1964;AR003812;80526;2;nein;0.65;verkauft;75000.0;CHF
+Garage Klassik Huber (Händler);2024-08-21;L483;Volkswagen;Käfer 1200;1962;0001111;148258;3;ja;0.59;angebot;13490.0;CHF
+Garage Klassik Huber (Händler);2024-08-21;L483;Volkswagen;Käfer 1200;1962;000 111 1;148258;3;ja;0.59;angebot;13490.0;CHF
+Oldtimer Galerie Rhein (Händler);2024-08-31;L459;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E12184;70871;1;nein;0.37;angebot;262800.0;EUR
+Auktionshaus Seeblick (Zürich);2024-09-02;L774;BMW;M3 (E30);1987;WBS AK0 315180J2112754;77039;3;ja;0.19;verkauft;80500.0;CHF
+Marston Auctions (Coventry);2024-09-04;L695;Ferrari;308 GTB;1980;F106AB01777;45705;2;ja;0.92;nicht verkauft;;GBP
+Alpen Classic Auctions (Gstaad);2024-09-04;L457;Mercedes-Benz;280 SL;1969;1130449002813;180392;4;ja;0.18;nicht verkauft;;CHF
+Alpen Classic Auctions (Gstaad);2024-09-04;L457;Mercedes-Benz;280 SL;1969;1130449002813;180392;4;ja;0.18;nicht verkauft;;CHF
+Rheinland Classic Auktionen (Köln);2024-09-05;L449;Porsche;911 T 2.4 Coupé;1973;911 303 923;156941;3;nein;0.81;nicht verkauft;;EUR
+Auktionshaus Seeblick (Zürich);2024-09-11;L607;Alfa Romeo;Giulia Sprint GT;1966;AR003405;55671;2;nein;0.62;nicht verkauft;;CHF
+Garage Klassik Huber (Händler);2024-09-14;L639;Volkswagen;Käfer 1200;1961;0003072;120368;2;nein;0.58;angebot;11290.0;CHF
+Garage Klassik Huber (Händler);2024-09-17;L731;Ferrari;308 GTB;1976;F106AB03257;61367;1;nein;0.81;angebot;190400.0;CHF
+Alpen Classic Auctions (Gstaad);2024-09-26;L181;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E13109;102088;3;ja;0.52;verkauft;119800.0;CHF
+Oldtimer Galerie Rhein (Händler);2024-10-02;L625;Alfa Romeo;Giulia Sprint GT;1966;AR003701;74109;2;ja;0.85;angebot;94400.0;EUR
+Rheinland Classic Auktionen (Köln);2024-10-02;L307;BMW;M3 (E30);1991;WBSAK0320730J2126419;180959;2;nein;0.4;verkauft;74400.0;EUR
+Alpen Classic Auctions (Gstaad);2024-10-04;L131;Porsche;911 T 2.4 Coupé;1972;911203368;97299;3;ja;0.59;verkauft;78700.0;CHF
+Oldtimer Galerie Rhein (Händler);2024-10-06;L298;Volkswagen;Käfer 1200;1963;0002036;168146;1;nein;0.25;angebot;28050.0;EUR
+Garage Klassik Huber (Händler);2024-10-07;L787;Mercedes-Benz;280 SL;1968;1130448002628;203126;3;ja;0.18;angebot;102800.0;CHF
+Alpen Classic Auctions (Gstaad);2024-10-16;L490;Ferrari;308 GTB;1977;F106AB02850;60573;4;nein;0.45;verkauft;35860.0;CHF
+Alpen Classic Auctions (Gstaad);2024-10-17;L173;BMW;M3 (E30);1989;WBSAK0317030J2117309;172211;1;nein;0.22;verkauft;133900.0;CHF
+Rheinland Classic Auktionen (Köln);2024-10-28;L465;Alfa Romeo;Giulia Sprint GT;1965;AR001185;88290;2;ja;0.39;verkauft;87400.0;EUR
+Auktionshaus Seeblick (Zürich);2024-10-28;L409;Porsche;911 T 2.4 Coupé;1973;911 303 183;106978;3;nein;0.22;verkauft;91100.0;CHF
+Oldtimer Galerie Rhein (Händler);2024-11-08;L770;BMW;M3 (E30);1987;WBS AK0 316660J2116398;91464;2;nein;0.6;angebot;122700.0;EUR
+Garage Klassik Huber (Händler);2024-11-11;L439;BMW;M3 (E30);1990;WBSAK0332570J2155571;198430;2;nein;0.59;angebot;144500.0;CHF
+Oldtimer Galerie Rhein (Händler);2024-11-12;L925;Porsche;911 T 2.4 Coupé;1973;911301407;49896;4;ja;0.77;angebot;129600.0;EUR
+Rheinland Classic Auktionen (Köln);2024-11-20;L953;Alfa Romeo;Giulia Sprint GT;1966;AR0 030 72;75444;2;ja;0.13;verkauft;47300.0;EUR
+Rheinland Classic Auktionen (Köln);2024-11-20;L953;Alfa Romeo;Giulia Sprint GT;1966;ARO03072;75444;2;ja;0.13;verkauft;47300.0;EUR
+Rheinland Classic Auktionen (Köln);2024-11-26;L440;Porsche;911 T 2.4 Coupé;1972;911 203 775;115313;3;nein;0.75;verkauft;94700.0;EUR
+Marston Auctions (Coventry);2024-11-28;L623;Porsche;911 T 2.4 Coupé;1972;911202739;75173;1;nein;0.39;verkauft;153200.0;GBP
+Rheinland Classic Auktionen (Köln);2024-12-04;L890;Alfa Romeo;Giulia Sprint GT;1964;AR001074;72499;3;ja;0.08;verkauft;47480.0;EUR
+Alpen Classic Auctions (Gstaad);2024-12-06;L503;Jaguar;E-Type Series 1 4.2 Roadster;1965;1E11185;181561;2;nein;0.25;verkauft;101500.0;CHF
+Alpen Classic Auctions (Gstaad);2024-12-20;L159;Alfa Romeo;Giulia Sprint GT;1965;AR003331;119470;2;nein;0.13;verkauft;48980.0;CHF
+Marston Auctions (Coventry);2024-12-21;L242;Mercedes-Benz;280 SL;1970;1130440004071;164233;1;ja;0.78;verkauft;130900.0;GBP
+Oldtimer Galerie Rhein (Händler);2024-12-22;L909;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E12184;78803;1;nein;0.37;angebot;301400.0;EUR
+Marston Auctions (Coventry);2024-12-25;L328;Ferrari;308 GTB;1979;F106AB01703;59869;2;ja;0.79;nicht verkauft;;GBP
+Auktionshaus Seeblick (Zürich);2024-12-29;L528;Ferrari;308 GTB;1980;F10 6AB 03960;55155;2;nein;0.35;verkauft;146800.0;CHF
+Marston Auctions (Coventry);2025-01-04;L315;BMW;M3 (E30);1988;WBSAK0337010J2166503;283132;3;nein;0.64;verkauft;47570.0;GBP
+Rheinland Classic Auktionen (Köln);2025-01-08;L610;Porsche;911 T 2.4 Coupé;1972;911202591;131363;1;ja;0.72;verkauft;192600.0;EUR
+Auktionshaus Seeblick (Zürich);2025-01-19;L626;Porsche;911 T 2.4 Coupé;1972;911203-331;109907;1;ja;0.64;verkauft;299100.0;CHF
+Marston Auctions (Coventry);2025-01-22;L858;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E12369;79015;2;nein;0.6;verkauft;111900.0;GBP
+Auktionshaus Seeblick (Zürich);2025-01-26;L677;Ferrari;308 GTB;1979;F106AB-01555;107842;2;ja;0.38;verkauft;144600.0;CHF
+Auktionshaus Seeblick (Zürich);2025-02-01;L707;Alfa Romeo;Giulia Sprint GT;1964;AR001333;59479;2;ja;0.39;verkauft;56100.0;CHF
+Auktionshaus Seeblick (Zürich);2025-02-01;L707;Alfa Romeo;Giulia Sprint GT;1964;AR001333;59479;2;ja;0.39;verkauft;56100.0;CHF
+Marston Auctions (Coventry);2025-02-04;L161;Jaguar;E-Type Series 1 4.2 Roadster;1964;1E12887;90591;3;ja;0.4;verkauft;108100.0;GBP
+Alpen Classic Auctions (Gstaad);2025-02-09;L854;Porsche;911 T 2.4 Coupé;1973;911303183;114562;3;nein;0.22;nicht verkauft;;CHF
+Alpen Classic Auctions (Gstaad);2025-02-11;L386;BMW;M3 (E30);1991;WBSAK0329240J2147372;121297;1;ja;0.88;verkauft;182000.0;CHF
+Alpen Classic Auctions (Gstaad);2025-02-11;L386;BMW;M3 (E30);1991;WBSAK0329240J2147372;121297;1;ja;0.88;verkauft;182000.0;CHF
+Auktionshaus Seeblick (Zürich);2025-02-13;L193;Ferrari;308 GTB;1979;F106AB02073;58439;2;ja;0.67;verkauft;128800.0;CHF
+Auktionshaus Seeblick (Zürich);2025-02-28;L685;Ferrari;308 GTB;1978;F106AB03405;65955;2;nein;0.48;verkauft;145900.0;CHF
+Oldtimer Galerie Rhein (Händler);2025-03-01;L491;Volkswagen;Käfer 1200;1961;0003627;146592;3;nein;0.65;angebot;10130.0;EUR
+Alpen Classic Auctions (Gstaad);2025-03-03;L641;Jaguar;E-Type Series 1 4.2 Roadster;1964;1E1 192 5;111255;2;nein;0.21;verkauft;114100.0;CHF
+Garage Klassik Huber (Händler);2025-03-04;L334;Ferrari;308 GTB;1977;F106AB01074;65074;1;ja;0.93;angebot;217600.0;CHF
+Alpen Classic Auctions (Gstaad);2025-03-08;L249;Porsche;911 T 2.4 Coupé;1972;911201444;176906;3;nein;0.58;verkauft;106400.0;CHF
+Auktionshaus Seeblick (Zürich);2025-03-13;L137;Volkswagen;Käfer 1200;1964;0O01814;114428;2;nein;0.5;verkauft;14160.0;CHF
+Rheinland Classic Auktionen (Köln);2025-03-22;L749;Alfa Romeo;Giulia Sprint GT;1964;AR001851;66076;2;nein;0.57;verkauft;51900.0;EUR
+Auktionshaus Seeblick (Zürich);2025-03-30;L155;Mercedes-Benz;280 SL;1969;113044-9004034;98125;3;nein;0.61;verkauft;87200.0;CHF
+Auktionshaus Seeblick (Zürich);2025-03-30;L180;BMW;M3 (E30);1987;WBS AK0 334790J2161037;106831;3;nein;0.79;verkauft;78100.0;CHF
+Auktionshaus Seeblick (Zürich);2025-04-06;L900;Porsche;911 T 2.4 Coupé;1973;9113O1407;57648;4;ja;0.77;verkauft;94300.0;CHF
+Auktionshaus Seeblick (Zürich);2025-04-09;L791;Volkswagen;Käfer 1200;1961;0002702;158687;2;ja;0.4;verkauft;12650.0;CHF
+Auktionshaus Seeblick (Zürich);2025-04-11;L785;Porsche;911 T 2.4 Coupé;1973;911301555;165351;1;ja;0.49;nicht verkauft;;CHF
+Marston Auctions (Coventry);2025-04-17;L425;Mercedes-Benz;280 SL;1970;1130440002406;297218;3;ja;0.91;nicht verkauft;;GBP
+Oldtimer Galerie Rhein (Händler);2025-04-17;L362;BMW;M3 (E30);1987;WBSAK0316290J2115487;239646;1;nein;0.76;angebot;148600.0;EUR
+Oldtimer Galerie Rhein (Händler);2025-04-17;L362;BMW;M3 (E30);1987;WBSAK0316290J2115487;239646;1;nein;0.76;angebot;148600.0;EUR
+Garage Klassik Huber (Händler);2025-04-21;L490;Mercedes-Benz;280 SL;1968;1130448002702;69375;2;ja;0.42;angebot;106800.0;CHF
+Marston Auctions (Coventry);2025-04-22;L110;Mercedes-Benz;280 SL;1969;1130449003072;223056;2;ja;0.14;verkauft;76000.0;GBP
+Oldtimer Galerie Rhein (Händler);2025-04-26;L496;BMW;M3 (E30);1987;WBSAK0325170J2137351;202533;2;nein;0.71;angebot;141400.0;EUR
+Rheinland Classic Auktionen (Köln);2025-04-30;L928;Mercedes-Benz;280 SL;1969;1130449001592;141222;2;nein;0.72;nicht verkauft;;EUR
+Oldtimer Galerie Rhein (Händler);2025-05-14;L157;Volkswagen;Käfer 1200;1962;0001333;86186;3;ja;0.34;angebot;12440.0;EUR
+Rheinland Classic Auktionen (Köln);2025-05-14;L100;Mercedes-Benz;280 SL;1968;1130448003331;75618;2;nein;0.8;nicht verkauft;;EUR
+Alpen Classic Auctions (Gstaad);2025-05-15;L317;Volkswagen;Käfer 1200;1963;0002221;167093;1;nein;0.82;verkauft;16220.0;CHF
+Oldtimer Galerie Rhein (Händler);2025-05-20;L967;Ferrari;308 GTB;1980;F106AB03109;66748;2;ja;0.27;angebot;138600.0;EUR
+Alpen Classic Auctions (Gstaad);2025-05-20;L452;Mercedes-Benz;280 SL;1968;1130448001851;104643;3;nein;0.65;verkauft;70300.0;CHF
+Marston Auctions (Coventry);2025-06-16;L814;BMW;M3 (E30);1987;WBSAK0314440J2110932;118946;2;nein;0.7;verkauft;94100.0;GBP
+Alpen Classic Auctions (Gstaad);2025-06-16;L706;Alfa Romeo;Giulia Sprint GT;1965;AR001185;96516;2;ja;0.39;verkauft;77000.0;CHF
+Auktionshaus Seeblick (Zürich);2025-06-17;L866;Porsche;911 T 2.4 Coupé;1972;911203812;109943;1;ja;0.48;verkauft;209900.0;CHF
+Garage Klassik Huber (Händler);2025-06-21;L480;Porsche;911 T 2.4 Coupé;1973;911302628;110000;4;ja;0.61;angebot;134600.0;CHF
+Alpen Classic Auctions (Gstaad);2025-06-23;L626;Mercedes-Benz;280 SL;1971;1130441001925;139590;2;nein;0.88;verkauft;112700.0;CHF
+Auktionshaus Seeblick (Zürich);2025-06-28;L502;Alfa Romeo;Giulia Sprint GT;1964;AR001296;115489;3;ja;0.62;verkauft;50600.0;CHF
+Auktionshaus Seeblick (Zürich);2025-06-29;L100;BMW;M3 (E30);1986;WBSAK0310370J2100911;210884;2;ja;0.85;verkauft;118800.0;CHF
+Garage Klassik Huber (Händler);2025-07-04;L303;Ferrari;308 GTB;1978;F106AB03220;102247;2;nein;0.23;angebot;116700.0;CHF
+Rheinland Classic Auktionen (Köln);2025-07-06;L366;Volkswagen;Käfer 1200;1962;0001592;112780;3;ja;0.18;nicht verkauft;;EUR
+Marston Auctions (Coventry);2025-07-18;L180;Porsche;911 T 2.4 Coupé;1973;911303923;158582;3;nein;0.81;verkauft;108200.0;GBP
+Rheinland Classic Auktionen (Köln);2025-07-18;L769;Mercedes-Benz;280 SL;1970;113 044 0003442;122242;4;ja;0.24;verkauft;36590.0;EUR
+Marston Auctions (Coventry);2025-08-01;L703;Porsche;911 T 2.4 Coupé;1972;911202739;79880;1;nein;0.39;verkauft;131900.0;GBP
+Auktionshaus Seeblick (Zürich);2025-08-08;L421;Porsche;911 T 2.4 Coupé;1973;911301740;170598;3;nein;0.25;verkauft;100800.0;CHF
+Oldtimer Galerie Rhein (Händler);2025-08-10;L327;Porsche;911 T 2.4 Coupé;1972;911201925;62694;2;ja;0.77;angebot;170900.0;EUR
+Auktionshaus Seeblick (Zürich);2025-08-16;L559;Porsche;911 T 2.4 Coupé;1973;911302184;135716;4;ja;0.51;verkauft;85900.0;CHF
+Garage Klassik Huber (Händler);2025-09-13;L722;Porsche;911 T 2.4 Coupé;1972;911201037;109861;1;ja;0.38;angebot;238300.0;CHF
+Auktionshaus Seeblick (Zürich);2025-09-27;L225;BMW;M3 (E30);1991;WBS AK0 320730J2126419;185021;2;nein;0.4;verkauft;92300.0;CHF
+Garage Klassik Huber (Händler);2025-10-01;L648;Alfa Romeo;Giulia Sprint GT;1966;AR002332;78387;2;ja;0.73;angebot;76500.0;CHF
+Auktionshaus Seeblick (Zürich);2025-10-07;L576;Mercedes-Benz;280 SL;1970;1130440003035;78032;2;ja;0.78;verkauft;128000.0;CHF
+Alpen Classic Auctions (Gstaad);2025-10-07;L452;Alfa Romeo;Giulia Sprint GT;1966;AR0 028 13;92688;1;ja;0.34;verkauft;60500.0;CHF
+Alpen Classic Auctions (Gstaad);2025-10-08;L249;Volkswagen;Käfer 1200;1960;0003146;105196;3;ja;0.12;verkauft;8420.0;CHF
+Oldtimer Galerie Rhein (Händler);2025-10-12;L497;Alfa Romeo;Giulia Sprint GT;1964;AR004108;104353;4;ja;0.35;angebot;30670.0;EUR
+Garage Klassik Huber (Händler);2025-10-18;L993;Jaguar;E-Type Series 1 4.2 Roadster;1965;1E1214-7;93240;2;ja;0.3;angebot;210000.0;CHF
+Garage Klassik Huber (Händler);2025-10-18;L993;Jaguar;E-Type Series 1 4.2 Roadster;1965;1E12147;93240;2;ja;0.3;angebot;210000.0;CHF
+Auktionshaus Seeblick (Zürich);2025-10-29;L293;Porsche;911 T 2.4 Coupé;1973;911303590;76070;2;ja;0.29;nicht verkauft;;CHF
+Oldtimer Galerie Rhein (Händler);2025-11-06;L153;Mercedes-Benz;280 SL;1970;1130440001999;143396;2;nein;0.55;angebot;107900.0;EUR
+Auktionshaus Seeblick (Zürich);2025-11-12;L609;Porsche;911 T 2.4 Coupé;1972;911201259;91708;2;ja;0.8;verkauft;147700.0;CHF
+Auktionshaus Seeblick (Zürich);2025-11-20;L211;BMW;M3 (E30);1989;WBSAK0328500J2145550;277099;2;nein;0.63;nicht verkauft;;CHF
+Auktionshaus Seeblick (Zürich);2025-11-21;L414;Ferrari;308 GTB;1979;F106AB03812;61449;4;ja;0.39;verkauft;44850.0;CHF
+Alpen Classic Auctions (Gstaad);2025-11-25;L724;Volkswagen;Käfer 1200;1965;0002332;157677;4;nein;0.44;verkauft;4470.0;CHF
+Marston Auctions (Coventry);2025-11-27;L216;Ferrari;308 GTB;1978;F106AB03738;72430;2;nein;0.93;verkauft;121200.0;GBP
+Garage Klassik Huber (Händler);2025-11-29;L495;Alfa Romeo;Giulia Sprint GT;1964;AR001000;52566;3;nein;0.37;angebot;58500.0;CHF
+Auktionshaus Seeblick (Zürich);2025-11-29;L431;Ferrari;308 GTB;1978;F106AB02036;55839;2;ja;0.28;verkauft;143300.0;CHF
+Alpen Classic Auctions (Gstaad);2025-12-17;L553;BMW;M3 (E30);1988;WBSAK0312960J2107288;127466;1;nein;0.88;verkauft;164600.0;CHF
+Oldtimer Galerie Rhein (Händler);2025-12-18;L153;Ferrari;308 GTB;1977;F106AB01851;91780;1;nein;0.86;angebot;177500.0;EUR
+Auktionshaus Seeblick (Zürich);2025-12-19;L436;Alfa Romeo;Giulia Sprint GT;1963;AR001444;73509;1;ja;0.47;verkauft;107700.0;CHF
+Auktionshaus Seeblick (Zürich);2025-12-19;L436;Alfa Romeo;Giulia Sprint GT;1963;AR001444;73509;1;ja;0.47;verkauft;107700.0;CHF
+Rheinland Classic Auktionen (Köln);2025-12-21;L322;Jaguar;E-Type Series 1 4.2 Roadster;1967;1E11888;228688;2;ja;0.53;nicht verkauft;;EUR
+Oldtimer Galerie Rhein (Händler);2025-12-23;L480;Volkswagen;Käfer 1200;1961;0003627;153192;3;nein;0.65;angebot;11040.0;EUR
+Rheinland Classic Auktionen (Köln);2025-12-23;L671;BMW;M3 (E30);1991;WBSAK0339970J2173791;239981;3;nein;0.3;nicht verkauft;;EUR
+Marston Auctions (Coventry);2025-12-24;L178;BMW;M3 (E30);1990;WBSAK0341080J2176524;253904;2;ja;0.45;verkauft;91300.0;GBP
+Garage Klassik Huber (Händler);2025-12-27;L226;BMW;M3 (E30);1986;WBSAK0320360J2125508;164495;4;ja;0.48;angebot;62900.0;CHF
+Marston Auctions (Coventry);2026-01-01;L545;Ferrari;308 GTB;1977;F106AB-01888;50146;2;ja;0.62;verkauft;109100.0;GBP
+Marston Auctions (Coventry);2026-01-02;L867;Mercedes-Benz;280 SL;1968;1130448002258;258592;2;nein;0.76;verkauft;86500.0;GBP
+Rheinland Classic Auktionen (Köln);2026-01-06;L837;Mercedes-Benz;280 SL;1968;1130448001962;152283;2;nein;0.35;verkauft;114200.0;EUR
+Auktionshaus Seeblick (Zürich);2026-01-08;L594;Volkswagen;Käfer 1200;1966;0002443;122389;3;nein;0.86;verkauft;9290.0;CHF
+Marston Auctions (Coventry);2026-01-10;L148;BMW;M3 (E30);1989;WBS AK0 335160J2161948;156199;2;ja;0.77;verkauft;107100.0;GBP
+Marston Auctions (Coventry);2026-01-10;L148;BMW;M3 (E30);1989;WBSAK0335160J2161948;156199;2;ja;0.77;verkauft;107100.0;GBP
+Marston Auctions (Coventry);2026-01-11;L719;Mercedes-Benz;280 SL;1971;1130441001370;131576;1;ja;0.98;verkauft;125400.0;GBP
+Auktionshaus Seeblick (Zürich);2026-01-16;L226;BMW;M3 (E30);1991;WBSAK0340340J2174702;196288;4;ja;0.45;verkauft;56700.0;CHF
+Alpen Classic Auctions (Gstaad);2026-01-17;L378;BMW;M3 (E30);1988;WBS AK0 322950J2131885;142853;2;ja;0.61;verkauft;165800.0;CHF
+Auktionshaus Seeblick (Zürich);2026-01-19;L846;Porsche;911 T 2.4 Coupé;1972;911202332;136142;3;nein;0.64;nicht verkauft;;CHF
+Marston Auctions (Coventry);2026-01-22;L454;Volkswagen;Käfer 1200;1960;0001888;179628;2;nein;0.12;verkauft;9580.0;GBP
+Alpen Classic Auctions (Gstaad);2026-02-01;L828;Porsche;911 T 2.4 Coupé;1973;911303664;74795;3;ja;0.06;verkauft;105200.0;CHF
+Alpen Classic Auctions (Gstaad);2026-02-03;L711;Porsche;911 T 2.4 Coupé;1972;911203-368;109134;3;ja;0.59;verkauft;69700.0;CHF
+Alpen Classic Auctions (Gstaad);2026-02-07;L929;Volkswagen;Käfer 1200;1961;0003368;170091;2;ja;0.41;nicht verkauft;;CHF
+Auktionshaus Seeblick (Zürich);2026-02-08;L725;Alfa Romeo;Giulia Sprint GT;1966;AR001518;95890;2;nein;0.89;verkauft;63200.0;CHF
+Auktionshaus Seeblick (Zürich);2026-02-16;L463;Mercedes-Benz;280 SL;1969;113 044 9003109;69307;2;ja;0.21;verkauft;154100.0;CHF
+Auktionshaus Seeblick (Zürich);2026-02-17;L318;Jaguar;E-Type Series 1 4.2 Roadster;1967;1E11444;84195;3;ja;0.85;verkauft;115100.0;CHF
+Auktionshaus Seeblick (Zürich);2026-02-17;L907;Jaguar;E-Type Series 1 4.2 Roadster;1965;1E12850;88288;2;ja;0.26;verkauft;164500.0;CHF
+Auktionshaus Seeblick (Zürich);2026-03-07;L551;Jaguar;E-Type Series 1 4.2 Roadster;1967;1E12924;177960;4;nein;0.22;verkauft;44920.0;CHF
+Rheinland Classic Auktionen (Köln);2026-03-11;L373;Ferrari;308 GTB;1978;F106AB01222;82075;3;ja;0.75;nicht verkauft;;EUR
+Auktionshaus Seeblick (Zürich);2026-03-23;L554;BMW;M3 (E30);1989;WBSAK0328870J2146461;110113;1;ja;0.24;nicht verkauft;;CHF
+Auktionshaus Seeblick (Zürich);2026-03-24;L240;BMW;M3 (E30);1988;WBSAK0321840J2129152;190653;1;ja;0.82;verkauft;156000.0;CHF
+Oldtimer Galerie Rhein (Händler);2026-03-28;L905;Porsche;911 T 2.4 Coupé;1972;911201037;114838;1;ja;0.38;angebot;209300.0;EUR
+Oldtimer Galerie Rhein (Händler);2026-04-07;L601;Mercedes-Benz;280 SL;1969;113 044 9001888;169462;3;ja;0.63;angebot;125400.0;EUR
+Auktionshaus Seeblick (Zürich);2026-04-08;L372;Porsche;911 T 2.4 Coupé;1973;911302702;74600;3;ja;0.23;verkauft;113000.0;CHF
+Rheinland Classic Auktionen (Köln);2026-04-13;L707;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E11148;105969;4;ja;0.73;verkauft;71900.0;EUR
+Auktionshaus Seeblick (Zürich);2026-04-17;L713;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E11481;128304;2;ja;0.08;verkauft;150000.0;CHF
+Auktionshaus Seeblick (Zürich);2026-04-29;L986;Alfa Romeo;Giulia Sprint GT;1966;AR001666;120945;2;ja;0.43;verkauft;69100.0;CHF
+Alpen Classic Auctions (Gstaad);2026-05-06;L894;Jaguar;E-Type Series 1 4.2 Roadster;1967;1E11777;111003;4;ja;0.74;verkauft;63900.0;CHF
+Auktionshaus Seeblick (Zürich);2026-05-08;L544;Alfa Romeo;Giulia Sprint GT;1966;AR002887;91413;2;ja;0.25;verkauft;62000.0;CHF
+Auktionshaus Seeblick (Zürich);2026-05-18;L334;Porsche;911 T 2.4 Coupé;1972;911203775;122642;3;nein;0.75;verkauft;113600.0;CHF
+Alpen Classic Auctions (Gstaad);2026-05-22;L655;Porsche;911 T 2.4 Coupé;1973;911303-664;75755;3;ja;0.06;verkauft;96000.0;CHF
+Alpen Classic Auctions (Gstaad);2026-05-27;L645;Porsche;911 T 2.4 Coupé;1973;9113O1407;65160;4;ja;0.77;verkauft;81600.0;CHF
+Rheinland Classic Auktionen (Köln);2026-05-31;L434;BMW;M3 (E30);1989;WBSAK0314070J2110021;165135;4;ja;0.42;verkauft;41940.0;EUR
+Oldtimer Galerie Rhein (Händler);2026-06-02;L398;Alfa Romeo;Giulia Sprint GT;1965;AR003109;113466;2;ja;0.83;angebot;77900.0;EUR
+Rheinland Classic Auktionen (Köln);2026-06-06;L783;Volkswagen;Käfer 1200;1963;0002665;71460;3;ja;0.61;nicht verkauft;;EUR
+Rheinland Classic Auktionen (Köln);2026-06-08;L293;Jaguar;E-Type Series 1 4.2 Roadster;1965;1E12850;97861;4;ja;0.26;verkauft;59200.0;EUR
+Auktionshaus Seeblick (Zürich);2026-06-20;L866;BMW;M3 (E30);1988;WBSAK0339600J2172880;127884;4;nein;0.51;verkauft;46490.0;CHF
+Alpen Classic Auctions (Gstaad);2026-06-23;L462;Alfa Romeo;Giulia Sprint GT;1964;AR003590;98997;3;nein;0.58;verkauft;28510.0;CHF
+Auktionshaus Seeblick (Zürich);2026-07-03;L652;Jaguar;E-Type Series 1 4.2 Roadster;1966;1E11518;100418;1;nein;0.73;verkauft;243100.0;CHF
+Alpen Classic Auctions (Gstaad);2026-07-04;L181;Alfa Romeo;Giulia Sprint GT;1965;ARO01629;94602;1;nein;0.48;nicht verkauft;;CHF
+Alpen Classic Auctions (Gstaad);2026-07-04;L181;Alfa Romeo;Giulia Sprint GT;1965;AR001629;94602;1;nein;0.48;nicht verkauft;;CHF
+Rheinland Classic Auktionen (Köln);2026-07-28;L161;Volkswagen;Käfer 1200;1962;0001222;179203;1;ja;0.33;verkauft;16800.0;EUR
+Rheinland Classic Auktionen (Köln);2026-07-28;L161;Volkswagen;Käfer 1200;1962;0001222;179203;1;ja;0.33;verkauft;16800.0;EUR
+Garage Klassik Huber (Händler);2026-08-10;L411;Alfa Romeo;Giulia Sprint GT;1965;AR002591;138185;3;ja;0.95;angebot;50800.0;CHF
+Garage Klassik Huber (Händler);2026-08-12;L470;Volkswagen;Käfer 1200;1964;0001740;259342;3;ja;0.73;angebot;10550.0;CHF
+Marston Auctions (Coventry);2026-08-13;L645;BMW;M3 (E30);1991;WBSAK0322580J2130974;206783;3;ja;0.51;nicht verkauft;;GBP
+Rheinland Classic Auktionen (Köln);2026-08-15;L669;BMW;M3 (E30);1988;WBSAK0312960J2107288;139283;4;nein;0.88;verkauft;52400.0;EUR
+Garage Klassik Huber (Händler);2026-08-19;L833;Mercedes-Benz;280 SL;1970;1130440001999;144491;4;nein;0.55;angebot;46400.0;CHF
+Rheinland Classic Auktionen (Köln);2026-08-28;L490;Volkswagen;Käfer 1200;1965;0002517;146873;4;ja;0.63;verkauft;5700.0;EUR
+Alpen Classic Auctions (Gstaad);2026-09-01;L279;Ferrari;308 GTB;1977;F106AB-01851;97546;4;nein;0.86;verkauft;33320.0;CHF
+Oldtimer Galerie Rhein (Händler);2026-09-01;L485;Ferrari;308 GTB;1979;F106AB02332;64250;3;ja;0.12;angebot;91900.0;EUR
+Auktionshaus Seeblick (Zürich);2026-09-04;L226;Porsche;911 T 2.4 Coupé;1972;9112O2369;212154;3;nein;0.93;nicht verkauft;;CHF
+Garage Klassik Huber (Händler);2026-09-08;L894;Alfa Romeo;Giulia Sprint GT;1966;AR002887;102666;2;ja;0.25;angebot;58300.0;CHF
+Marston Auctions (Coventry);2026-09-09;L661;Ferrari;308 GTB;1976;F10 6AB 03997;89676;4;nein;0.48;verkauft;30660.0;GBP
+Marston Auctions (Coventry);2026-09-10;L606;Mercedes-Benz;280 SL;1971;1130441001333;261119;1;ja;0.61;verkauft;134500.0;GBP
+Marston Auctions (Coventry);2026-09-14;L373;Alfa Romeo;Giulia Sprint GT;1965;AR0 028 50;87068;4;ja;0.18;verkauft;16710.0;GBP
+Rheinland Classic Auktionen (Köln);2026-09-15;L821;BMW;M3 (E30);1987;WBS AK0 312590J2106377;150608;3;ja;0.55;verkauft;87400.0;EUR
+Auktionshaus Seeblick (Zürich);2026-09-16;L281;Alfa Romeo;Giulia Sprint GT;1965;AR001259;113357;2;nein;0.44;verkauft;60600.0;CHF
+Alpen Classic Auctions (Gstaad);2026-09-24;L961;Alfa Romeo;Giulia Sprint GT;1966;AR002443;67992;3;nein;0.19;verkauft;29450.0;CHF
+Auktionshaus Seeblick (Zürich);2026-09-27;L748;Volkswagen;Käfer 1200;1963;000262-8;202181;4;nein;0.8;verkauft;4120.0;CHF
+Garage Klassik Huber (Händler);2026-09-30;L599;Alfa Romeo;Giulia Sprint GT;1966;AR003072;86181;2;ja;0.13;angebot;58100.0;CHF
+Oldtimer Galerie Rhein (Händler);2026-10-16;L629;Porsche;911 T 2.4 Coupé;1973;911302-258;152711;4;ja;0.5;angebot;68600.0;EUR
+Auktionshaus Seeblick (Zürich);2026-10-17;L657;Volkswagen;Käfer 1200;1960;000140-7;222329;4;ja;0.77;verkauft;6610.0;CHF
+Oldtimer Galerie Rhein (Händler);2026-10-24;L937;Porsche;911 T 2.4 Coupé;1972;911 203 442;107187;4;ja;0.52;angebot;63600.0;EUR
+Auktionshaus Seeblick (Zürich);2026-10-25;L267;BMW;M3 (E30);1990;WBSAK0315920J2114576;202908;4;ja;0.28;verkauft;56600.0;CHF
+Alpen Classic Auctions (Gstaad);2026-10-28;L885;Ferrari;308 GTB;1980;F106AB02184;55873;4;ja;0.72;verkauft;49000.0;CHF
+Marston Auctions (Coventry);2026-10-30;L583;Alfa Romeo;Giulia Sprint GT;1966;AR003553;108250;2;ja;0.52;verkauft;52600.0;GBP

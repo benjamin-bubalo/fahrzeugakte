@@ -1,0 +1,116 @@
+{
+  "hinweis": "Fiktive Testdaten. Werte so, wie sie im jeweiligen Dokument stehen.",
+  "satz": "test",
+  "dokumente": {
+    "E1_fattura_2009": {
+      "dokumenttyp": "rechnung",
+      "fahrgestellnummer": "F106AB24567",
+      "marke": "Ferrari",
+      "modell": "308 GTB",
+      "baujahr": 1978,
+      "datum": "2009-03-12",
+      "kilometerstand": 38900,
+      "einheit": "km",
+      "betrag": 12480.0,
+      "waehrung": "CHF",
+      "aussteller": "Rosso Corsa Service SA"
+    },
+    "E2_certificat_2010": {
+      "dokumenttyp": "zertifikat",
+      "fahrgestellnummer": "F106AB24567",
+      "marke": "Ferrari",
+      "modell": "308 GTB Vetroresina",
+      "baujahr": 1978,
+      "datum": "2010-11-04",
+      "kilometerstand": 41200,
+      "einheit": "km",
+      "betrag": null,
+      "waehrung": null,
+      "aussteller": "Expertises Automobiles Romandes Sàrl"
+    },
+    "F1_kaufvertrag_2021": {
+      "dokumenttyp": "kaufvertrag",
+      "fahrgestellnummer": "AR601234",
+      "marke": "Alfa Romeo",
+      "modell": "Giulia Sprint GT",
+      "baujahr": 1965,
+      "datum": "2021-05-16",
+      "kilometerstand": 74000,
+      "einheit": "km",
+      "betrag": 58500.0,
+      "waehrung": "CHF",
+      "aussteller": "Sandra Frei"
+    },
+    "F2_serviceheft_2023": {
+      "dokumenttyp": "serviceheft",
+      "fahrgestellnummer": "AR601234",
+      "marke": "Alfa Romeo",
+      "modell": "Giulia Sprint GT",
+      "baujahr": null,
+      "datum": "2023-06-02",
+      "kilometerstand": 76120,
+      "einheit": "km",
+      "betrag": null,
+      "waehrung": null,
+      "aussteller": "Garage Bellavista GmbH"
+    },
+    "G1_rechnung_1979": {
+      "dokumenttyp": "rechnung",
+      "fahrgestellnummer": "5712345",
+      "marke": "Volkswagen",
+      "modell": "Käfer 1200",
+      "baujahr": 1963,
+      "datum": "1979-09-21",
+      "kilometerstand": 121450,
+      "einheit": "km",
+      "betrag": 300.16,
+      "waehrung": "DM",
+      "aussteller": "Kfz-Meisterbetrieb Hans Brenner"
+    },
+    "G2_quittung_1985": {
+      "dokumenttyp": "rechnung",
+      "fahrgestellnummer": null,
+      "marke": "Volkswagen",
+      "modell": "Käfer",
+      "baujahr": null,
+      "datum": "1985-04-30",
+      "kilometerstand": null,
+      "einheit": null,
+      "betrag": 412.0,
+      "waehrung": "DM",
+      "aussteller": "Reifen Hug"
+    }
+  },
+  "akten": {
+    "zuordnung": {
+      "E1_fattura_2009": "E",
+      "E2_certificat_2010": "E",
+      "F1_kaufvertrag_2021": "F",
+      "F2_serviceheft_2023": "F",
+      "G1_rechnung_1979": "G",
+      "G2_quittung_1985": null
+    },
+    "duplikate": [],
+    "km_konflikte": []
+  },
+  "fahrzeuge": {
+    "E": {
+      "marke": "Ferrari",
+      "modell": "308 GTB",
+      "baujahr": 1978,
+      "fgnr": "F106AB24567"
+    },
+    "F": {
+      "marke": "Alfa Romeo",
+      "modell": "Giulia Sprint GT",
+      "baujahr": 1965,
+      "fgnr": "AR601234"
+    },
+    "G": {
+      "marke": "Volkswagen",
+      "modell": "Käfer 1200",
+      "baujahr": 1963,
+      "fgnr": "5712345"
+    }
+  }
+}

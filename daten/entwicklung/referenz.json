@@ -1,0 +1,216 @@
+{
+  "hinweis": "Fiktive Testdaten. Werte so, wie sie im jeweiligen Dokument stehen.",
+  "satz": "entwicklung",
+  "dokumente": {
+    "A1_rechnung_1998": {
+      "dokumenttyp": "rechnung",
+      "fahrgestellnummer": "9112100456",
+      "marke": "Porsche",
+      "modell": "911 T 2.4 Coupé",
+      "baujahr": 1972,
+      "datum": "1998-03-14",
+      "kilometerstand": 84200,
+      "einheit": "km",
+      "betrag": 3480.5,
+      "waehrung": "CHF",
+      "aussteller": "Garage Lindenhof AG"
+    },
+    "A2_serviceheft_2004": {
+      "dokumenttyp": "serviceheft",
+      "fahrgestellnummer": "9112100456",
+      "marke": "Porsche",
+      "modell": "911 T 2.4",
+      "baujahr": null,
+      "datum": "2004-05-22",
+      "kilometerstand": 97650,
+      "einheit": "km",
+      "betrag": null,
+      "waehrung": null,
+      "aussteller": "Sportwagen Service Brunner"
+    },
+    "A3_kaufvertrag_2019": {
+      "dokumenttyp": "kaufvertrag",
+      "fahrgestellnummer": "9112100456",
+      "marke": "Porsche",
+      "modell": "911 T 2.4 Coupé",
+      "baujahr": 1972,
+      "datum": "2019-09-03",
+      "kilometerstand": 112000,
+      "einheit": "km",
+      "betrag": 128000.0,
+      "waehrung": "CHF",
+      "aussteller": "Thomas Keller"
+    },
+    "A4_rechnung_1998_kopie": {
+      "dokumenttyp": "rechnung",
+      "fahrgestellnummer": "9112100456",
+      "marke": "Porsche",
+      "modell": "911 T 2.4 Coupé",
+      "baujahr": 1972,
+      "datum": "1998-03-14",
+      "kilometerstand": 84200,
+      "einheit": "km",
+      "betrag": 3480.5,
+      "waehrung": "CHF",
+      "aussteller": "Garage Lindenhof AG"
+    },
+    "B1_zertifikat_2015": {
+      "dokumenttyp": "zertifikat",
+      "fahrgestellnummer": "11304412004567",
+      "marke": "Mercedes-Benz",
+      "modell": "280 SL",
+      "baujahr": 1969,
+      "datum": "2015-06-11",
+      "kilometerstand": 143500,
+      "einheit": "km",
+      "betrag": null,
+      "waehrung": null,
+      "aussteller": "Klassik-Expertise Huber GmbH"
+    },
+    "B2_rechnung_1987": {
+      "dokumenttyp": "rechnung",
+      "fahrgestellnummer": "11304412004567",
+      "marke": "Mercedes-Benz",
+      "modell": "280 SL",
+      "baujahr": null,
+      "datum": "1987-11-02",
+      "kilometerstand": 98300,
+      "einheit": "km",
+      "betrag": 4215.8,
+      "waehrung": "DM",
+      "aussteller": "Autohaus Feldmann KG"
+    },
+    "B3_rechnung_2016": {
+      "dokumenttyp": "rechnung",
+      "fahrgestellnummer": "113O4412004567",
+      "marke": "Mercedes-Benz",
+      "modell": "280 SL",
+      "baujahr": null,
+      "datum": "2016-04-07",
+      "kilometerstand": 141900,
+      "einheit": "km",
+      "betrag": 2494.8,
+      "waehrung": "CHF",
+      "aussteller": "Oldtimer-Werkstatt Ammann AG"
+    },
+    "C1_invoice_2011": {
+      "dokumenttyp": "rechnung",
+      "fahrgestellnummer": "1E10123",
+      "marke": "Jaguar",
+      "modell": "E-Type Series 1 4.2 Roadster",
+      "baujahr": 1965,
+      "datum": "2011-08-18",
+      "kilometerstand": 61240,
+      "einheit": "mi",
+      "betrag": 18450.0,
+      "waehrung": "GBP",
+      "aussteller": "Marston Classic Restorations Ltd"
+    },
+    "C2_kaufvertrag_2018": {
+      "dokumenttyp": "kaufvertrag",
+      "fahrgestellnummer": "1E10123",
+      "marke": "Jaguar",
+      "modell": "E-Type Roadster 4.2",
+      "baujahr": 1965,
+      "datum": "2018-06-21",
+      "kilometerstand": 61580,
+      "einheit": "mi",
+      "betrag": 165000.0,
+      "waehrung": "CHF",
+      "aussteller": "Classic Cars Lüthi GmbH"
+    },
+    "C3_zertifikat_2012": {
+      "dokumenttyp": "zertifikat",
+      "fahrgestellnummer": "1E10123",
+      "marke": "Jaguar",
+      "modell": "E-Type Series 1 4.2 Roadster",
+      "baujahr": 1965,
+      "datum": "2012-03-05",
+      "kilometerstand": null,
+      "einheit": null,
+      "betrag": null,
+      "waehrung": null,
+      "aussteller": "Marques Classic Registry"
+    },
+    "D1_serviceheft_2001": {
+      "dokumenttyp": "serviceheft",
+      "fahrgestellnummer": "WBSAK0309J2195472",
+      "marke": "BMW",
+      "modell": "M3",
+      "baujahr": 1988,
+      "datum": "2001-10-09",
+      "kilometerstand": 152300,
+      "einheit": "km",
+      "betrag": null,
+      "waehrung": null,
+      "aussteller": "Garage Seefeld AG"
+    },
+    "D2_rechnung_2022": {
+      "dokumenttyp": "rechnung",
+      "fahrgestellnummer": "WBSAK0309J2195427",
+      "marke": "BMW",
+      "modell": "M3",
+      "baujahr": 1988,
+      "datum": "2022-02-28",
+      "kilometerstand": 187450,
+      "einheit": "km",
+      "betrag": 6920.0,
+      "waehrung": "CHF",
+      "aussteller": "Motorsport Technik Gerber GmbH"
+    }
+  },
+  "akten": {
+    "zuordnung": {
+      "A1_rechnung_1998": "A",
+      "A2_serviceheft_2004": "A",
+      "A3_kaufvertrag_2019": "A",
+      "A4_rechnung_1998_kopie": "A",
+      "B1_zertifikat_2015": "B",
+      "B2_rechnung_1987": "B",
+      "B3_rechnung_2016": "B",
+      "C1_invoice_2011": "C",
+      "C2_kaufvertrag_2018": "C",
+      "C3_zertifikat_2012": "C",
+      "D1_serviceheft_2001": "D",
+      "D2_rechnung_2022": "D"
+    },
+    "duplikate": [
+      [
+        "A1_rechnung_1998",
+        "A4_rechnung_1998_kopie"
+      ]
+    ],
+    "km_konflikte": [
+      [
+        "B1_zertifikat_2015",
+        "B3_rechnung_2016"
+      ]
+    ]
+  },
+  "fahrzeuge": {
+    "A": {
+      "marke": "Porsche",
+      "modell": "911 T 2.4 Coupé",
+      "baujahr": 1972,
+      "fgnr": "9112100456"
+    },
+    "B": {
+      "marke": "Mercedes-Benz",
+      "modell": "280 SL",
+      "baujahr": 1969,
+      "fgnr": "11304412004567"
+    },
+    "C": {
+      "marke": "Jaguar",
+      "modell": "E-Type Series 1 4.2 Roadster",
+      "baujahr": 1965,
+      "fgnr": "1E10123"
+    },
+    "D": {
+      "marke": "BMW",
+      "modell": "M3",
+      "baujahr": 1988,
+      "fgnr": "WBSAK0309J2195472"
+    }
+  }
+}

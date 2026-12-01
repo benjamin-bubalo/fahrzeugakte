@@ -1,0 +1,29 @@
+{
+  "hinweis": "Fiktive Bewertungsaufträge, Schlüssel = Fahrgestellnummer der Akte",
+  "auftraege": {
+    "9112100456": {
+      "zustand": 2,
+      "matching_numbers": null,
+      "stichtag": "2026-11-15",
+      "quelle": "Besichtigung 10.11.2026 (fiktiv)"
+    },
+    "11304412004567": {
+      "zustand": 2,
+      "matching_numbers": true,
+      "stichtag": "2026-11-15",
+      "quelle": "Besichtigung 10.11.2026; matching numbers laut Zertifikat B1_zertifikat_2015"
+    },
+    "1E10123": {
+      "zustand": 1,
+      "matching_numbers": true,
+      "stichtag": "2026-11-15",
+      "quelle": "Besichtigung 10.11.2026 (fiktiv), Concours-Zustand nach Restaurierung"
+    },
+    "WBSAK0309J2195472": {
+      "zustand": 2,
+      "matching_numbers": null,
+      "stichtag": "2026-11-15",
+      "quelle": "Besichtigung 10.11.2026 (fiktiv)"
+    }
+  }
+}
